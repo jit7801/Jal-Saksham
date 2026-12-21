@@ -1,0 +1,6645 @@
+{
+  "dataset_metadata": {
+    "title": "JalSaksham Illustrative Demo Groundwater Quality Dataset",
+    "is_demo_data": true,
+    "disclaimer_en": "Illustrative demo data, not a household water test",
+    "disclaimer_hi": "उदाहरणात्मक डेमो डेटा, यह घरेलू जल परीक्षण नहीं है",
+    "source_attribution": "CGWB",
+    "note": "All stations, coordinates, and seasonal readings in this file are fictional illustrative demo records modeled on Rajasthan pre-monsoon and post-monsoon monitoring workflows."
+  },
+  "stations": [
+    {
+      "station_code": "JOD001",
+      "name_en": "Mandore Ridge Demo Station",
+      "name_hi": "मंडोर रिज डेमो स्टेशन",
+      "district_en": "Jodhpur",
+      "district_hi": "जोधपुर",
+      "block_en": "Mandore (Demo Block)",
+      "block_hi": "मंडोर (डेमो ब्लॉक)",
+      "location_description_en": "North-eastern sandstone recharge zone, Mandore periphery (fictional site)",
+      "location_description_hi": "उत्तर-पूर्वी बलुआ पत्थर पुनर्भरण क्षेत्र, मंडोर परिधि (काल्पनिक स्थल)",
+      "latitude": 26.352,
+      "longitude": 73.041,
+      "aquifer_type": "Sandstone (Illustrative Demo)",
+      "well_depth_m": 68.0,
+      "source": "CGWB",
+      "is_demo_data": true,
+      "readings": [
+        {
+          "campaign_id": "2024-PRE",
+          "sample_date": "2024-05-16",
+          "season": "pre_monsoon",
+          "source": "CGWB",
+          "is_demo_data": true,
+          "parameters": {
+            "ph": {
+              "value": 7.5,
+              "unit": "pH units",
+              "quality_flag": "ok"
+            },
+            "fluoride": {
+              "value": 1.65,
+              "unit": "mg/L",
+              "quality_flag": "ok"
+            },
+            "nitrate": {
+              "value": 34.0,
+              "unit": "mg/L",
+              "quality_flag": "ok"
+            },
+            "ec": {
+              "value": 2280,
+              "unit": "µS/cm",
+              "quality_flag": "ok"
+            }
+          }
+        },
+        {
+          "campaign_id": "2024-POST",
+          "sample_date": "2024-11-14",
+          "season": "post_monsoon",
+          "source": "CGWB",
+          "is_demo_data": true,
+          "parameters": {
+            "ph": {
+              "value": 7.4,
+              "unit": "pH units",
+              "quality_flag": "ok"
+            },
+            "fluoride": {
+              "value": 1.42,
+              "unit": "mg/L",
+              "quality_flag": "ok"
+            },
+            "nitrate": {
+              "value": 31.5,
+              "unit": "mg/L",
+              "quality_flag": "ok"
+            },
+            "ec": {
+              "value": 2090,
+              "unit": "µS/cm",
+              "quality_flag": "ok"
+            }
+          }
+        },
+        {
+          "campaign_id": "2025-PRE",
+          "sample_date": "2025-05-20",
+          "season": "pre_monsoon",
+          "source": "CGWB",
+          "is_demo_data": true,
+          "parameters": {
+            "ph": {
+              "value": 7.6,
+              "unit": "pH units",
+              "quality_flag": "ok"
+            },
+            "fluoride": {
+              "value": 1.72,
+              "unit": "mg/L",
+              "quality_flag": "ok"
+            },
+            "nitrate": {
+              "value": 36.0,
+              "unit": "mg/L",
+              "quality_flag": "ok"
+            },
+            "ec": {
+              "value": 2390,
+              "unit": "µS/cm",
+              "quality_flag": "ok"
+            }
+          }
+        },
+        {
+          "campaign_id": "2025-POST",
+          "sample_date": "2025-11-18",
+          "season": "post_monsoon",
+          "source": "CGWB",
+          "is_demo_data": true,
+          "parameters": {
+            "ph": {
+              "value": 7.5,
+              "unit": "pH units",
+              "quality_flag": "ok"
+            },
+            "fluoride": {
+              "value": 1.48,
+              "unit": "mg/L",
+              "quality_flag": "ok"
+            },
+            "nitrate": {
+              "value": 33.0,
+              "unit": "mg/L",
+              "quality_flag": "ok"
+            },
+            "ec": {
+              "value": 2180,
+              "unit": "µS/cm",
+              "quality_flag": "ok"
+            }
+          }
+        },
+        {
+          "campaign_id": "2026-PRE",
+          "sample_date": "2026-05-18",
+          "season": "pre_monsoon",
+          "source": "CGWB",
+          "is_demo_data": true,
+          "parameters": {
+            "ph": {
+              "value": 7.6,
+              "unit": "pH units",
+              "quality_flag": "ok"
+            },
+            "fluoride": {
+              "value": 1.8,
+              "unit": "mg/L",
+              "quality_flag": "ok"
+            },
+            "nitrate": {
+              "value": 38.0,
+              "unit": "mg/L",
+              "quality_flag": "ok"
+            },
+            "ec": {
+              "value": 2450,
+              "unit": "µS/cm",
+              "quality_flag": "ok"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "station_code": "JOD002",
+      "name_en": "Osian Dune Demo Borewell",
+      "name_hi": "ओसियां टीबा डेमो बोरवेल",
+      "district_en": "Jodhpur",
+      "district_hi": "जोधपुर",
+      "block_en": "Osian (Demo Block)",
+      "block_hi": "ओसियां (डेमो ब्लॉक)",
+      "location_description_en": "Aeolian sand cover over sandstone aquifer, Osian sector (fictional site)",
+      "location_description_hi": "बलुआ पत्थर जलभृत पर रेत आवरण, ओसियां क्षेत्र (काल्पनिक स्थल)",
+      "latitude": 26.728,
+      "longitude": 72.905,
+      "aquifer_type": "Sandstone-Alluvium (Illustrative Demo)",
+      "well_depth_m": 82.0,
+      "source": "CGWB",
+      "is_demo_data": true,
+      "readings": [
+        {
+          "campaign_id": "2024-PRE",
+          "sample_date": "2024-05-19",
+          "season": "pre_monsoon",
+          "source": "CGWB",
+          "is_demo_data": true,
+          "parameters": {
+            "ph": {
+              "value": 7.5,
+              "unit": "pH units",
+              "quality_flag": "ok"
+            },
+            "fluoride": {
+              "value": 1.38,
+              "unit": "mg/L",
+              "quality_flag": "ok"
+            },
+            "nitrate": {
+              "value": 35.0,
+              "unit": "mg/L",
+              "quality_flag": "ok"
+            },
+            "ec": {
+              "value": 1950,
+              "unit": "µS/cm",
+              "quality_flag": "ok"
+            }
+          }
+        },
+        {
+          "campaign_id": "2024-POST",
+          "sample_date": "2024-11-16",
+          "season": "post_monsoon",
+          "source": "CGWB",
+          "is_demo_data": true,
+          "parameters": {
+            "ph": {
+              "value": 7.4,
+              "unit": "pH units",
+              "quality_flag": "ok"
+            },
+            "fluoride": {
+              "value": 1.24,
+              "unit": "mg/L",
+              "quality_flag": "ok"
+            },
+            "nitrate": {
+              "value": 30.0,
+              "unit": "mg/L",
+              "quality_flag": "ok"
+            },
+            "ec": {
+              "value": 1790,
+              "unit": "µS/cm",
+              "quality_flag": "ok"
+            }
+          }
+        },
+        {
+          "campaign_id": "2025-PRE",
+          "sample_date": "2025-05-22",
+          "season": "pre_monsoon",
+          "source": "CGWB",
+          "is_demo_data": true,
+          "parameters": {
+            "ph": {
+              "value": 7.5,
+              "unit": "pH units",
+              "quality_flag": "ok"
+            },
+            "fluoride": {
+              "value": 1.44,
+              "unit": "mg/L",
+              "quality_flag": "ok"
+            },
+            "nitrate": {
+              "value": 33.5,
+              "unit": "mg/L",
+              "quality_flag": "ok"
+            },
+            "ec": {
+              "value": 1910,
+              "unit": "µS/cm",
+              "quality_flag": "ok"
+            }
+          }
+        },
+        {
+          "campaign_id": "2025-POST",
+          "sample_date": "2025-11-19",
+          "season": "post_monsoon",
+          "source": "CGWB",
+          "is_demo_data": true,
+          "parameters": {
+            "ph": {
+              "value": 7.3,
+              "unit": "pH units",
+              "quality_flag": "ok"
+            },
+            "fluoride": {
+              "value": 1.28,
+              "unit": "mg/L",
+              "quality_flag": "ok"
+            },
+            "nitrate": {
+              "value": 29.0,
+              "unit": "mg/L",
+              "quality_flag": "ok"
+            },
+            "ec": {
+              "value": 1760,
+              "unit": "µS/cm",
+              "quality_flag": "ok"
+            }
+          }
+        },
+        {
+          "campaign_id": "2026-PRE",
+          "sample_date": "2026-05-21",
+          "season": "pre_monsoon",
+          "source": "CGWB",
+          "is_demo_data": true,
+          "parameters": {
+            "ph": {
+              "value": 7.5,
+              "unit": "pH units",
+              "quality_flag": "ok"
+            },
+            "fluoride": {
+              "value": 1.36,
+              "unit": "mg/L",
+              "quality_flag": "ok"
+            },
+            "nitrate": {
+              "value": 32.0,
+              "unit": "mg/L",
+              "quality_flag": "ok"
+            },
+            "ec": {
+              "value": 1880,
+              "unit": "µS/cm",
+              "quality_flag": "ok"
+            }
+          }
+        },
+        {
+          "campaign_id": "2026-POST",
+          "sample_date": "2026-11-12",
+          "season": "post_monsoon",
+          "source": "CGWB",
+          "is_demo_data": true,
+          "parameters": {
+            "ph": {
+              "value": 7.4,
+              "unit": "pH units",
+              "quality_flag": "ok"
+            },
+            "fluoride": {
+              "value": 1.3,
+              "unit": "mg/L",
+              "quality_flag": "ok"
+            },
+            "nitrate": {
+              "value": 31.0,
+              "unit": "mg/L",
+              "quality_flag": "ok"
+            },
+            "ec": {
+              "value": 1820,
+              "unit": "µS/cm",
+              "quality_flag": "ok"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "station_code": "JOD003",
+      "name_en": "Bilara Limestone Demo Well",
+      "name_hi": "बिलाड़ा चूनापत्थर डेमो कुआं",
+      "district_en": "Jodhpur",
+      "district_hi": "जोधपुर",
+      "block_en": "Bilara (Demo Block)",
+      "block_hi": "बिलाड़ा (डेमो ब्लॉक)",
+      "location_description_en": "Eastern Bilara carbonate recharge corridor (fictional site)",
+      "location_description_hi": "पूर्वी बिलाड़ा कार्बोनेट पुनर्भरण गलियारा (काल्पनिक स्थल)",
+      "latitude": 26.182,
+      "longitude": 73.705,
+      "aquifer_type": "Limestone (Illustrative Demo)",
+      "well_depth_m": 54.0,
+      "source": "CGWB",
+      "is_demo_data": true,
+      "readings": [
+        {
+          "campaign_id": "2024-PRE",
+          "sample_date": "2024-05-14",
+          "season": "pre_monsoon",
+          "source": "CGWB",
+          "is_demo_data": true,
+          "parameters": {
+            "ph": {
+              "value": 7.4,
+              "unit": "pH units",
+              "quality_flag": "ok"
+            },
+            "fluoride": {
+              "value": 0.92,
+              "unit": "mg/L",
+              "quality_flag": "ok"
+            },
+            "nitrate": {
+              "value": 28.0,
+              "unit": "mg/L",
+              "quality_flag": "ok"
+            },
+            "ec": {
+              "value": 1480,
+              "unit": "µS/cm",
+              "quality_flag": "ok"
+            }
+          }
+        },
+        {
+          "campaign_id": "2024-POST",
+          "sample_date": "2024-11-11",
+          "season": "post_monsoon",
+          "source": "CGWB",
+          "is_demo_data": true,
+          "parameters": {
+            "ph": {
+              "value": 7.2,
+              "unit": "pH units",
+              "quality_flag": "ok"
+            },
+            "fluoride": {
+              "value": 0.78,
+              "unit": "mg/L",
+              "quality_flag": "ok"
+            },
+            "nitrate": {
+              "value": 23.0,
+              "unit": "mg/L",
+              "quality_flag": "ok"
+            },
+            "ec": {
+              "value": 1310,
+              "unit": "µS/cm",
+              "quality_flag": "ok"
+            }
+          }
+        },
+        {
+          "campaign_id": "2025-PRE",
+          "sample_date": "2025-05-17",
+          "season": "pre_monsoon",
+          "source": "CGWB",
+          "is_demo_data": true,
+          "parameters": {
+            "ph": {
+              "value": 7.5,
+              "unit": "pH units",
+              "quality_flag": "ok"
+            },
+            "fluoride": {
+              "value": 0.88,
+              "unit": "mg/L",
+              "quality_flag": "ok"
+            },
+            "nitrate": {
+              "value": 26.5,
+              "unit": "mg/L",
+              "quality_flag": "ok"
+            },
+            "ec": {
+              "value": 1420,
+              "unit": "µS/cm",
+              "quality_flag": "ok"
+            }
+          }
+        },
+        {
+          "campaign_id": "2025-POST",
+          "sample_date": "2025-11-15",
+          "season": "post_monsoon",
+          "source": "CGWB",
+          "is_demo_data": true,
+          "parameters": {
+            "ph": {
+              "value": 7.3,
+              "unit": "pH units",
+              "quality_flag": "ok"
+            },
+            "fluoride": {
+              "value": 0.76,
+              "unit": "mg/L",
+              "quality_flag": "ok"
+            },
+            "nitrate": {
+              "value": 22.0,
+              "unit": "mg/L",
+              "quality_flag": "ok"
+            },
+            "ec": {
+              "value": 1290,
+              "unit": "µS/cm",
+              "quality_flag": "ok"
+            }
+          }
+        },
+        {
+          "campaign_id": "2026-PRE",
+          "sample_date": "2026-05-19",
+          "season": "pre_monsoon",
+          "source": "CGWB",
+          "is_demo_data": true,
+          "parameters": {
+            "ph": {
+              "value": 7.4,
+              "unit": "pH units",
+              "quality_flag": "ok"
+            },
+            "fluoride": {
+              "value": 0.85,
+              "unit": "mg/L",
+              "quality_flag": "ok"
+            },
+            "nitrate": {
+              "value": 25.0,
+              "unit": "mg/L",
+              "quality_flag": "ok"
+            },
+            "ec": {
+              "value": 1390,
+              "unit": "µS/cm",
+              "quality_flag": "ok"
+            }
+          }
+        },
+        {
+          "campaign_id": "2026-POST",
+          "sample_date": "2026-11-14",
+          "season": "post_monsoon",
+          "source": "CGWB",
+          "is_demo_data": true,
+          "parameters": {
+            "ph": {
+              "value": 7.3,
+              "unit": "pH units",
+              "quality_flag": "ok"
+            },
+            "fluoride": {
+              "value": 0.8,
+              "unit": "mg/L",
+              "quality_flag": "ok"
+            },
+            "nitrate": {
+              "value": 24.0,
+              "unit": "mg/L",
+              "quality_flag": "ok"
+            },
+            "ec": {
+              "value": 1340,
+              "unit": "µS/cm",
+              "quality_flag": "ok"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "station_code": "JOD004",
+      "name_en": "Salawas Fringe Demo Piezometer",
+      "name_hi": "सालावास परिधि डेमो पीज़ोमीटर",
+      "district_en": "Jodhpur",
+      "district_hi": "जोधपुर",
+      "block_en": "Luni (Demo Block)",
+      "block_hi": "लूनी (डेमो ब्लॉक)",
+      "location_description_en": "Southern Jodhpur alluvial depression monitoring point (fictional site)",
+      "location_description_hi": "दक्षिणी जोधपुर जलोढ़ अवसाद निगरानी बिंदु (काल्पनिक स्थल)",
+      "latitude": 26.135,
+      "longitude": 72.978,
+      "aquifer_type": "Alluvium (Illustrative Demo)",
+      "well_depth_m": 46.0,
+      "source": "CGWB",
+      "is_demo_data": true,
+      "readings": [
+        {
+          "campaign_id": "2024-PRE",
+          "sample_date": "2024-05-15",
+          "season": "pre_monsoon",
+          "source": "CGWB",
+          "is_demo_data": true,
+          "parameters": {
+            "ph": {
+              "value": 8.2,
+              "unit": "pH units",
+              "quality_flag": "ok"
+            },
+            "fluoride": {
+              "value": 1.48,
+              "unit": "mg/L",
+              "quality_flag": "ok"
+            },
+            "nitrate": {
+              "value": 61.0,
+              "unit": "mg/L",
+              "quality_flag": "ok"
+            },
+            "ec": {
+              "value": 3890,
+              "unit": "µS/cm",
+              "quality_flag": "ok"
+            }
+          }
+        },
+        {
+          "campaign_id": "2024-POST",
+          "sample_date": "2024-11-13",
+          "season": "post_monsoon",
+          "source": "CGWB",
+          "is_demo_data": true,
+          "parameters": {
+            "ph": {
+              "value": 8.0,
+              "unit": "pH units",
+              "quality_flag": "ok"
+            },
+            "fluoride": {
+              "value": 1.32,
+              "unit": "mg/L",
+              "quality_flag": "ok"
+            },
+            "nitrate": {
+              "value": 52.0,
+              "unit": "mg/L",
+              "quality_flag": "ok"
+            },
+            "ec": {
+              "value": 3420,
+              "unit": "µS/cm",
+              "quality_flag": "ok"
+            }
+          }
+        },
+        {
+          "campaign_id": "2025-PRE",
+          "sample_date": "2025-05-18",
+          "season": "pre_monsoon",
+          "source": "CGWB",
+          "is_demo_data": true,
+          "parameters": {
+            "ph": {
+              "value": 8.3,
+              "unit": "pH units",
+              "quality_flag": "ok"
+            },
+            "fluoride": {
+              "value": 1.54,
+              "unit": "mg/L",
+              "quality_flag": "ok"
+            },
+            "nitrate": {
+              "value": 64.0,
+              "unit": "mg/L",
+              "quality_flag": "ok"
+            },
+            "ec": {
+              "value": 4010,
+              "unit": "µS/cm",
+              "quality_flag": "ok"
+            }
+          }
+        },
+        {
+          "campaign_id": "2025-POST",
+          "sample_date": "2025-11-16",
+          "season": "post_monsoon",
+          "source": "CGWB",
+          "is_demo_data": true,
+          "parameters": {
+            "ph": {
+              "value": 8.1,
+              "unit": "pH units",
+              "quality_flag": "ok"
+            },
+            "fluoride": {
+              "value": 1.38,
+              "unit": "mg/L",
+              "quality_flag": "ok"
+            },
+            "nitrate": {
+              "value": 55.0,
+              "unit": "mg/L",
+              "quality_flag": "ok"
+            },
+            "ec": {
+              "value": 3590,
+              "unit": "µS/cm",
+              "quality_flag": "ok"
+            }
+          }
+        },
+        {
+          "campaign_id": "2026-PRE",
+          "sample_date": "2026-05-17",
+          "season": "pre_monsoon",
+          "source": "CGWB",
+          "is_demo_data": true,
+          "parameters": {
+            "ph": {
+              "value": 8.2,
+              "unit": "pH units",
+              "quality_flag": "ok"
+            },
+            "fluoride": {
+              "value": 1.46,
+              "unit": "mg/L",
+              "quality_flag": "ok"
+            },
+            "nitrate": {
+              "value": 60.0,
+              "unit": "mg/L",
+              "quality_flag": "ok"
+            },
+            "ec": {
+              "value": 3820,
+              "unit": "µS/cm",
+              "quality_flag": "ok"
+            }
+          }
+        },
+        {
+          "campaign_id": "2026-POST",
+          "sample_date": "2026-11-10",
+          "season": "post_monsoon",
+          "source": "CGWB",
+          "is_demo_data": true,
+          "parameters": {
+            "ph": {
+              "value": 8.1,
+              "unit": "pH units",
+              "quality_flag": "ok"
+            },
+            "fluoride": {
+              "value": 1.4,
+              "unit": "mg/L",
+              "quality_flag": "ok"
+            },
+            "nitrate": {
+              "value": 58.0,
+              "unit": "mg/L",
+              "quality_flag": "ok"
+            },
+            "ec": {
+              "value": 3680,
+              "unit": "µS/cm",
+              "quality_flag": "ok"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "station_code": "JOD005",
+      "name_en": "Luni Alluvial Demo Point",
+      "name_hi": "लूनी जलोढ़ डेमो बिंदु",
+      "district_en": "Jodhpur",
+      "district_hi": "जोधपुर",
+      "block_en": "Luni (Demo Block)",
+      "block_hi": "लूनी (डेमो ब्लॉक)",
+      "location_description_en": "Seasonal Luni river flood-plain terrace well (fictional site)",
+      "location_description_hi": "मौसमी लूनी नदी बाढ़-मैदान क्षेत्र कुआं (काल्पनिक स्थल)",
+      "latitude": 25.995,
+      "longitude": 73.012,
+      "aquifer_type": "Alluvium (Illustrative Demo)",
+      "well_depth_m": 39.0,
+      "source": "CGWB",
+      "is_demo_data": true,
+      "readings": [
+        {
+          "campaign_id": "2024-PRE",
+          "sample_date": "2024-05-18",
+          "season": "pre_monsoon",
+          "source": "CGWB",
+          "is_demo_data": true,
+          "parameters": {
+            "ph": {
+              "value": 7.9,
+              "unit": "pH units",
+              "quality_flag": "ok"
+            },
+            "fluoride": {
+              "value": 1.18,
+              "unit": "mg/L",
+              "quality_flag": "ok"
+            },
+            "nitrate": {
+              "value": 66.0,
+              "unit": "mg/L",
+              "quality_flag": "ok"
+            },
+            "ec": {
+              "value": 2890,
+              "unit": "µS/cm",
+              "quality_flag": "ok"
+            }
+          }
+        },
+        {
+          "campaign_id": "2024-POST",
+          "sample_date": "2024-11-17",
+          "season": "post_monsoon",
+          "source": "CGWB",
+          "is_demo_data": true,
+          "parameters": {
+            "ph": {
+              "value": 7.7,
+              "unit": "pH units",
+              "quality_flag": "ok"
+            },
+            "fluoride": {
+              "value": 1.05,
+              "unit": "mg/L",
+              "quality_flag": "ok"
+            },
+            "nitrate": {
+              "value": 54.0,
+              "unit": "mg/L",
+              "quality_flag": "ok"
+            },
+            "ec": {
+              "value": 2610,
+              "unit": "µS/cm",
+              "quality_flag": "ok"
+            }
+          }
+        },
+        {
+          "campaign_id": "2025-PRE",
+          "sample_date": "2025-05-21",
+          "season": "pre_monsoon",
+          "source": "CGWB",
+          "is_demo_data": true,
+          "parameters": {
+            "ph": {
+              "value": 7.8,
+              "unit": "pH units",
+              "quality_flag": "ok"
+            },
+            "fluoride": {
+              "value": 1.15,
+              "unit": "mg/L",
+              "quality_flag": "ok"
+            },
+            "nitrate": {
+              "value": 64.0,
+              "unit": "mg/L",
+              "quality_flag": "ok"
+            },
+            "ec": {
+              "value": 2840,
+              "unit": "µS/cm",
+              "quality_flag": "ok"
+            }
+          }
+        },
+        {
+          "campaign_id": "2025-POST",
+          "sample_date": "2025-11-20",
+          "season": "post_monsoon",
+          "source": "CGWB",
+          "is_demo_data": true,
+          "parameters": {
+            "ph": {
+              "value": 7.8,
+              "unit": "pH units",
+              "quality_flag": "ok"
+            },
+            "fluoride": {
+              "value": 1.08,
+              "unit": "mg/L",
+              "quality_flag": "ok"
+            },
+            "nitrate": {
+              "value": 59.0,
+              "unit": "mg/L",
+              "quality_flag": "ok"
+            },
+            "ec": {
+              "value": 2690,
+              "unit": "µS/cm",
+              "quality_flag": "ok"
+            }
+          }
+        },
+        {
+          "campaign_id": "2026-POST",
+          "sample_date": "2026-11-15",
+          "season": "post_monsoon",
+          "source": "CGWB",
+          "is_demo_data": true,
+          "parameters": {
+            "ph": {
+              "value": 7.8,
+              "unit": "pH units",
+              "quality_flag": "ok"
+            },
+            "fluoride": {
+              "value": 1.1,
+              "unit": "mg/L",
+              "quality_flag": "ok"
+            },
+            "nitrate": {
+              "value": 62.0,
+              "unit": "mg/L",
+              "quality_flag": "ok"
+            },
+            "ec": {
+              "value": 2750,
+              "unit": "µS/cm",
+              "quality_flag": "ok"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "station_code": "JOD006",
+      "name_en": "Shergarh Arid Demo Station",
+      "name_hi": "शेरगढ़ शुष्क डेमो स्टेशन",
+      "district_en": "Jodhpur",
+      "district_hi": "जोधपुर",
+      "block_en": "Shergarh (Demo Block)",
+      "block_hi": "शेरगढ़ (डेमो ब्लॉक)",
+      "location_description_en": "Western desert sandstone plateau monitoring point (fictional site)",
+      "location_description_hi": "पश्चिमी मरुस्थलीय बलुआ पत्थर पठार निगरानी बिंदु (काल्पनिक स्थल)",
+      "latitude": 26.328,
+      "longitude": 72.295,
+      "aquifer_type": "Sandstone (Illustrative Demo)",
+      "well_depth_m": 95.0,
+      "source": "CGWB",
+      "is_demo_data": true,
+      "readings": [
+        {
+          "campaign_id": "2024-PRE",
+          "sample_date": "2024-05-22",
+          "season": "pre_monsoon",
+          "source": "CGWB",
+          "is_demo_data": true,
+          "parameters": {
+            "ph": {
+              "value": 7.6,
+              "unit": "pH units",
+              "quality_flag": "ok"
+            },
+            "fluoride": {
+              "value": 0.94,
+              "unit": "mg/L",
+              "quality_flag": "ok"
+            },
+            "nitrate": {
+              "value": 32.0,
+              "unit": "mg/L",
+              "quality_flag": "ok"
+            },
+            "ec": {
+              "value": 1780,
+              "unit": "µS/cm",
+              "quality_flag": "ok"
+            }
+          }
+        },
+        {
+          "campaign_id": "2024-POST",
+          "sample_date": "2024-11-19",
+          "season": "post_monsoon",
+          "source": "CGWB",
+          "is_demo_data": true,
+          "parameters": {
+            "ph": {
+              "value": 7.5,
+              "unit": "pH units",
+              "quality_flag": "ok"
+            },
+            "fluoride": {
+              "value": 0.89,
+              "unit": "mg/L",
+              "quality_flag": "ok"
+            },
+            "nitrate": {
+              "value": 28.0,
+              "unit": "mg/L",
+              "quality_flag": "ok"
+            },
+            "ec": {
+              "value": 1620,
+              "unit": "µS/cm",
+              "quality_flag": "ok"
+            }
+          }
+        },
+        {
+          "campaign_id": "2025-PRE",
+          "sample_date": "2025-05-24",
+          "season": "pre_monsoon",
+          "source": "CGWB",
+          "is_demo_data": true,
+          "parameters": {
+            "ph": {
+              "value": 7.6,
+              "unit": "pH units",
+              "quality_flag": "ok"
+            },
+            "fluoride": {
+              "value": 0.96,
+              "unit": "mg/L",
+              "quality_flag": "ok"
+            },
+            "nitrate": {
+              "value": 31.0,
+              "unit": "mg/L",
+              "quality_flag": "ok"
+            },
+            "ec": {
+              "value": 1710,
+              "unit": "µS/cm",
+              "quality_flag": "ok"
+            }
+          }
+        },
+        {
+          "campaign_id": "2025-POST",
+          "sample_date": "2025-11-21",
+          "season": "post_monsoon",
+          "source": "CGWB",
+          "is_demo_data": true,
+          "parameters": {
+            "ph": {
+              "value": 7.4,
+              "unit": "pH units",
+              "quality_flag": "ok"
+            },
+            "fluoride": {
+              "value": 0.91,
+              "unit": "mg/L",
+              "quality_flag": "ok"
+            },
+            "nitrate": {
+              "value": 27.5,
+              "unit": "mg/L",
+              "quality_flag": "ok"
+            },
+            "ec": {
+              "value": 1600,
+              "unit": "µS/cm",
+              "quality_flag": "ok"
+            }
+          }
+        },
+        {
+          "campaign_id": "2026-POST",
+          "sample_date": "2026-11-08",
+          "season": "post_monsoon",
+          "source": "CGWB",
+          "is_demo_data": true,
+          "parameters": {
+            "ph": {
+              "value": 7.5,
+              "unit": "pH units",
+              "quality_flag": "ok"
+            },
+            "fluoride": {
+              "value": null,
+              "unit": "mg/L",
+              "quality_flag": "not_analyzed"
+            },
+            "nitrate": {
+              "value": 29.0,
+              "unit": "mg/L",
+              "quality_flag": "ok"
+            },
+            "ec": {
+              "value": 1650,
+              "unit": "µS/cm",
+              "quality_flag": "ok"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "station_code": "JOD007",
+      "name_en": "Phalodi Desert Demo Point",
+      "name_hi": "फलोदी मरुस्थल डेमो बिंदु",
+      "district_en": "Jodhpur",
+      "district_hi": "जोधपुर",
+      "block_en": "Phalodi (Demo Block)",
+      "block_hi": "फलोदी (डेमो ब्लॉक)",
+      "location_description_en": "North-western arid zone borewell awaiting latest laboratory assay (fictional site)",
+      "location_description_hi": "उत्तर-पश्चिमी शुष्क क्षेत्र बोरवेल जिसकी नवीनतम प्रयोगशाला जांच लंबित है (काल्पनिक स्थल)",
+      "latitude": 27.131,
+      "longitude": 72.368,
+      "aquifer_type": "Sandstone (Illustrative Demo)",
+      "well_depth_m": 112.0,
+      "source": "CGWB",
+      "is_demo_data": true,
+      "readings": [
+        {
+          "campaign_id": "2024-PRE",
+          "sample_date": "2024-05-23",
+          "season": "pre_monsoon",
+          "source": "CGWB",
+          "is_demo_data": true,
+          "parameters": {
+            "ph": {
+              "value": 7.7,
+              "unit": "pH units",
+              "quality_flag": "ok"
+            },
+            "fluoride": {
+              "value": 1.12,
+              "unit": "mg/L",
+              "quality_flag": "ok"
+            },
+            "nitrate": {
+              "value": 40.0,
+              "unit": "mg/L",
+              "quality_flag": "ok"
+            },
+            "ec": {
+              "value": 2540,
+              "unit": "µS/cm",
+              "quality_flag": "ok"
+            }
+          }
+        },
+        {
+          "campaign_id": "2024-POST",
+          "sample_date": "2024-11-20",
+          "season": "post_monsoon",
+          "source": "CGWB",
+          "is_demo_data": true,
+          "parameters": {
+            "ph": {
+              "value": 7.6,
+              "unit": "pH units",
+              "quality_flag": "ok"
+            },
+            "fluoride": {
+              "value": 1.04,
+              "unit": "mg/L",
+              "quality_flag": "ok"
+            },
+            "nitrate": {
+              "value": 36.0,
+              "unit": "mg/L",
+              "quality_flag": "ok"
+            },
+            "ec": {
+              "value": 2410,
+              "unit": "µS/cm",
+              "quality_flag": "ok"
+            }
+          }
+        },
+        {
+          "campaign_id": "2025-PRE",
+          "sample_date": "2025-05-25",
+          "season": "pre_monsoon",
+          "source": "CGWB",
+          "is_demo_data": true,
+          "parameters": {
+            "ph": {
+              "value": 7.8,
+              "unit": "pH units",
+              "quality_flag": "ok"
+            },
+            "fluoride": {
+              "value": 1.16,
+              "unit": "mg/L",
+              "quality_flag": "ok"
+            },
+            "nitrate": {
+              "value": 41.5,
+              "unit": "mg/L",
+              "quality_flag": "ok"
+            },
+            "ec": {
+              "value": 2600,
+              "unit": "µS/cm",
+              "quality_flag": "ok"
+            }
+          }
+        },
+        {
+          "campaign_id": "2026-POST",
+          "sample_date": "2026-11-16",
+          "season": "post_monsoon",
+          "source": "CGWB",
+          "is_demo_data": true,
+          "parameters": {
+            "ph": {
+              "value": null,
+              "unit": "pH units",
+              "quality_flag": "not_analyzed"
+            },
+            "fluoride": {
+              "value": null,
+              "unit": "mg/L",
+              "quality_flag": "not_analyzed"
+            },
+            "nitrate": {
+              "value": null,
+              "unit": "mg/L",
+              "quality_flag": "not_analyzed"
+            },
+            "ec": {
+              "value": null,
+              "unit": "µS/cm",
+              "quality_flag": "not_analyzed"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "station_code": "BAR001",
+      "name_en": "Pachpadra Basin Demo Well",
+      "name_hi": "पचपदरा बेसिन डेमो कुआं",
+      "district_en": "Barmer",
+      "district_hi": "बाड़मेर",
+      "block_en": "Pachpadra (Demo Block)",
+      "block_hi": "पचपदरा (डेमो ब्लॉक)",
+      "location_description_en": "Saline playa-margin observation well (fictional site)",
+      "location_description_hi": "लवणीय प्लाया-सीमा अवलोकन कुआं (काल्पनिक स्थल)",
+      "latitude": 25.926,
+      "longitude": 72.244,
+      "aquifer_type": "Younger Alluvium (Illustrative Demo)",
+      "well_depth_m": 42.0,
+      "source": "CGWB",
+      "is_demo_data": true,
+      "readings": [
+        {
+          "campaign_id": "2024-PRE",
+          "sample_date": "2024-05-15",
+          "season": "pre_monsoon",
+          "source": "CGWB",
+          "is_demo_data": true,
+          "parameters": {
+            "ph": {
+              "value": 8.7,
+              "unit": "pH units",
+              "quality_flag": "ok"
+            },
+            "fluoride": {
+              "value": 1.85,
+              "unit": "mg/L",
+              "quality_flag": "ok"
+            },
+            "nitrate": {
+              "value": 52.0,
+              "unit": "mg/L",
+              "quality_flag": "ok"
+            },
+            "ec": {
+              "value": 4480,
+              "unit": "µS/cm",
+              "quality_flag": "ok"
+            }
+          }
+        },
+        {
+          "campaign_id": "2024-POST",
+          "sample_date": "2024-11-14",
+          "season": "post_monsoon",
+          "source": "CGWB",
+          "is_demo_data": true,
+          "parameters": {
+            "ph": {
+              "value": 8.5,
+              "unit": "pH units",
+              "quality_flag": "ok"
+            },
+            "fluoride": {
+              "value": 1.62,
+              "unit": "mg/L",
+              "quality_flag": "ok"
+            },
+            "nitrate": {
+              "value": 46.5,
+              "unit": "mg/L",
+              "quality_flag": "ok"
+            },
+            "ec": {
+              "value": 4120,
+              "unit": "µS/cm",
+              "quality_flag": "ok"
+            }
+          }
+        },
+        {
+          "campaign_id": "2025-PRE",
+          "sample_date": "2025-05-19",
+          "season": "pre_monsoon",
+          "source": "CGWB",
+          "is_demo_data": true,
+          "parameters": {
+            "ph": {
+              "value": 8.6,
+              "unit": "pH units",
+              "quality_flag": "ok"
+            },
+            "fluoride": {
+              "value": 1.78,
+              "unit": "mg/L",
+              "quality_flag": "ok"
+            },
+            "nitrate": {
+              "value": 51.0,
+              "unit": "mg/L",
+              "quality_flag": "ok"
+            },
+            "ec": {
+              "value": 4360,
+              "unit": "µS/cm",
+              "quality_flag": "ok"
+            }
+          }
+        },
+        {
+          "campaign_id": "2026-POST",
+          "sample_date": "2026-11-11",
+          "season": "post_monsoon",
+          "source": "CGWB",
+          "is_demo_data": true,
+          "parameters": {
+            "ph": {
+              "value": 8.6,
+              "unit": "pH units",
+              "quality_flag": "ok"
+            },
+            "fluoride": {
+              "value": 1.7,
+              "unit": "mg/L",
+              "quality_flag": "ok"
+            },
+            "nitrate": {
+              "value": 49.0,
+              "unit": "mg/L",
+              "quality_flag": "ok"
+            },
+            "ec": {
+              "value": 4210,
+              "unit": "µS/cm",
+              "quality_flag": "ok"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "station_code": "BAR002",
+      "name_en": "Siwana Piedmont Demo Station",
+      "name_hi": "सिवाना गिरिपद डेमो स्टेशन",
+      "district_en": "Barmer",
+      "district_hi": "बाड़मेर",
+      "block_en": "Siwana (Demo Block)",
+      "block_hi": "सिवाना (डेमो ब्लॉक)",
+      "location_description_en": "Rhyolite hill-foot freshwater recharge zone (fictional site)",
+      "location_description_hi": "पहाड़ी तलहटी मीठे पानी पुनर्भरण क्षेत्र (काल्पनिक स्थल)",
+      "latitude": 25.654,
+      "longitude": 72.418,
+      "aquifer_type": "Weathered Rhyolite (Illustrative Demo)",
+      "well_depth_m": 51.0,
+      "source": "CGWB",
+      "is_demo_data": true,
+      "readings": [
+        {
+          "campaign_id": "2024-PRE",
+          "sample_date": "2024-05-16",
+          "season": "pre_monsoon",
+          "source": "CGWB",
+          "is_demo_data": true,
+          "parameters": {
+            "ph": {
+              "value": 7.3,
+              "unit": "pH units",
+              "quality_flag": "ok"
+            },
+            "fluoride": {
+              "value": 0.72,
+              "unit": "mg/L",
+              "quality_flag": "ok"
+            },
+            "nitrate": {
+              "value": 22.0,
+              "unit": "mg/L",
+              "quality_flag": "ok"
+            },
+            "ec": {
+              "value": 1240,
+              "unit": "µS/cm",
+              "quality_flag": "ok"
+            }
+          }
+        },
+        {
+          "campaign_id": "2024-POST",
+          "sample_date": "2024-11-15",
+          "season": "post_monsoon",
+          "source": "CGWB",
+          "is_demo_data": true,
+          "parameters": {
+            "ph": {
+              "value": 7.1,
+              "unit": "pH units",
+              "quality_flag": "ok"
+            },
+            "fluoride": {
+              "value": 0.62,
+              "unit": "mg/L",
+              "quality_flag": "ok"
+            },
+            "nitrate": {
+              "value": 18.0,
+              "unit": "mg/L",
+              "quality_flag": "ok"
+            },
+            "ec": {
+              "value": 1080,
+              "unit": "µS/cm",
+              "quality_flag": "ok"
+            }
+          }
+        },
+        {
+          "campaign_id": "2025-PRE",
+          "sample_date": "2025-05-20",
+          "season": "pre_monsoon",
+          "source": "CGWB",
+          "is_demo_data": true,
+          "parameters": {
+            "ph": {
+              "value": 7.3,
+              "unit": "pH units",
+              "quality_flag": "ok"
+            },
+            "fluoride": {
+              "value": 0.7,
+              "unit": "mg/L",
+              "quality_flag": "ok"
+            },
+            "nitrate": {
+              "value": 21.0,
+              "unit": "mg/L",
+              "quality_flag": "ok"
+            },
+            "ec": {
+              "value": 1190,
+              "unit": "µS/cm",
+              "quality_flag": "ok"
+            }
+          }
+        },
+        {
+          "campaign_id": "2026-POST",
+          "sample_date": "2026-11-13",
+          "season": "post_monsoon",
+          "source": "CGWB",
+          "is_demo_data": true,
+          "parameters": {
+            "ph": {
+              "value": 7.2,
+              "unit": "pH units",
+              "quality_flag": "ok"
+            },
+            "fluoride": {
+              "value": 0.65,
+              "unit": "mg/L",
+              "quality_flag": "ok"
+            },
+            "nitrate": {
+              "value": 19.5,
+              "unit": "mg/L",
+              "quality_flag": "ok"
+            },
+            "ec": {
+              "value": 1120,
+              "unit": "µS/cm",
+              "quality_flag": "ok"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "station_code": "NAG001",
+      "name_en": "Merta Road Demo Piezometer",
+      "name_hi": "मेड़ता रोड डेमो पीज़ोमीटर",
+      "district_en": "Nagaur",
+      "district_hi": "नागौर",
+      "block_en": "Merta (Demo Block)",
+      "block_hi": "मेड़ता (डेमो ब्लॉक)",
+      "location_description_en": "Dolomite-limestone transitional zone monitoring point (fictional site)",
+      "location_description_hi": "डोलोमाइट-चूनापत्थर संक्रमण क्षेत्र निगरानी बिंदु (काल्पनिक स्थल)",
+      "latitude": 26.715,
+      "longitude": 73.922,
+      "aquifer_type": "Limestone (Illustrative Demo)",
+      "well_depth_m": 64.0,
+      "source": "CGWB",
+      "is_demo_data": true,
+      "readings": [
+        {
+          "campaign_id": "2024-PRE",
+          "sample_date": "2024-05-17",
+          "season": "pre_monsoon",
+          "source": "CGWB",
+          "is_demo_data": true,
+          "parameters": {
+            "ph": {
+              "value": 7.8,
+              "unit": "pH units",
+              "quality_flag": "ok"
+            },
+            "fluoride": {
+              "value": 1.42,
+              "unit": "mg/L",
+              "quality_flag": "ok"
+            },
+            "nitrate": {
+              "value": 43.0,
+              "unit": "mg/L",
+              "quality_flag": "ok"
+            },
+            "ec": {
+              "value": 2320,
+              "unit": "µS/cm",
+              "quality_flag": "ok"
+            }
+          }
+        },
+        {
+          "campaign_id": "2024-POST",
+          "sample_date": "2024-11-12",
+          "season": "post_monsoon",
+          "source": "CGWB",
+          "is_demo_data": true,
+          "parameters": {
+            "ph": {
+              "value": 7.6,
+              "unit": "pH units",
+              "quality_flag": "ok"
+            },
+            "fluoride": {
+              "value": 1.31,
+              "unit": "mg/L",
+              "quality_flag": "ok"
+            },
+            "nitrate": {
+              "value": 39.0,
+              "unit": "mg/L",
+              "quality_flag": "ok"
+            },
+            "ec": {
+              "value": 2110,
+              "unit": "µS/cm",
+              "quality_flag": "ok"
+            }
+          }
+        },
+        {
+          "campaign_id": "2025-PRE",
+          "sample_date": "2025-05-18",
+          "season": "pre_monsoon",
+          "source": "CGWB",
+          "is_demo_data": true,
+          "parameters": {
+            "ph": {
+              "value": 7.8,
+              "unit": "pH units",
+              "quality_flag": "ok"
+            },
+            "fluoride": {
+              "value": 1.39,
+              "unit": "mg/L",
+              "quality_flag": "ok"
+            },
+            "nitrate": {
+              "value": 42.0,
+              "unit": "mg/L",
+              "quality_flag": "ok"
+            },
+            "ec": {
+              "value": 2250,
+              "unit": "µS/cm",
+              "quality_flag": "ok"
+            }
+          }
+        },
+        {
+          "campaign_id": "2026-POST",
+          "sample_date": "2026-11-09",
+          "season": "post_monsoon",
+          "source": "CGWB",
+          "is_demo_data": true,
+          "parameters": {
+            "ph": {
+              "value": 7.7,
+              "unit": "pH units",
+              "quality_flag": "ok"
+            },
+            "fluoride": {
+              "value": 1.35,
+              "unit": "mg/L",
+              "quality_flag": "ok"
+            },
+            "nitrate": {
+              "value": 41.0,
+              "unit": "mg/L",
+              "quality_flag": "ok"
+            },
+            "ec": {
+              "value": 2180,
+              "unit": "µS/cm",
+              "quality_flag": "ok"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "station_code": "NAG002",
+      "name_en": "Didwana Salt-Fringe Demo Well",
+      "name_hi": "डीडवाना लवण-सीमा डेमो कुआं",
+      "district_en": "Nagaur",
+      "district_hi": "नागौर",
+      "block_en": "Didwana (Demo Block)",
+      "block_hi": "डीडवाना (डेमो ब्लॉक)",
+      "location_description_en": "Inland saline fringe station with recent probe calibration anomaly (fictional site)",
+      "location_description_hi": "अंतर्देशीय लवणीय सीमा स्टेशन जहां हालिया सेंसर अंशांकन विसंगति दर्ज है (काल्पनिक स्थल)",
+      "latitude": 27.398,
+      "longitude": 74.571,
+      "aquifer_type": "Alluvium-Schist (Illustrative Demo)",
+      "well_depth_m": 48.0,
+      "source": "CGWB",
+      "is_demo_data": true,
+      "readings": [
+        {
+          "campaign_id": "2024-PRE",
+          "sample_date": "2024-05-19",
+          "season": "pre_monsoon",
+          "source": "CGWB",
+          "is_demo_data": true,
+          "parameters": {
+            "ph": {
+              "value": 7.9,
+              "unit": "pH units",
+              "quality_flag": "ok"
+            },
+            "fluoride": {
+              "value": 1.4,
+              "unit": "mg/L",
+              "quality_flag": "ok"
+            },
+            "nitrate": {
+              "value": 37.0,
+              "unit": "mg/L",
+              "quality_flag": "ok"
+            },
+            "ec": {
+              "value": 2820,
+              "unit": "µS/cm",
+              "quality_flag": "ok"
+            }
+          }
+        },
+        {
+          "campaign_id": "2025-POST",
+          "sample_date": "2025-11-17",
+          "season": "post_monsoon",
+          "source": "CGWB",
+          "is_demo_data": true,
+          "parameters": {
+            "ph": {
+              "value": 7.8,
+              "unit": "pH units",
+              "quality_flag": "ok"
+            },
+            "fluoride": {
+              "value": 1.32,
+              "unit": "mg/L",
+              "quality_flag": "ok"
+            },
+            "nitrate": {
+              "value": 34.0,
+              "unit": "mg/L",
+              "quality_flag": "ok"
+            },
+            "ec": {
+              "value": 2650,
+              "unit": "µS/cm",
+              "quality_flag": "ok"
+            }
+          }
+        },
+        {
+          "campaign_id": "2026-POST",
+          "sample_date": "2026-11-07",
+          "season": "post_monsoon",
+          "source": "CGWB",
+          "is_demo_data": true,
+          "parameters": {
+            "ph": {
+              "value": 7.8,
+              "unit": "pH units",
+              "quality_flag": "ok"
+            },
+            "fluoride": {
+              "value": 1.3,
+              "unit": "mg/L",
+              "quality_flag": "uncertain"
+            },
+            "nitrate": {
+              "value": 35.0,
+              "unit": "mg/L",
+              "quality_flag": "ok"
+            },
+            "ec": {
+              "value": 2710,
+              "unit": "mg/L",
+              "quality_flag": "ok"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "station_code": "PAL001",
+      "name_en": "Sojat Plain Demo Borewell",
+      "name_hi": "सोजत मैदान डेमो बोरवेल",
+      "district_en": "Pali",
+      "district_hi": "पाली",
+      "block_en": "Sojat (Demo Block)",
+      "block_hi": "सोजत (डेमो ब्लॉक)",
+      "location_description_en": "Eastern piedmont alluvial observation borewell (fictional site)",
+      "location_description_hi": "पूर्वी गिरिपद जलोढ़ अवलोकन बोरवेल (काल्पनिक स्थल)",
+      "latitude": 25.924,
+      "longitude": 73.665,
+      "aquifer_type": "Limestone-Alluvium (Illustrative Demo)",
+      "well_depth_m": 44.0,
+      "source": "CGWB",
+      "is_demo_data": true,
+      "readings": [
+        {
+          "campaign_id": "2024-PRE",
+          "sample_date": "2024-05-14",
+          "season": "pre_monsoon",
+          "source": "CGWB",
+          "is_demo_data": true,
+          "parameters": {
+            "ph": {
+              "value": 7.5,
+              "unit": "pH units",
+              "quality_flag": "ok"
+            },
+            "fluoride": {
+              "value": 0.96,
+              "unit": "mg/L",
+              "quality_flag": "ok"
+            },
+            "nitrate": {
+              "value": 30.0,
+              "unit": "mg/L",
+              "quality_flag": "ok"
+            },
+            "ec": {
+              "value": 1590,
+              "unit": "µS/cm",
+              "quality_flag": "ok"
+            }
+          }
+        },
+        {
+          "campaign_id": "2024-POST",
+          "sample_date": "2024-11-11",
+          "season": "post_monsoon",
+          "source": "CGWB",
+          "is_demo_data": true,
+          "parameters": {
+            "ph": {
+              "value": 7.3,
+              "unit": "pH units",
+              "quality_flag": "ok"
+            },
+            "fluoride": {
+              "value": 0.84,
+              "unit": "mg/L",
+              "quality_flag": "ok"
+            },
+            "nitrate": {
+              "value": 25.0,
+              "unit": "mg/L",
+              "quality_flag": "ok"
+            },
+            "ec": {
+              "value": 1410,
+              "unit": "µS/cm",
+              "quality_flag": "ok"
+            }
+          }
+        },
+        {
+          "campaign_id": "2025-PRE",
+          "sample_date": "2025-05-16",
+          "season": "pre_monsoon",
+          "source": "CGWB",
+          "is_demo_data": true,
+          "parameters": {
+            "ph": {
+              "value": 7.5,
+              "unit": "pH units",
+              "quality_flag": "ok"
+            },
+            "fluoride": {
+              "value": 0.93,
+              "unit": "mg/L",
+              "quality_flag": "ok"
+            },
+            "nitrate": {
+              "value": 29.0,
+              "unit": "mg/L",
+              "quality_flag": "ok"
+            },
+            "ec": {
+              "value": 1530,
+              "unit": "µS/cm",
+              "quality_flag": "ok"
+            }
+          }
+        },
+        {
+          "campaign_id": "2026-POST",
+          "sample_date": "2026-11-12",
+          "season": "post_monsoon",
+          "source": "CGWB",
+          "is_demo_data": true,
+          "parameters": {
+            "ph": {
+              "value": 7.4,
+              "unit": "pH units",
+              "quality_flag": "ok"
+            },
+            "fluoride": {
+              "value": 0.9,
+              "unit": "mg/L",
+              "quality_flag": "ok"
+            },
+            "nitrate": {
+              "value": 27.0,
+              "unit": "mg/L",
+              "quality_flag": "ok"
+            },
+            "ec": {
+              "value": 1490,
+              "unit": "µS/cm",
+              "quality_flag": "ok"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "station_code": "PAL002",
+      "name_en": "Jaitaran Channel Demo Station",
+      "name_hi": "जैतारण चैनल डेमो स्टेशन",
+      "district_en": "Pali",
+      "district_hi": "पाली",
+      "block_en": "Jaitaran (Demo Block)",
+      "block_hi": "जैतारण (डेमो ब्लॉक)",
+      "location_description_en": "Granite-gneiss recharge valley observation point (fictional site)",
+      "location_description_hi": "ग्रेनाइट-नीस पुनर्भरण घाटी अवलोकन बिंदु (काल्पनिक स्थल)",
+      "latitude": 26.198,
+      "longitude": 73.938,
+      "aquifer_type": "Gneiss-Granite (Illustrative Demo)",
+      "well_depth_m": 57.0,
+      "source": "CGWB",
+      "is_demo_data": true,
+      "readings": [
+        {
+          "campaign_id": "2024-PRE",
+          "sample_date": "2024-05-15",
+          "season": "pre_monsoon",
+          "source": "CGWB",
+          "is_demo_data": true,
+          "parameters": {
+            "ph": {
+              "value": 8.0,
+              "unit": "pH units",
+              "quality_flag": "ok"
+            },
+            "fluoride": {
+              "value": 1.34,
+              "unit": "mg/L",
+              "quality_flag": "ok"
+            },
+            "nitrate": {
+              "value": 39.0,
+              "unit": "mg/L",
+              "quality_flag": "ok"
+            },
+            "ec": {
+              "value": 2480,
+              "unit": "µS/cm",
+              "quality_flag": "ok"
+            }
+          }
+        },
+        {
+          "campaign_id": "2024-POST",
+          "sample_date": "2024-11-12",
+          "season": "post_monsoon",
+          "source": "CGWB",
+          "is_demo_data": true,
+          "parameters": {
+            "ph": {
+              "value": 7.8,
+              "unit": "pH units",
+              "quality_flag": "ok"
+            },
+            "fluoride": {
+              "value": 1.21,
+              "unit": "mg/L",
+              "quality_flag": "ok"
+            },
+            "nitrate": {
+              "value": 34.0,
+              "unit": "mg/L",
+              "quality_flag": "ok"
+            },
+            "ec": {
+              "value": 2270,
+              "unit": "µS/cm",
+              "quality_flag": "ok"
+            }
+          }
+        },
+        {
+          "campaign_id": "2025-PRE",
+          "sample_date": "2025-05-18",
+          "season": "pre_monsoon",
+          "source": "CGWB",
+          "is_demo_data": true,
+          "parameters": {
+            "ph": {
+              "value": 8.0,
+              "unit": "pH units",
+              "quality_flag": "ok"
+            },
+            "fluoride": {
+              "value": 1.3,
+              "unit": "mg/L",
+              "quality_flag": "ok"
+            },
+            "nitrate": {
+              "value": 37.5,
+              "unit": "mg/L",
+              "quality_flag": "ok"
+            },
+            "ec": {
+              "value": 2410,
+              "unit": "µS/cm",
+              "quality_flag": "ok"
+            }
+          }
+        },
+        {
+          "campaign_id": "2026-POST",
+          "sample_date": "2026-11-14",
+          "season": "post_monsoon",
+          "source": "CGWB",
+          "is_demo_data": true,
+          "parameters": {
+            "ph": {
+              "value": 7.9,
+              "unit": "pH units",
+              "quality_flag": "ok"
+            },
+            "fluoride": {
+              "value": 1.25,
+              "unit": "mg/L",
+              "quality_flag": "ok"
+            },
+            "nitrate": {
+              "value": 36.0,
+              "unit": "mg/L",
+              "quality_flag": "ok"
+            },
+            "ec": {
+              "value": 2340,
+              "unit": "µS/cm",
+              "quality_flag": "ok"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "station_code": "JAI001",
+      "name_en": "Pokhran Margin Demo Station",
+      "name_hi": "पोकरण सीमांत डेमो स्टेशन",
+      "district_en": "Jaisalmer",
+      "district_hi": "जैसलमेर",
+      "block_en": "Sankra (Demo Block)",
+      "block_hi": "सांकड़ा (डेमो ब्लॉक)",
+      "location_description_en": "Deep arid sandstone aquifer observation station (fictional site)",
+      "location_description_hi": "गहरे शुष्क बलुआ पत्थर जलभृत अवलोकन स्टेशन (काल्पनिक स्थल)",
+      "latitude": 26.921,
+      "longitude": 71.918,
+      "aquifer_type": "Lathi Sandstone (Illustrative Demo)",
+      "well_depth_m": 128.0,
+      "source": "CGWB",
+      "is_demo_data": true,
+      "readings": [
+        {
+          "campaign_id": "2024-PRE",
+          "sample_date": "2024-05-24",
+          "season": "pre_monsoon",
+          "source": "CGWB",
+          "is_demo_data": true,
+          "parameters": {
+            "ph": {
+              "value": 8.3,
+              "unit": "pH units",
+              "quality_flag": "ok"
+            },
+            "fluoride": {
+              "value": 1.49,
+              "unit": "mg/L",
+              "quality_flag": "ok"
+            },
+            "nitrate": {
+              "value": 44.0,
+              "unit": "mg/L",
+              "quality_flag": "ok"
+            },
+            "ec": {
+              "value": 3420,
+              "unit": "µS/cm",
+              "quality_flag": "ok"
+            }
+          }
+        },
+        {
+          "campaign_id": "2024-POST",
+          "sample_date": "2024-11-21",
+          "season": "post_monsoon",
+          "source": "CGWB",
+          "is_demo_data": true,
+          "parameters": {
+            "ph": {
+              "value": 8.1,
+              "unit": "pH units",
+              "quality_flag": "ok"
+            },
+            "fluoride": {
+              "value": 1.4,
+              "unit": "mg/L",
+              "quality_flag": "ok"
+            },
+            "nitrate": {
+              "value": 40.0,
+              "unit": "mg/L",
+              "quality_flag": "ok"
+            },
+            "ec": {
+              "value": 3180,
+              "unit": "µS/cm",
+              "quality_flag": "ok"
+            }
+          }
+        },
+        {
+          "campaign_id": "2025-PRE",
+          "sample_date": "2025-05-26",
+          "season": "pre_monsoon",
+          "source": "CGWB",
+          "is_demo_data": true,
+          "parameters": {
+            "ph": {
+              "value": 8.2,
+              "unit": "pH units",
+              "quality_flag": "ok"
+            },
+            "fluoride": {
+              "value": 1.47,
+              "unit": "mg/L",
+              "quality_flag": "ok"
+            },
+            "nitrate": {
+              "value": 43.0,
+              "unit": "mg/L",
+              "quality_flag": "ok"
+            },
+            "ec": {
+              "value": 3340,
+              "unit": "µS/cm",
+              "quality_flag": "ok"
+            }
+          }
+        },
+        {
+          "campaign_id": "2026-POST",
+          "sample_date": "2026-11-15",
+          "season": "post_monsoon",
+          "source": "CGWB",
+          "is_demo_data": true,
+          "parameters": {
+            "ph": {
+              "value": 8.2,
+              "unit": "pH units",
+              "quality_flag": "ok"
+            },
+            "fluoride": {
+              "value": 1.45,
+              "unit": "mg/L",
+              "quality_flag": "ok"
+            },
+            "nitrate": {
+              "value": 42.0,
+              "unit": "mg/L",
+              "quality_flag": "ok"
+            },
+            "ec": {
+              "value": 3250,
+              "unit": "µS/cm",
+              "quality_flag": "ok"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "station_code": "RJ-2015",
+      "name_en": "Pabupura Road Near Civil Air Port, Jodhpur (Mangilal Rathor)",
+      "name_hi": "जोधपुर निगरानी केंद्र (2015)",
+      "district_en": "Jodhpur",
+      "district_hi": "जोधपुर",
+      "block_en": "Jodhpur (CGWB Dataset)",
+      "block_hi": "जोधपुर (CGWB डेटासेट)",
+      "location_description_en": "Pabupura Road Near Civil Air Port, Jodhpur (Mangilal Rathor) (Uploaded CGWB/NWMP 2017–2021 dataset)",
+      "location_description_hi": "जोधपुर भूजल निगरानी केंद्र (2015) — अपलोड किया गया डेटासेट",
+      "latitude": 26.3023,
+      "longitude": 73.033,
+      "aquifer_type": "Alluvium / Sandstone (CGWB)",
+      "well_depth_m": 60.0,
+      "source": "CGWB",
+      "is_demo_data": true,
+      "readings": [
+        {
+          "campaign_id": "2017-PRE",
+          "sample_date": "2017-05-15",
+          "season": "pre_monsoon",
+          "source": "CGWB",
+          "is_demo_data": true,
+          "parameters": {
+            "ph": {
+              "value": 7.55,
+              "unit": "pH units",
+              "quality_flag": "ok"
+            },
+            "fluoride": {
+              "value": null,
+              "unit": "mg/L",
+              "quality_flag": "not_analyzed"
+            },
+            "nitrate": {
+              "value": null,
+              "unit": "mg/L",
+              "quality_flag": "not_analyzed"
+            },
+            "ec": {
+              "value": 5750.0,
+              "unit": "µS/cm",
+              "quality_flag": "ok"
+            }
+          }
+        },
+        {
+          "campaign_id": "2018-PRE",
+          "sample_date": "2018-05-15",
+          "season": "pre_monsoon",
+          "source": "CGWB",
+          "is_demo_data": true,
+          "parameters": {
+            "ph": {
+              "value": 7.5,
+              "unit": "pH units",
+              "quality_flag": "ok"
+            },
+            "fluoride": {
+              "value": null,
+              "unit": "mg/L",
+              "quality_flag": "not_analyzed"
+            },
+            "nitrate": {
+              "value": null,
+              "unit": "mg/L",
+              "quality_flag": "not_analyzed"
+            },
+            "ec": {
+              "value": 4750.0,
+              "unit": "µS/cm",
+              "quality_flag": "ok"
+            }
+          }
+        },
+        {
+          "campaign_id": "2019-PRE",
+          "sample_date": "2019-05-15",
+          "season": "pre_monsoon",
+          "source": "CGWB",
+          "is_demo_data": true,
+          "parameters": {
+            "ph": {
+              "value": 7.45,
+              "unit": "pH units",
+              "quality_flag": "ok"
+            },
+            "fluoride": {
+              "value": null,
+              "unit": "mg/L",
+              "quality_flag": "not_analyzed"
+            },
+            "nitrate": {
+              "value": null,
+              "unit": "mg/L",
+              "quality_flag": "not_analyzed"
+            },
+            "ec": {
+              "value": 3500.0,
+              "unit": "µS/cm",
+              "quality_flag": "ok"
+            }
+          }
+        },
+        {
+          "campaign_id": "2021-PRE",
+          "sample_date": "2021-05-15",
+          "season": "pre_monsoon",
+          "source": "CGWB",
+          "is_demo_data": true,
+          "parameters": {
+            "ph": {
+              "value": 7.5,
+              "unit": "pH units",
+              "quality_flag": "ok"
+            },
+            "fluoride": {
+              "value": null,
+              "unit": "mg/L",
+              "quality_flag": "not_analyzed"
+            },
+            "nitrate": {
+              "value": null,
+              "unit": "mg/L",
+              "quality_flag": "not_analyzed"
+            },
+            "ec": {
+              "value": 2550.0,
+              "unit": "µS/cm",
+              "quality_flag": "ok"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "station_code": "RJ-2016",
+      "name_en": "Village Vinayakia, Jodhpur (Hiralal Kumhar)",
+      "name_hi": "जोधपुर निगरानी केंद्र (2016)",
+      "district_en": "Jodhpur",
+      "district_hi": "जोधपुर",
+      "block_en": "Jodhpur (CGWB Dataset)",
+      "block_hi": "जोधपुर (CGWB डेटासेट)",
+      "location_description_en": "Village Vinayakia, Jodhpur (Hiralal Kumhar) (Uploaded CGWB/NWMP 2017–2021 dataset)",
+      "location_description_hi": "जोधपुर भूजल निगरानी केंद्र (2016) — अपलोड किया गया डेटासेट",
+      "latitude": 26.1898,
+      "longitude": 73.0476,
+      "aquifer_type": "Alluvium / Sandstone (CGWB)",
+      "well_depth_m": 60.0,
+      "source": "CGWB",
+      "is_demo_data": true,
+      "readings": [
+        {
+          "campaign_id": "2017-PRE",
+          "sample_date": "2017-05-15",
+          "season": "pre_monsoon",
+          "source": "CGWB",
+          "is_demo_data": true,
+          "parameters": {
+            "ph": {
+              "value": 7.7,
+              "unit": "pH units",
+              "quality_flag": "ok"
+            },
+            "fluoride": {
+              "value": null,
+              "unit": "mg/L",
+              "quality_flag": "not_analyzed"
+            },
+            "nitrate": {
+              "value": null,
+              "unit": "mg/L",
+              "quality_flag": "not_analyzed"
+            },
+            "ec": {
+              "value": 2150.0,
+              "unit": "µS/cm",
+              "quality_flag": "ok"
+            }
+          }
+        },
+        {
+          "campaign_id": "2018-PRE",
+          "sample_date": "2018-05-15",
+          "season": "pre_monsoon",
+          "source": "CGWB",
+          "is_demo_data": true,
+          "parameters": {
+            "ph": {
+              "value": 7.6,
+              "unit": "pH units",
+              "quality_flag": "ok"
+            },
+            "fluoride": {
+              "value": null,
+              "unit": "mg/L",
+              "quality_flag": "not_analyzed"
+            },
+            "nitrate": {
+              "value": null,
+              "unit": "mg/L",
+              "quality_flag": "not_analyzed"
+            },
+            "ec": {
+              "value": 2900.0,
+              "unit": "µS/cm",
+              "quality_flag": "ok"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "station_code": "RJ-2017",
+      "name_en": "Village Vinayakia, Jodhpur (Badri Kumhar)",
+      "name_hi": "जोधपुर निगरानी केंद्र (2017)",
+      "district_en": "Jodhpur",
+      "district_hi": "जोधपुर",
+      "block_en": "Jodhpur (CGWB Dataset)",
+      "block_hi": "जोधपुर (CGWB डेटासेट)",
+      "location_description_en": "Village Vinayakia, Jodhpur (Badri Kumhar) (Uploaded CGWB/NWMP 2017–2021 dataset)",
+      "location_description_hi": "जोधपुर भूजल निगरानी केंद्र (2017) — अपलोड किया गया डेटासेट",
+      "latitude": 26.3777,
+      "longitude": 72.9358,
+      "aquifer_type": "Alluvium / Sandstone (CGWB)",
+      "well_depth_m": 60.0,
+      "source": "CGWB",
+      "is_demo_data": true,
+      "readings": [
+        {
+          "campaign_id": "2017-PRE",
+          "sample_date": "2017-05-15",
+          "season": "pre_monsoon",
+          "source": "CGWB",
+          "is_demo_data": true,
+          "parameters": {
+            "ph": {
+              "value": 7.7,
+              "unit": "pH units",
+              "quality_flag": "ok"
+            },
+            "fluoride": {
+              "value": null,
+              "unit": "mg/L",
+              "quality_flag": "not_analyzed"
+            },
+            "nitrate": {
+              "value": null,
+              "unit": "mg/L",
+              "quality_flag": "not_analyzed"
+            },
+            "ec": {
+              "value": 2700.0,
+              "unit": "µS/cm",
+              "quality_flag": "ok"
+            }
+          }
+        },
+        {
+          "campaign_id": "2018-PRE",
+          "sample_date": "2018-05-15",
+          "season": "pre_monsoon",
+          "source": "CGWB",
+          "is_demo_data": true,
+          "parameters": {
+            "ph": {
+              "value": 7.7,
+              "unit": "pH units",
+              "quality_flag": "ok"
+            },
+            "fluoride": {
+              "value": null,
+              "unit": "mg/L",
+              "quality_flag": "not_analyzed"
+            },
+            "nitrate": {
+              "value": null,
+              "unit": "mg/L",
+              "quality_flag": "not_analyzed"
+            },
+            "ec": {
+              "value": 2800.0,
+              "unit": "µS/cm",
+              "quality_flag": "ok"
+            }
+          }
+        },
+        {
+          "campaign_id": "2019-PRE",
+          "sample_date": "2019-05-15",
+          "season": "pre_monsoon",
+          "source": "CGWB",
+          "is_demo_data": true,
+          "parameters": {
+            "ph": {
+              "value": 7.15,
+              "unit": "pH units",
+              "quality_flag": "ok"
+            },
+            "fluoride": {
+              "value": null,
+              "unit": "mg/L",
+              "quality_flag": "not_analyzed"
+            },
+            "nitrate": {
+              "value": null,
+              "unit": "mg/L",
+              "quality_flag": "not_analyzed"
+            },
+            "ec": {
+              "value": 4850.0,
+              "unit": "µS/cm",
+              "quality_flag": "ok"
+            }
+          }
+        },
+        {
+          "campaign_id": "2021-PRE",
+          "sample_date": "2021-05-15",
+          "season": "pre_monsoon",
+          "source": "CGWB",
+          "is_demo_data": true,
+          "parameters": {
+            "ph": {
+              "value": 7.65,
+              "unit": "pH units",
+              "quality_flag": "ok"
+            },
+            "fluoride": {
+              "value": null,
+              "unit": "mg/L",
+              "quality_flag": "not_analyzed"
+            },
+            "nitrate": {
+              "value": null,
+              "unit": "mg/L",
+              "quality_flag": "not_analyzed"
+            },
+            "ec": {
+              "value": 2375.0,
+              "unit": "µS/cm",
+              "quality_flag": "ok"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "station_code": "RJ-2018",
+      "name_en": "Village Vinayakia, Jodhpur (Hukum Singh Rathore)",
+      "name_hi": "जोधपुर निगरानी केंद्र (2018)",
+      "district_en": "Jodhpur",
+      "district_hi": "जोधपुर",
+      "block_en": "Jodhpur (CGWB Dataset)",
+      "block_hi": "जोधपुर (CGWB डेटासेट)",
+      "location_description_en": "Village Vinayakia, Jodhpur (Hukum Singh Rathore) (Uploaded CGWB/NWMP 2017–2021 dataset)",
+      "location_description_hi": "जोधपुर भूजल निगरानी केंद्र (2018) — अपलोड किया गया डेटासेट",
+      "latitude": 26.1797,
+      "longitude": 72.9125,
+      "aquifer_type": "Alluvium / Sandstone (CGWB)",
+      "well_depth_m": 60.0,
+      "source": "CGWB",
+      "is_demo_data": true,
+      "readings": [
+        {
+          "campaign_id": "2017-PRE",
+          "sample_date": "2017-05-15",
+          "season": "pre_monsoon",
+          "source": "CGWB",
+          "is_demo_data": true,
+          "parameters": {
+            "ph": {
+              "value": 7.45,
+              "unit": "pH units",
+              "quality_flag": "ok"
+            },
+            "fluoride": {
+              "value": null,
+              "unit": "mg/L",
+              "quality_flag": "not_analyzed"
+            },
+            "nitrate": {
+              "value": null,
+              "unit": "mg/L",
+              "quality_flag": "not_analyzed"
+            },
+            "ec": {
+              "value": 8000.0,
+              "unit": "µS/cm",
+              "quality_flag": "ok"
+            }
+          }
+        },
+        {
+          "campaign_id": "2018-PRE",
+          "sample_date": "2018-05-15",
+          "season": "pre_monsoon",
+          "source": "CGWB",
+          "is_demo_data": true,
+          "parameters": {
+            "ph": {
+              "value": 7.6,
+              "unit": "pH units",
+              "quality_flag": "ok"
+            },
+            "fluoride": {
+              "value": null,
+              "unit": "mg/L",
+              "quality_flag": "not_analyzed"
+            },
+            "nitrate": {
+              "value": null,
+              "unit": "mg/L",
+              "quality_flag": "not_analyzed"
+            },
+            "ec": {
+              "value": 7600.0,
+              "unit": "µS/cm",
+              "quality_flag": "ok"
+            }
+          }
+        },
+        {
+          "campaign_id": "2019-PRE",
+          "sample_date": "2019-05-15",
+          "season": "pre_monsoon",
+          "source": "CGWB",
+          "is_demo_data": true,
+          "parameters": {
+            "ph": {
+              "value": 7.3,
+              "unit": "pH units",
+              "quality_flag": "ok"
+            },
+            "fluoride": {
+              "value": null,
+              "unit": "mg/L",
+              "quality_flag": "not_analyzed"
+            },
+            "nitrate": {
+              "value": null,
+              "unit": "mg/L",
+              "quality_flag": "not_analyzed"
+            },
+            "ec": {
+              "value": 5000.0,
+              "unit": "µS/cm",
+              "quality_flag": "ok"
+            }
+          }
+        },
+        {
+          "campaign_id": "2021-PRE",
+          "sample_date": "2021-05-15",
+          "season": "pre_monsoon",
+          "source": "CGWB",
+          "is_demo_data": true,
+          "parameters": {
+            "ph": {
+              "value": 7.55,
+              "unit": "pH units",
+              "quality_flag": "ok"
+            },
+            "fluoride": {
+              "value": null,
+              "unit": "mg/L",
+              "quality_flag": "not_analyzed"
+            },
+            "nitrate": {
+              "value": null,
+              "unit": "mg/L",
+              "quality_flag": "not_analyzed"
+            },
+            "ec": {
+              "value": 8900.0,
+              "unit": "µS/cm",
+              "quality_flag": "ok"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "station_code": "RJ-2966",
+      "name_en": "Shri Girdhari Singh Rajpurohit Near Village Punayata, Jodhpur- Sumerpur ",
+      "name_hi": "जोधपुर निगरानी केंद्र (2966)",
+      "district_en": "Jodhpur",
+      "district_hi": "जोधपुर",
+      "block_en": "Jodhpur (CGWB Dataset)",
+      "block_hi": "जोधपुर (CGWB डेटासेट)",
+      "location_description_en": "Shri Girdhari Singh Rajpurohit Near Village Punayata, Jodhpur- Sumerpur Bye Pass Road, Pali, Rajasthan (Uploaded CGWB/NWMP 2017–2021 dataset)",
+      "location_description_hi": "जोधपुर भूजल निगरानी केंद्र (2966) — अपलोड किया गया डेटासेट",
+      "latitude": 26.3654,
+      "longitude": 73.0442,
+      "aquifer_type": "Alluvium / Sandstone (CGWB)",
+      "well_depth_m": 60.0,
+      "source": "CGWB",
+      "is_demo_data": true,
+      "readings": [
+        {
+          "campaign_id": "2017-PRE",
+          "sample_date": "2017-05-15",
+          "season": "pre_monsoon",
+          "source": "CGWB",
+          "is_demo_data": true,
+          "parameters": {
+            "ph": {
+              "value": 8.5,
+              "unit": "pH units",
+              "quality_flag": "ok"
+            },
+            "fluoride": {
+              "value": null,
+              "unit": "mg/L",
+              "quality_flag": "not_analyzed"
+            },
+            "nitrate": {
+              "value": null,
+              "unit": "mg/L",
+              "quality_flag": "not_analyzed"
+            },
+            "ec": {
+              "value": 3300.0,
+              "unit": "µS/cm",
+              "quality_flag": "ok"
+            }
+          }
+        },
+        {
+          "campaign_id": "2018-PRE",
+          "sample_date": "2018-05-15",
+          "season": "pre_monsoon",
+          "source": "CGWB",
+          "is_demo_data": true,
+          "parameters": {
+            "ph": {
+              "value": 8.3,
+              "unit": "pH units",
+              "quality_flag": "ok"
+            },
+            "fluoride": {
+              "value": null,
+              "unit": "mg/L",
+              "quality_flag": "not_analyzed"
+            },
+            "nitrate": {
+              "value": null,
+              "unit": "mg/L",
+              "quality_flag": "not_analyzed"
+            },
+            "ec": {
+              "value": 7650.0,
+              "unit": "µS/cm",
+              "quality_flag": "ok"
+            }
+          }
+        },
+        {
+          "campaign_id": "2019-PRE",
+          "sample_date": "2019-05-15",
+          "season": "pre_monsoon",
+          "source": "CGWB",
+          "is_demo_data": true,
+          "parameters": {
+            "ph": {
+              "value": 8.5,
+              "unit": "pH units",
+              "quality_flag": "ok"
+            },
+            "fluoride": {
+              "value": null,
+              "unit": "mg/L",
+              "quality_flag": "not_analyzed"
+            },
+            "nitrate": {
+              "value": null,
+              "unit": "mg/L",
+              "quality_flag": "not_analyzed"
+            },
+            "ec": {
+              "value": 4900.0,
+              "unit": "µS/cm",
+              "quality_flag": "ok"
+            }
+          }
+        },
+        {
+          "campaign_id": "2021-PRE",
+          "sample_date": "2021-05-15",
+          "season": "pre_monsoon",
+          "source": "CGWB",
+          "is_demo_data": true,
+          "parameters": {
+            "ph": {
+              "value": 8.2,
+              "unit": "pH units",
+              "quality_flag": "ok"
+            },
+            "fluoride": {
+              "value": null,
+              "unit": "mg/L",
+              "quality_flag": "not_analyzed"
+            },
+            "nitrate": {
+              "value": null,
+              "unit": "mg/L",
+              "quality_flag": "not_analyzed"
+            },
+            "ec": {
+              "value": 503.5,
+              "unit": "µS/cm",
+              "quality_flag": "ok"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "station_code": "RJ-2977",
+      "name_en": "Well Of Ram Chandra Dewra, Village-Sangaria, Jodhpur, Rajasthan",
+      "name_hi": "जोधपुर निगरानी केंद्र (2977)",
+      "district_en": "Jodhpur",
+      "district_hi": "जोधपुर",
+      "block_en": "Jodhpur (CGWB Dataset)",
+      "block_hi": "जोधपुर (CGWB डेटासेट)",
+      "location_description_en": "Well Of Ram Chandra Dewra, Village-Sangaria, Jodhpur, Rajasthan (Uploaded CGWB/NWMP 2017–2021 dataset)",
+      "location_description_hi": "जोधपुर भूजल निगरानी केंद्र (2977) — अपलोड किया गया डेटासेट",
+      "latitude": 26.2872,
+      "longitude": 73.0942,
+      "aquifer_type": "Alluvium / Sandstone (CGWB)",
+      "well_depth_m": 60.0,
+      "source": "CGWB",
+      "is_demo_data": true,
+      "readings": [
+        {
+          "campaign_id": "2017-PRE",
+          "sample_date": "2017-05-15",
+          "season": "pre_monsoon",
+          "source": "CGWB",
+          "is_demo_data": true,
+          "parameters": {
+            "ph": {
+              "value": 8.0,
+              "unit": "pH units",
+              "quality_flag": "ok"
+            },
+            "fluoride": {
+              "value": null,
+              "unit": "mg/L",
+              "quality_flag": "not_analyzed"
+            },
+            "nitrate": {
+              "value": null,
+              "unit": "mg/L",
+              "quality_flag": "not_analyzed"
+            },
+            "ec": {
+              "value": 21000.0,
+              "unit": "µS/cm",
+              "quality_flag": "ok"
+            }
+          }
+        },
+        {
+          "campaign_id": "2018-PRE",
+          "sample_date": "2018-05-15",
+          "season": "pre_monsoon",
+          "source": "CGWB",
+          "is_demo_data": true,
+          "parameters": {
+            "ph": {
+              "value": 8.3,
+              "unit": "pH units",
+              "quality_flag": "ok"
+            },
+            "fluoride": {
+              "value": null,
+              "unit": "mg/L",
+              "quality_flag": "not_analyzed"
+            },
+            "nitrate": {
+              "value": null,
+              "unit": "mg/L",
+              "quality_flag": "not_analyzed"
+            },
+            "ec": {
+              "value": 19000.0,
+              "unit": "µS/cm",
+              "quality_flag": "ok"
+            }
+          }
+        },
+        {
+          "campaign_id": "2019-PRE",
+          "sample_date": "2019-05-15",
+          "season": "pre_monsoon",
+          "source": "CGWB",
+          "is_demo_data": true,
+          "parameters": {
+            "ph": {
+              "value": 7.55,
+              "unit": "pH units",
+              "quality_flag": "ok"
+            },
+            "fluoride": {
+              "value": null,
+              "unit": "mg/L",
+              "quality_flag": "not_analyzed"
+            },
+            "nitrate": {
+              "value": null,
+              "unit": "mg/L",
+              "quality_flag": "not_analyzed"
+            },
+            "ec": {
+              "value": 18250.0,
+              "unit": "µS/cm",
+              "quality_flag": "ok"
+            }
+          }
+        },
+        {
+          "campaign_id": "2021-PRE",
+          "sample_date": "2021-05-15",
+          "season": "pre_monsoon",
+          "source": "CGWB",
+          "is_demo_data": true,
+          "parameters": {
+            "ph": {
+              "value": 7.85,
+              "unit": "pH units",
+              "quality_flag": "ok"
+            },
+            "fluoride": {
+              "value": null,
+              "unit": "mg/L",
+              "quality_flag": "not_analyzed"
+            },
+            "nitrate": {
+              "value": null,
+              "unit": "mg/L",
+              "quality_flag": "not_analyzed"
+            },
+            "ec": {
+              "value": 21050.0,
+              "unit": "µS/cm",
+              "quality_flag": "ok"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "station_code": "RJ-2982",
+      "name_en": "Well Of Birma Ram Patel, Salawas, Jodhpur, Rajasthan",
+      "name_hi": "जोधपुर निगरानी केंद्र (2982)",
+      "district_en": "Jodhpur",
+      "district_hi": "जोधपुर",
+      "block_en": "Jodhpur (CGWB Dataset)",
+      "block_hi": "जोधपुर (CGWB डेटासेट)",
+      "location_description_en": "Well Of Birma Ram Patel, Salawas, Jodhpur, Rajasthan (Uploaded CGWB/NWMP 2017–2021 dataset)",
+      "location_description_hi": "जोधपुर भूजल निगरानी केंद्र (2982) — अपलोड किया गया डेटासेट",
+      "latitude": 26.3374,
+      "longitude": 72.9014,
+      "aquifer_type": "Alluvium / Sandstone (CGWB)",
+      "well_depth_m": 60.0,
+      "source": "CGWB",
+      "is_demo_data": true,
+      "readings": [
+        {
+          "campaign_id": "2017-PRE",
+          "sample_date": "2017-05-15",
+          "season": "pre_monsoon",
+          "source": "CGWB",
+          "is_demo_data": true,
+          "parameters": {
+            "ph": {
+              "value": 8.0,
+              "unit": "pH units",
+              "quality_flag": "ok"
+            },
+            "fluoride": {
+              "value": null,
+              "unit": "mg/L",
+              "quality_flag": "not_analyzed"
+            },
+            "nitrate": {
+              "value": null,
+              "unit": "mg/L",
+              "quality_flag": "not_analyzed"
+            },
+            "ec": {
+              "value": 6345.0,
+              "unit": "µS/cm",
+              "quality_flag": "ok"
+            }
+          }
+        },
+        {
+          "campaign_id": "2018-PRE",
+          "sample_date": "2018-05-15",
+          "season": "pre_monsoon",
+          "source": "CGWB",
+          "is_demo_data": true,
+          "parameters": {
+            "ph": {
+              "value": 7.7,
+              "unit": "pH units",
+              "quality_flag": "ok"
+            },
+            "fluoride": {
+              "value": null,
+              "unit": "mg/L",
+              "quality_flag": "not_analyzed"
+            },
+            "nitrate": {
+              "value": null,
+              "unit": "mg/L",
+              "quality_flag": "not_analyzed"
+            },
+            "ec": {
+              "value": 14000.0,
+              "unit": "µS/cm",
+              "quality_flag": "ok"
+            }
+          }
+        },
+        {
+          "campaign_id": "2019-PRE",
+          "sample_date": "2019-05-15",
+          "season": "pre_monsoon",
+          "source": "CGWB",
+          "is_demo_data": true,
+          "parameters": {
+            "ph": {
+              "value": 7.75,
+              "unit": "pH units",
+              "quality_flag": "ok"
+            },
+            "fluoride": {
+              "value": null,
+              "unit": "mg/L",
+              "quality_flag": "not_analyzed"
+            },
+            "nitrate": {
+              "value": null,
+              "unit": "mg/L",
+              "quality_flag": "not_analyzed"
+            },
+            "ec": {
+              "value": 14250.0,
+              "unit": "µS/cm",
+              "quality_flag": "ok"
+            }
+          }
+        },
+        {
+          "campaign_id": "2021-PRE",
+          "sample_date": "2021-05-15",
+          "season": "pre_monsoon",
+          "source": "CGWB",
+          "is_demo_data": true,
+          "parameters": {
+            "ph": {
+              "value": 8.0,
+              "unit": "pH units",
+              "quality_flag": "ok"
+            },
+            "fluoride": {
+              "value": null,
+              "unit": "mg/L",
+              "quality_flag": "not_analyzed"
+            },
+            "nitrate": {
+              "value": null,
+              "unit": "mg/L",
+              "quality_flag": "not_analyzed"
+            },
+            "ec": {
+              "value": 20450.0,
+              "unit": "µS/cm",
+              "quality_flag": "ok"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "station_code": "RJ-2985",
+      "name_en": "Well Of Girdhari Ram Meghwal, Village-Nandwan, Jodhpur, Rajasthan",
+      "name_hi": "जोधपुर निगरानी केंद्र (2985)",
+      "district_en": "Jodhpur",
+      "district_hi": "जोधपुर",
+      "block_en": "Jodhpur (CGWB Dataset)",
+      "block_hi": "जोधपुर (CGWB डेटासेट)",
+      "location_description_en": "Well Of Girdhari Ram Meghwal, Village-Nandwan, Jodhpur, Rajasthan (Uploaded CGWB/NWMP 2017–2021 dataset)",
+      "location_description_hi": "जोधपुर भूजल निगरानी केंद्र (2985) — अपलोड किया गया डेटासेट",
+      "latitude": 26.2522,
+      "longitude": 73.0891,
+      "aquifer_type": "Alluvium / Sandstone (CGWB)",
+      "well_depth_m": 60.0,
+      "source": "CGWB",
+      "is_demo_data": true,
+      "readings": [
+        {
+          "campaign_id": "2017-PRE",
+          "sample_date": "2017-05-15",
+          "season": "pre_monsoon",
+          "source": "CGWB",
+          "is_demo_data": true,
+          "parameters": {
+            "ph": {
+              "value": 7.4,
+              "unit": "pH units",
+              "quality_flag": "ok"
+            },
+            "fluoride": {
+              "value": null,
+              "unit": "mg/L",
+              "quality_flag": "not_analyzed"
+            },
+            "nitrate": {
+              "value": null,
+              "unit": "mg/L",
+              "quality_flag": "not_analyzed"
+            },
+            "ec": {
+              "value": 15050.0,
+              "unit": "µS/cm",
+              "quality_flag": "ok"
+            }
+          }
+        },
+        {
+          "campaign_id": "2018-PRE",
+          "sample_date": "2018-05-15",
+          "season": "pre_monsoon",
+          "source": "CGWB",
+          "is_demo_data": true,
+          "parameters": {
+            "ph": {
+              "value": 7.2,
+              "unit": "pH units",
+              "quality_flag": "ok"
+            },
+            "fluoride": {
+              "value": null,
+              "unit": "mg/L",
+              "quality_flag": "not_analyzed"
+            },
+            "nitrate": {
+              "value": null,
+              "unit": "mg/L",
+              "quality_flag": "not_analyzed"
+            },
+            "ec": {
+              "value": 15500.0,
+              "unit": "µS/cm",
+              "quality_flag": "ok"
+            }
+          }
+        },
+        {
+          "campaign_id": "2019-PRE",
+          "sample_date": "2019-05-15",
+          "season": "pre_monsoon",
+          "source": "CGWB",
+          "is_demo_data": true,
+          "parameters": {
+            "ph": {
+              "value": 7.2,
+              "unit": "pH units",
+              "quality_flag": "ok"
+            },
+            "fluoride": {
+              "value": null,
+              "unit": "mg/L",
+              "quality_flag": "not_analyzed"
+            },
+            "nitrate": {
+              "value": null,
+              "unit": "mg/L",
+              "quality_flag": "not_analyzed"
+            },
+            "ec": {
+              "value": 14050.0,
+              "unit": "µS/cm",
+              "quality_flag": "ok"
+            }
+          }
+        },
+        {
+          "campaign_id": "2021-PRE",
+          "sample_date": "2021-05-15",
+          "season": "pre_monsoon",
+          "source": "CGWB",
+          "is_demo_data": true,
+          "parameters": {
+            "ph": {
+              "value": 7.45,
+              "unit": "pH units",
+              "quality_flag": "ok"
+            },
+            "fluoride": {
+              "value": null,
+              "unit": "mg/L",
+              "quality_flag": "not_analyzed"
+            },
+            "nitrate": {
+              "value": null,
+              "unit": "mg/L",
+              "quality_flag": "not_analyzed"
+            },
+            "ec": {
+              "value": 13815.0,
+              "unit": "µS/cm",
+              "quality_flag": "ok"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "station_code": "RJ-2989",
+      "name_en": "Well Of Babulal Ukkad Ji Mali, Sakarna Bera, Balotra, , Jodhpur, Rajasth",
+      "name_hi": "जोधपुर निगरानी केंद्र (2989)",
+      "district_en": "Jodhpur",
+      "district_hi": "जोधपुर",
+      "block_en": "Jodhpur (CGWB Dataset)",
+      "block_hi": "जोधपुर (CGWB डेटासेट)",
+      "location_description_en": "Well Of Babulal Ukkad Ji Mali, Sakarna Bera, Balotra, , Jodhpur, Rajasthan (Uploaded CGWB/NWMP 2017–2021 dataset)",
+      "location_description_hi": "जोधपुर भूजल निगरानी केंद्र (2989) — अपलोड किया गया डेटासेट",
+      "latitude": 26.2654,
+      "longitude": 72.9122,
+      "aquifer_type": "Alluvium / Sandstone (CGWB)",
+      "well_depth_m": 60.0,
+      "source": "CGWB",
+      "is_demo_data": true,
+      "readings": [
+        {
+          "campaign_id": "2017-PRE",
+          "sample_date": "2017-05-15",
+          "season": "pre_monsoon",
+          "source": "CGWB",
+          "is_demo_data": true,
+          "parameters": {
+            "ph": {
+              "value": 7.95,
+              "unit": "pH units",
+              "quality_flag": "ok"
+            },
+            "fluoride": {
+              "value": null,
+              "unit": "mg/L",
+              "quality_flag": "not_analyzed"
+            },
+            "nitrate": {
+              "value": null,
+              "unit": "mg/L",
+              "quality_flag": "not_analyzed"
+            },
+            "ec": {
+              "value": 9600.0,
+              "unit": "µS/cm",
+              "quality_flag": "ok"
+            }
+          }
+        },
+        {
+          "campaign_id": "2018-PRE",
+          "sample_date": "2018-05-15",
+          "season": "pre_monsoon",
+          "source": "CGWB",
+          "is_demo_data": true,
+          "parameters": {
+            "ph": {
+              "value": 8.0,
+              "unit": "pH units",
+              "quality_flag": "ok"
+            },
+            "fluoride": {
+              "value": null,
+              "unit": "mg/L",
+              "quality_flag": "not_analyzed"
+            },
+            "nitrate": {
+              "value": null,
+              "unit": "mg/L",
+              "quality_flag": "not_analyzed"
+            },
+            "ec": {
+              "value": 8650.0,
+              "unit": "µS/cm",
+              "quality_flag": "ok"
+            }
+          }
+        },
+        {
+          "campaign_id": "2019-PRE",
+          "sample_date": "2019-05-15",
+          "season": "pre_monsoon",
+          "source": "CGWB",
+          "is_demo_data": true,
+          "parameters": {
+            "ph": {
+              "value": 7.5,
+              "unit": "pH units",
+              "quality_flag": "ok"
+            },
+            "fluoride": {
+              "value": null,
+              "unit": "mg/L",
+              "quality_flag": "not_analyzed"
+            },
+            "nitrate": {
+              "value": null,
+              "unit": "mg/L",
+              "quality_flag": "not_analyzed"
+            },
+            "ec": {
+              "value": 10800.0,
+              "unit": "µS/cm",
+              "quality_flag": "ok"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "station_code": "RJ-2990",
+      "name_en": "Well Of Bhiksingh S/O Amar Singh Purohit, Sakarna Bera, Balotra, Jodhpur",
+      "name_hi": "जोधपुर निगरानी केंद्र (2990)",
+      "district_en": "Jodhpur",
+      "district_hi": "जोधपुर",
+      "block_en": "Jodhpur (CGWB Dataset)",
+      "block_hi": "जोधपुर (CGWB डेटासेट)",
+      "location_description_en": "Well Of Bhiksingh S/O Amar Singh Purohit, Sakarna Bera, Balotra, Jodhpur, Rajasthan (Uploaded CGWB/NWMP 2017–2021 dataset)",
+      "location_description_hi": "जोधपुर भूजल निगरानी केंद्र (2990) — अपलोड किया गया डेटासेट",
+      "latitude": 26.3381,
+      "longitude": 72.9149,
+      "aquifer_type": "Alluvium / Sandstone (CGWB)",
+      "well_depth_m": 60.0,
+      "source": "CGWB",
+      "is_demo_data": true,
+      "readings": [
+        {
+          "campaign_id": "2017-PRE",
+          "sample_date": "2017-05-15",
+          "season": "pre_monsoon",
+          "source": "CGWB",
+          "is_demo_data": true,
+          "parameters": {
+            "ph": {
+              "value": 7.75,
+              "unit": "pH units",
+              "quality_flag": "ok"
+            },
+            "fluoride": {
+              "value": null,
+              "unit": "mg/L",
+              "quality_flag": "not_analyzed"
+            },
+            "nitrate": {
+              "value": null,
+              "unit": "mg/L",
+              "quality_flag": "not_analyzed"
+            },
+            "ec": {
+              "value": 14150.0,
+              "unit": "µS/cm",
+              "quality_flag": "ok"
+            }
+          }
+        },
+        {
+          "campaign_id": "2018-PRE",
+          "sample_date": "2018-05-15",
+          "season": "pre_monsoon",
+          "source": "CGWB",
+          "is_demo_data": true,
+          "parameters": {
+            "ph": {
+              "value": 8.25,
+              "unit": "pH units",
+              "quality_flag": "ok"
+            },
+            "fluoride": {
+              "value": null,
+              "unit": "mg/L",
+              "quality_flag": "not_analyzed"
+            },
+            "nitrate": {
+              "value": null,
+              "unit": "mg/L",
+              "quality_flag": "not_analyzed"
+            },
+            "ec": {
+              "value": 14400.0,
+              "unit": "µS/cm",
+              "quality_flag": "ok"
+            }
+          }
+        },
+        {
+          "campaign_id": "2019-PRE",
+          "sample_date": "2019-05-15",
+          "season": "pre_monsoon",
+          "source": "CGWB",
+          "is_demo_data": true,
+          "parameters": {
+            "ph": {
+              "value": 7.7,
+              "unit": "pH units",
+              "quality_flag": "ok"
+            },
+            "fluoride": {
+              "value": null,
+              "unit": "mg/L",
+              "quality_flag": "not_analyzed"
+            },
+            "nitrate": {
+              "value": null,
+              "unit": "mg/L",
+              "quality_flag": "not_analyzed"
+            },
+            "ec": {
+              "value": 13700.0,
+              "unit": "µS/cm",
+              "quality_flag": "ok"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "station_code": "RJ-2991",
+      "name_en": "Well Of Bhag Ji Laxman Ram Mali, Sakarna Bera, Balotra, Jodhpur, Rajasth",
+      "name_hi": "जोधपुर निगरानी केंद्र (2991)",
+      "district_en": "Jodhpur",
+      "district_hi": "जोधपुर",
+      "block_en": "Jodhpur (CGWB Dataset)",
+      "block_hi": "जोधपुर (CGWB डेटासेट)",
+      "location_description_en": "Well Of Bhag Ji Laxman Ram Mali, Sakarna Bera, Balotra, Jodhpur, Rajasthan (Uploaded CGWB/NWMP 2017–2021 dataset)",
+      "location_description_hi": "जोधपुर भूजल निगरानी केंद्र (2991) — अपलोड किया गया डेटासेट",
+      "latitude": 26.1958,
+      "longitude": 73.0819,
+      "aquifer_type": "Alluvium / Sandstone (CGWB)",
+      "well_depth_m": 60.0,
+      "source": "CGWB",
+      "is_demo_data": true,
+      "readings": [
+        {
+          "campaign_id": "2017-PRE",
+          "sample_date": "2017-05-15",
+          "season": "pre_monsoon",
+          "source": "CGWB",
+          "is_demo_data": true,
+          "parameters": {
+            "ph": {
+              "value": 7.9,
+              "unit": "pH units",
+              "quality_flag": "ok"
+            },
+            "fluoride": {
+              "value": null,
+              "unit": "mg/L",
+              "quality_flag": "not_analyzed"
+            },
+            "nitrate": {
+              "value": null,
+              "unit": "mg/L",
+              "quality_flag": "not_analyzed"
+            },
+            "ec": {
+              "value": 11250.0,
+              "unit": "µS/cm",
+              "quality_flag": "ok"
+            }
+          }
+        },
+        {
+          "campaign_id": "2018-PRE",
+          "sample_date": "2018-05-15",
+          "season": "pre_monsoon",
+          "source": "CGWB",
+          "is_demo_data": true,
+          "parameters": {
+            "ph": {
+              "value": 8.15,
+              "unit": "pH units",
+              "quality_flag": "ok"
+            },
+            "fluoride": {
+              "value": null,
+              "unit": "mg/L",
+              "quality_flag": "not_analyzed"
+            },
+            "nitrate": {
+              "value": null,
+              "unit": "mg/L",
+              "quality_flag": "not_analyzed"
+            },
+            "ec": {
+              "value": 10650.0,
+              "unit": "µS/cm",
+              "quality_flag": "ok"
+            }
+          }
+        },
+        {
+          "campaign_id": "2019-PRE",
+          "sample_date": "2019-05-15",
+          "season": "pre_monsoon",
+          "source": "CGWB",
+          "is_demo_data": true,
+          "parameters": {
+            "ph": {
+              "value": 7.35,
+              "unit": "pH units",
+              "quality_flag": "ok"
+            },
+            "fluoride": {
+              "value": null,
+              "unit": "mg/L",
+              "quality_flag": "not_analyzed"
+            },
+            "nitrate": {
+              "value": null,
+              "unit": "mg/L",
+              "quality_flag": "not_analyzed"
+            },
+            "ec": {
+              "value": 11250.0,
+              "unit": "µS/cm",
+              "quality_flag": "ok"
+            }
+          }
+        },
+        {
+          "campaign_id": "2021-PRE",
+          "sample_date": "2021-05-15",
+          "season": "pre_monsoon",
+          "source": "CGWB",
+          "is_demo_data": true,
+          "parameters": {
+            "ph": {
+              "value": 7.65,
+              "unit": "pH units",
+              "quality_flag": "ok"
+            },
+            "fluoride": {
+              "value": null,
+              "unit": "mg/L",
+              "quality_flag": "not_analyzed"
+            },
+            "nitrate": {
+              "value": null,
+              "unit": "mg/L",
+              "quality_flag": "not_analyzed"
+            },
+            "ec": {
+              "value": 10000.0,
+              "unit": "µS/cm",
+              "quality_flag": "ok"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "station_code": "RJ-4784",
+      "name_en": "Well Of Shri Hazari Singh Gehlot, Near Patwar Bhawan, Salawas Jodhpur",
+      "name_hi": "जोधपुर निगरानी केंद्र (4784)",
+      "district_en": "Jodhpur",
+      "district_hi": "जोधपुर",
+      "block_en": "Jodhpur (CGWB Dataset)",
+      "block_hi": "जोधपुर (CGWB डेटासेट)",
+      "location_description_en": "Well Of Shri Hazari Singh Gehlot, Near Patwar Bhawan, Salawas Jodhpur (Uploaded CGWB/NWMP 2017–2021 dataset)",
+      "location_description_hi": "जोधपुर भूजल निगरानी केंद्र (4784) — अपलोड किया गया डेटासेट",
+      "latitude": 26.1926,
+      "longitude": 72.995,
+      "aquifer_type": "Alluvium / Sandstone (CGWB)",
+      "well_depth_m": 60.0,
+      "source": "CGWB",
+      "is_demo_data": true,
+      "readings": [
+        {
+          "campaign_id": "2019-PRE",
+          "sample_date": "2019-05-15",
+          "season": "pre_monsoon",
+          "source": "CGWB",
+          "is_demo_data": true,
+          "parameters": {
+            "ph": {
+              "value": 355.0,
+              "unit": "pH units",
+              "quality_flag": "ok"
+            },
+            "fluoride": {
+              "value": null,
+              "unit": "mg/L",
+              "quality_flag": "not_analyzed"
+            },
+            "nitrate": {
+              "value": null,
+              "unit": "mg/L",
+              "quality_flag": "not_analyzed"
+            },
+            "ec": {
+              "value": 2350.0,
+              "unit": "µS/cm",
+              "quality_flag": "ok"
+            }
+          }
+        },
+        {
+          "campaign_id": "2021-PRE",
+          "sample_date": "2021-05-15",
+          "season": "pre_monsoon",
+          "source": "CGWB",
+          "is_demo_data": true,
+          "parameters": {
+            "ph": {
+              "value": 7.5,
+              "unit": "pH units",
+              "quality_flag": "ok"
+            },
+            "fluoride": {
+              "value": null,
+              "unit": "mg/L",
+              "quality_flag": "not_analyzed"
+            },
+            "nitrate": {
+              "value": null,
+              "unit": "mg/L",
+              "quality_flag": "not_analyzed"
+            },
+            "ec": {
+              "value": 4890.0,
+              "unit": "µS/cm",
+              "quality_flag": "ok"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "station_code": "RJ-4785",
+      "name_en": "Well Of Shri Tilaram, Nandwan, Jodhpur",
+      "name_hi": "जोधपुर निगरानी केंद्र (4785)",
+      "district_en": "Jodhpur",
+      "district_hi": "जोधपुर",
+      "block_en": "Jodhpur (CGWB Dataset)",
+      "block_hi": "जोधपुर (CGWB डेटासेट)",
+      "location_description_en": "Well Of Shri Tilaram, Nandwan, Jodhpur (Uploaded CGWB/NWMP 2017–2021 dataset)",
+      "location_description_hi": "जोधपुर भूजल निगरानी केंद्र (4785) — अपलोड किया गया डेटासेट",
+      "latitude": 26.1845,
+      "longitude": 72.9432,
+      "aquifer_type": "Alluvium / Sandstone (CGWB)",
+      "well_depth_m": 60.0,
+      "source": "CGWB",
+      "is_demo_data": true,
+      "readings": [
+        {
+          "campaign_id": "2019-PRE",
+          "sample_date": "2019-05-15",
+          "season": "pre_monsoon",
+          "source": "CGWB",
+          "is_demo_data": true,
+          "parameters": {
+            "ph": {
+              "value": 6.95,
+              "unit": "pH units",
+              "quality_flag": "ok"
+            },
+            "fluoride": {
+              "value": null,
+              "unit": "mg/L",
+              "quality_flag": "not_analyzed"
+            },
+            "nitrate": {
+              "value": null,
+              "unit": "mg/L",
+              "quality_flag": "not_analyzed"
+            },
+            "ec": {
+              "value": 7500.0,
+              "unit": "µS/cm",
+              "quality_flag": "ok"
+            }
+          }
+        },
+        {
+          "campaign_id": "2021-PRE",
+          "sample_date": "2021-05-15",
+          "season": "pre_monsoon",
+          "source": "CGWB",
+          "is_demo_data": true,
+          "parameters": {
+            "ph": {
+              "value": 7.7,
+              "unit": "pH units",
+              "quality_flag": "ok"
+            },
+            "fluoride": {
+              "value": null,
+              "unit": "mg/L",
+              "quality_flag": "not_analyzed"
+            },
+            "nitrate": {
+              "value": null,
+              "unit": "mg/L",
+              "quality_flag": "not_analyzed"
+            },
+            "ec": {
+              "value": 5855.0,
+              "unit": "µS/cm",
+              "quality_flag": "ok"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "station_code": "RJ-4786",
+      "name_en": "Well Of Shri Devaram, Heer Khera, Jodhpur",
+      "name_hi": "जोधपुर निगरानी केंद्र (4786)",
+      "district_en": "Jodhpur",
+      "district_hi": "जोधपुर",
+      "block_en": "Jodhpur (CGWB Dataset)",
+      "block_hi": "जोधपुर (CGWB डेटासेट)",
+      "location_description_en": "Well Of Shri Devaram, Heer Khera, Jodhpur (Uploaded CGWB/NWMP 2017–2021 dataset)",
+      "location_description_hi": "जोधपुर भूजल निगरानी केंद्र (4786) — अपलोड किया गया डेटासेट",
+      "latitude": 26.382,
+      "longitude": 72.9917,
+      "aquifer_type": "Alluvium / Sandstone (CGWB)",
+      "well_depth_m": 60.0,
+      "source": "CGWB",
+      "is_demo_data": true,
+      "readings": [
+        {
+          "campaign_id": "2019-PRE",
+          "sample_date": "2019-05-15",
+          "season": "pre_monsoon",
+          "source": "CGWB",
+          "is_demo_data": true,
+          "parameters": {
+            "ph": {
+              "value": 7.6,
+              "unit": "pH units",
+              "quality_flag": "ok"
+            },
+            "fluoride": {
+              "value": null,
+              "unit": "mg/L",
+              "quality_flag": "not_analyzed"
+            },
+            "nitrate": {
+              "value": null,
+              "unit": "mg/L",
+              "quality_flag": "not_analyzed"
+            },
+            "ec": {
+              "value": 7600.0,
+              "unit": "µS/cm",
+              "quality_flag": "ok"
+            }
+          }
+        },
+        {
+          "campaign_id": "2021-PRE",
+          "sample_date": "2021-05-15",
+          "season": "pre_monsoon",
+          "source": "CGWB",
+          "is_demo_data": true,
+          "parameters": {
+            "ph": {
+              "value": 7.4,
+              "unit": "pH units",
+              "quality_flag": "ok"
+            },
+            "fluoride": {
+              "value": null,
+              "unit": "mg/L",
+              "quality_flag": "not_analyzed"
+            },
+            "nitrate": {
+              "value": null,
+              "unit": "mg/L",
+              "quality_flag": "not_analyzed"
+            },
+            "ec": {
+              "value": 10825.0,
+              "unit": "µS/cm",
+              "quality_flag": "ok"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "station_code": "RJ-4787",
+      "name_en": "Well Of Shri Dalaram, Aheer Khera, Jodhpur",
+      "name_hi": "जोधपुर निगरानी केंद्र (4787)",
+      "district_en": "Jodhpur",
+      "district_hi": "जोधपुर",
+      "block_en": "Jodhpur (CGWB Dataset)",
+      "block_hi": "जोधपुर (CGWB डेटासेट)",
+      "location_description_en": "Well Of Shri Dalaram, Aheer Khera, Jodhpur (Uploaded CGWB/NWMP 2017–2021 dataset)",
+      "location_description_hi": "जोधपुर भूजल निगरानी केंद्र (4787) — अपलोड किया गया डेटासेट",
+      "latitude": 26.2572,
+      "longitude": 73.0661,
+      "aquifer_type": "Alluvium / Sandstone (CGWB)",
+      "well_depth_m": 60.0,
+      "source": "CGWB",
+      "is_demo_data": true,
+      "readings": [
+        {
+          "campaign_id": "2019-PRE",
+          "sample_date": "2019-05-15",
+          "season": "pre_monsoon",
+          "source": "CGWB",
+          "is_demo_data": true,
+          "parameters": {
+            "ph": {
+              "value": 7.9,
+              "unit": "pH units",
+              "quality_flag": "ok"
+            },
+            "fluoride": {
+              "value": null,
+              "unit": "mg/L",
+              "quality_flag": "not_analyzed"
+            },
+            "nitrate": {
+              "value": null,
+              "unit": "mg/L",
+              "quality_flag": "not_analyzed"
+            },
+            "ec": {
+              "value": 5800.0,
+              "unit": "µS/cm",
+              "quality_flag": "ok"
+            }
+          }
+        },
+        {
+          "campaign_id": "2021-PRE",
+          "sample_date": "2021-05-15",
+          "season": "pre_monsoon",
+          "source": "CGWB",
+          "is_demo_data": true,
+          "parameters": {
+            "ph": {
+              "value": 7.2,
+              "unit": "pH units",
+              "quality_flag": "ok"
+            },
+            "fluoride": {
+              "value": null,
+              "unit": "mg/L",
+              "quality_flag": "not_analyzed"
+            },
+            "nitrate": {
+              "value": null,
+              "unit": "mg/L",
+              "quality_flag": "not_analyzed"
+            },
+            "ec": {
+              "value": 5460.0,
+              "unit": "µS/cm",
+              "quality_flag": "ok"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "station_code": "RJ-4788",
+      "name_en": "Well Of Shri Magaram, Nandwan, Jodhpur",
+      "name_hi": "जोधपुर निगरानी केंद्र (4788)",
+      "district_en": "Jodhpur",
+      "district_hi": "जोधपुर",
+      "block_en": "Jodhpur (CGWB Dataset)",
+      "block_hi": "जोधपुर (CGWB डेटासेट)",
+      "location_description_en": "Well Of Shri Magaram, Nandwan, Jodhpur (Uploaded CGWB/NWMP 2017–2021 dataset)",
+      "location_description_hi": "जोधपुर भूजल निगरानी केंद्र (4788) — अपलोड किया गया डेटासेट",
+      "latitude": 26.2968,
+      "longitude": 72.9785,
+      "aquifer_type": "Alluvium / Sandstone (CGWB)",
+      "well_depth_m": 60.0,
+      "source": "CGWB",
+      "is_demo_data": true,
+      "readings": [
+        {
+          "campaign_id": "2019-PRE",
+          "sample_date": "2019-05-15",
+          "season": "pre_monsoon",
+          "source": "CGWB",
+          "is_demo_data": true,
+          "parameters": {
+            "ph": {
+              "value": 7.05,
+              "unit": "pH units",
+              "quality_flag": "ok"
+            },
+            "fluoride": {
+              "value": null,
+              "unit": "mg/L",
+              "quality_flag": "not_analyzed"
+            },
+            "nitrate": {
+              "value": null,
+              "unit": "mg/L",
+              "quality_flag": "not_analyzed"
+            },
+            "ec": {
+              "value": 6600.0,
+              "unit": "µS/cm",
+              "quality_flag": "ok"
+            }
+          }
+        },
+        {
+          "campaign_id": "2021-PRE",
+          "sample_date": "2021-05-15",
+          "season": "pre_monsoon",
+          "source": "CGWB",
+          "is_demo_data": true,
+          "parameters": {
+            "ph": {
+              "value": 7.2,
+              "unit": "pH units",
+              "quality_flag": "ok"
+            },
+            "fluoride": {
+              "value": null,
+              "unit": "mg/L",
+              "quality_flag": "not_analyzed"
+            },
+            "nitrate": {
+              "value": null,
+              "unit": "mg/L",
+              "quality_flag": "not_analyzed"
+            },
+            "ec": {
+              "value": 13155.0,
+              "unit": "µS/cm",
+              "quality_flag": "ok"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "station_code": "RJ-4789",
+      "name_en": "Well Of Shri Bhagaram Bhatia, Salawas-Jodhpur Road, Salawas, Jodhpur",
+      "name_hi": "जोधपुर निगरानी केंद्र (4789)",
+      "district_en": "Jodhpur",
+      "district_hi": "जोधपुर",
+      "block_en": "Jodhpur (CGWB Dataset)",
+      "block_hi": "जोधपुर (CGWB डेटासेट)",
+      "location_description_en": "Well Of Shri Bhagaram Bhatia, Salawas-Jodhpur Road, Salawas, Jodhpur (Uploaded CGWB/NWMP 2017–2021 dataset)",
+      "location_description_hi": "जोधपुर भूजल निगरानी केंद्र (4789) — अपलोड किया गया डेटासेट",
+      "latitude": 26.2594,
+      "longitude": 73.0682,
+      "aquifer_type": "Alluvium / Sandstone (CGWB)",
+      "well_depth_m": 60.0,
+      "source": "CGWB",
+      "is_demo_data": true,
+      "readings": [
+        {
+          "campaign_id": "2019-PRE",
+          "sample_date": "2019-05-15",
+          "season": "pre_monsoon",
+          "source": "CGWB",
+          "is_demo_data": true,
+          "parameters": {
+            "ph": {
+              "value": 7.65,
+              "unit": "pH units",
+              "quality_flag": "ok"
+            },
+            "fluoride": {
+              "value": null,
+              "unit": "mg/L",
+              "quality_flag": "not_analyzed"
+            },
+            "nitrate": {
+              "value": null,
+              "unit": "mg/L",
+              "quality_flag": "not_analyzed"
+            },
+            "ec": {
+              "value": 4600.0,
+              "unit": "µS/cm",
+              "quality_flag": "ok"
+            }
+          }
+        },
+        {
+          "campaign_id": "2021-PRE",
+          "sample_date": "2021-05-15",
+          "season": "pre_monsoon",
+          "source": "CGWB",
+          "is_demo_data": true,
+          "parameters": {
+            "ph": {
+              "value": 7.9,
+              "unit": "pH units",
+              "quality_flag": "ok"
+            },
+            "fluoride": {
+              "value": null,
+              "unit": "mg/L",
+              "quality_flag": "not_analyzed"
+            },
+            "nitrate": {
+              "value": null,
+              "unit": "mg/L",
+              "quality_flag": "not_analyzed"
+            },
+            "ec": {
+              "value": 6760.0,
+              "unit": "µS/cm",
+              "quality_flag": "ok"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "station_code": "RJ-4807",
+      "name_en": "Shri Mukesh Rajpurohit, Infornt Of Gs-197-A, Punayata Industry Road, Nea",
+      "name_hi": "जोधपुर निगरानी केंद्र (4807)",
+      "district_en": "Jodhpur",
+      "district_hi": "जोधपुर",
+      "block_en": "Jodhpur (CGWB Dataset)",
+      "block_hi": "जोधपुर (CGWB डेटासेट)",
+      "location_description_en": "Shri Mukesh Rajpurohit, Infornt Of Gs-197-A, Punayata Industry Road, Near By National Highway Pali-Jodhpur, Cetp-Iv, Pali (Uploaded CGWB/NWMP 2017–2021 dataset)",
+      "location_description_hi": "जोधपुर भूजल निगरानी केंद्र (4807) — अपलोड किया गया डेटासेट",
+      "latitude": 26.1689,
+      "longitude": 73.1016,
+      "aquifer_type": "Alluvium / Sandstone (CGWB)",
+      "well_depth_m": 60.0,
+      "source": "CGWB",
+      "is_demo_data": true,
+      "readings": [
+        {
+          "campaign_id": "2019-PRE",
+          "sample_date": "2019-05-15",
+          "season": "pre_monsoon",
+          "source": "CGWB",
+          "is_demo_data": true,
+          "parameters": {
+            "ph": {
+              "value": 8.15,
+              "unit": "pH units",
+              "quality_flag": "ok"
+            },
+            "fluoride": {
+              "value": null,
+              "unit": "mg/L",
+              "quality_flag": "not_analyzed"
+            },
+            "nitrate": {
+              "value": null,
+              "unit": "mg/L",
+              "quality_flag": "not_analyzed"
+            },
+            "ec": {
+              "value": 6950.0,
+              "unit": "µS/cm",
+              "quality_flag": "ok"
+            }
+          }
+        },
+        {
+          "campaign_id": "2021-PRE",
+          "sample_date": "2021-05-15",
+          "season": "pre_monsoon",
+          "source": "CGWB",
+          "is_demo_data": true,
+          "parameters": {
+            "ph": {
+              "value": 7.9,
+              "unit": "pH units",
+              "quality_flag": "ok"
+            },
+            "fluoride": {
+              "value": null,
+              "unit": "mg/L",
+              "quality_flag": "not_analyzed"
+            },
+            "nitrate": {
+              "value": null,
+              "unit": "mg/L",
+              "quality_flag": "not_analyzed"
+            },
+            "ec": {
+              "value": 9175.0,
+              "unit": "µS/cm",
+              "quality_flag": "ok"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "station_code": "RJ-1415",
+      "name_en": "Well Of Loomji, Chaudhary, Near Nayagaon, Pali, (U/S 1 Km. From Pali Tow",
+      "name_hi": "पाली निगरानी केंद्र (1415)",
+      "district_en": "Pali",
+      "district_hi": "पाली",
+      "block_en": "Pali (CGWB Dataset)",
+      "block_hi": "पाली (CGWB डेटासेट)",
+      "location_description_en": "Well Of Loomji, Chaudhary, Near Nayagaon, Pali, (U/S 1 Km. From Pali Town), Rajasthan (Uploaded CGWB/NWMP 2017–2021 dataset)",
+      "location_description_hi": "पाली भूजल निगरानी केंद्र (1415) — अपलोड किया गया डेटासेट",
+      "latitude": 25.8607,
+      "longitude": 73.2725,
+      "aquifer_type": "Alluvium / Sandstone (CGWB)",
+      "well_depth_m": 60.0,
+      "source": "CGWB",
+      "is_demo_data": true,
+      "readings": [
+        {
+          "campaign_id": "2017-PRE",
+          "sample_date": "2017-05-15",
+          "season": "pre_monsoon",
+          "source": "CGWB",
+          "is_demo_data": true,
+          "parameters": {
+            "ph": {
+              "value": 8.5,
+              "unit": "pH units",
+              "quality_flag": "ok"
+            },
+            "fluoride": {
+              "value": null,
+              "unit": "mg/L",
+              "quality_flag": "not_analyzed"
+            },
+            "nitrate": {
+              "value": null,
+              "unit": "mg/L",
+              "quality_flag": "not_analyzed"
+            },
+            "ec": {
+              "value": 1880.0,
+              "unit": "µS/cm",
+              "quality_flag": "ok"
+            }
+          }
+        },
+        {
+          "campaign_id": "2018-PRE",
+          "sample_date": "2018-05-15",
+          "season": "pre_monsoon",
+          "source": "CGWB",
+          "is_demo_data": true,
+          "parameters": {
+            "ph": {
+              "value": 8.1,
+              "unit": "pH units",
+              "quality_flag": "ok"
+            },
+            "fluoride": {
+              "value": null,
+              "unit": "mg/L",
+              "quality_flag": "not_analyzed"
+            },
+            "nitrate": {
+              "value": null,
+              "unit": "mg/L",
+              "quality_flag": "not_analyzed"
+            },
+            "ec": {
+              "value": 7250.0,
+              "unit": "µS/cm",
+              "quality_flag": "ok"
+            }
+          }
+        },
+        {
+          "campaign_id": "2019-PRE",
+          "sample_date": "2019-05-15",
+          "season": "pre_monsoon",
+          "source": "CGWB",
+          "is_demo_data": true,
+          "parameters": {
+            "ph": {
+              "value": 7.9,
+              "unit": "pH units",
+              "quality_flag": "ok"
+            },
+            "fluoride": {
+              "value": null,
+              "unit": "mg/L",
+              "quality_flag": "not_analyzed"
+            },
+            "nitrate": {
+              "value": null,
+              "unit": "mg/L",
+              "quality_flag": "not_analyzed"
+            },
+            "ec": {
+              "value": 3500.0,
+              "unit": "µS/cm",
+              "quality_flag": "ok"
+            }
+          }
+        },
+        {
+          "campaign_id": "2021-PRE",
+          "sample_date": "2021-05-15",
+          "season": "pre_monsoon",
+          "source": "CGWB",
+          "is_demo_data": true,
+          "parameters": {
+            "ph": {
+              "value": 7.85,
+              "unit": "pH units",
+              "quality_flag": "ok"
+            },
+            "fluoride": {
+              "value": null,
+              "unit": "mg/L",
+              "quality_flag": "not_analyzed"
+            },
+            "nitrate": {
+              "value": null,
+              "unit": "mg/L",
+              "quality_flag": "not_analyzed"
+            },
+            "ec": {
+              "value": 12760.0,
+              "unit": "µS/cm",
+              "quality_flag": "ok"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "station_code": "RJ-1416",
+      "name_en": "Well Of Bhopal Singh, 24 Km. From Pali Town, Rajasthan",
+      "name_hi": "पाली निगरानी केंद्र (1416)",
+      "district_en": "Pali",
+      "district_hi": "पाली",
+      "block_en": "Pali (CGWB Dataset)",
+      "block_hi": "पाली (CGWB डेटासेट)",
+      "location_description_en": "Well Of Bhopal Singh, 24 Km. From Pali Town, Rajasthan (Uploaded CGWB/NWMP 2017–2021 dataset)",
+      "location_description_hi": "पाली भूजल निगरानी केंद्र (1416) — अपलोड किया गया डेटासेट",
+      "latitude": 25.6591,
+      "longitude": 73.3226,
+      "aquifer_type": "Alluvium / Sandstone (CGWB)",
+      "well_depth_m": 60.0,
+      "source": "CGWB",
+      "is_demo_data": true,
+      "readings": [
+        {
+          "campaign_id": "2017-PRE",
+          "sample_date": "2017-05-15",
+          "season": "pre_monsoon",
+          "source": "CGWB",
+          "is_demo_data": true,
+          "parameters": {
+            "ph": {
+              "value": 8.75,
+              "unit": "pH units",
+              "quality_flag": "ok"
+            },
+            "fluoride": {
+              "value": null,
+              "unit": "mg/L",
+              "quality_flag": "not_analyzed"
+            },
+            "nitrate": {
+              "value": null,
+              "unit": "mg/L",
+              "quality_flag": "not_analyzed"
+            },
+            "ec": {
+              "value": 9900.0,
+              "unit": "µS/cm",
+              "quality_flag": "ok"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "station_code": "RJ-1706",
+      "name_en": "Riico Pump House Near Monto Motors, Mia, Alwar, Rajasthan",
+      "name_hi": "अलवर निगरानी केंद्र (1706)",
+      "district_en": "Alwar",
+      "district_hi": "अलवर",
+      "block_en": "Alwar (CGWB Dataset)",
+      "block_hi": "अलवर (CGWB डेटासेट)",
+      "location_description_en": "Riico Pump House Near Monto Motors, Mia, Alwar, Rajasthan (Uploaded CGWB/NWMP 2017–2021 dataset)",
+      "location_description_hi": "अलवर भूजल निगरानी केंद्र (1706) — अपलोड किया गया डेटासेट",
+      "latitude": 27.4845,
+      "longitude": 76.5827,
+      "aquifer_type": "Alluvium / Sandstone (CGWB)",
+      "well_depth_m": 60.0,
+      "source": "CGWB",
+      "is_demo_data": true,
+      "readings": [
+        {
+          "campaign_id": "2017-PRE",
+          "sample_date": "2017-05-15",
+          "season": "pre_monsoon",
+          "source": "CGWB",
+          "is_demo_data": true,
+          "parameters": {
+            "ph": {
+              "value": 7.45,
+              "unit": "pH units",
+              "quality_flag": "ok"
+            },
+            "fluoride": {
+              "value": null,
+              "unit": "mg/L",
+              "quality_flag": "not_analyzed"
+            },
+            "nitrate": {
+              "value": null,
+              "unit": "mg/L",
+              "quality_flag": "not_analyzed"
+            },
+            "ec": {
+              "value": 970.0,
+              "unit": "µS/cm",
+              "quality_flag": "ok"
+            }
+          }
+        },
+        {
+          "campaign_id": "2018-PRE",
+          "sample_date": "2018-05-15",
+          "season": "pre_monsoon",
+          "source": "CGWB",
+          "is_demo_data": true,
+          "parameters": {
+            "ph": {
+              "value": 7.3,
+              "unit": "pH units",
+              "quality_flag": "ok"
+            },
+            "fluoride": {
+              "value": null,
+              "unit": "mg/L",
+              "quality_flag": "not_analyzed"
+            },
+            "nitrate": {
+              "value": null,
+              "unit": "mg/L",
+              "quality_flag": "not_analyzed"
+            },
+            "ec": {
+              "value": 1190.0,
+              "unit": "µS/cm",
+              "quality_flag": "ok"
+            }
+          }
+        },
+        {
+          "campaign_id": "2019-PRE",
+          "sample_date": "2019-05-15",
+          "season": "pre_monsoon",
+          "source": "CGWB",
+          "is_demo_data": true,
+          "parameters": {
+            "ph": {
+              "value": 7.1,
+              "unit": "pH units",
+              "quality_flag": "ok"
+            },
+            "fluoride": {
+              "value": null,
+              "unit": "mg/L",
+              "quality_flag": "not_analyzed"
+            },
+            "nitrate": {
+              "value": null,
+              "unit": "mg/L",
+              "quality_flag": "not_analyzed"
+            },
+            "ec": {
+              "value": 980.0,
+              "unit": "µS/cm",
+              "quality_flag": "ok"
+            }
+          }
+        },
+        {
+          "campaign_id": "2021-PRE",
+          "sample_date": "2021-05-15",
+          "season": "pre_monsoon",
+          "source": "CGWB",
+          "is_demo_data": true,
+          "parameters": {
+            "ph": {
+              "value": 7.35,
+              "unit": "pH units",
+              "quality_flag": "ok"
+            },
+            "fluoride": {
+              "value": null,
+              "unit": "mg/L",
+              "quality_flag": "not_analyzed"
+            },
+            "nitrate": {
+              "value": null,
+              "unit": "mg/L",
+              "quality_flag": "not_analyzed"
+            },
+            "ec": {
+              "value": 1254.0,
+              "unit": "µS/cm",
+              "quality_flag": "ok"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "station_code": "RJ-1707",
+      "name_en": "Bore Well In Modi Alkalis & Chemicals, Mia, Alwar, Rajasthan",
+      "name_hi": "अलवर निगरानी केंद्र (1707)",
+      "district_en": "Alwar",
+      "district_hi": "अलवर",
+      "block_en": "Alwar (CGWB Dataset)",
+      "block_hi": "अलवर (CGWB डेटासेट)",
+      "location_description_en": "Bore Well In Modi Alkalis & Chemicals, Mia, Alwar, Rajasthan (Uploaded CGWB/NWMP 2017–2021 dataset)",
+      "location_description_hi": "अलवर भूजल निगरानी केंद्र (1707) — अपलोड किया गया डेटासेट",
+      "latitude": 27.6299,
+      "longitude": 76.5652,
+      "aquifer_type": "Alluvium / Sandstone (CGWB)",
+      "well_depth_m": 60.0,
+      "source": "CGWB",
+      "is_demo_data": true,
+      "readings": [
+        {
+          "campaign_id": "2017-PRE",
+          "sample_date": "2017-05-15",
+          "season": "pre_monsoon",
+          "source": "CGWB",
+          "is_demo_data": true,
+          "parameters": {
+            "ph": {
+              "value": 7.45,
+              "unit": "pH units",
+              "quality_flag": "ok"
+            },
+            "fluoride": {
+              "value": null,
+              "unit": "mg/L",
+              "quality_flag": "not_analyzed"
+            },
+            "nitrate": {
+              "value": null,
+              "unit": "mg/L",
+              "quality_flag": "not_analyzed"
+            },
+            "ec": {
+              "value": 1610.0,
+              "unit": "µS/cm",
+              "quality_flag": "ok"
+            }
+          }
+        },
+        {
+          "campaign_id": "2018-PRE",
+          "sample_date": "2018-05-15",
+          "season": "pre_monsoon",
+          "source": "CGWB",
+          "is_demo_data": true,
+          "parameters": {
+            "ph": {
+              "value": 7.3,
+              "unit": "pH units",
+              "quality_flag": "ok"
+            },
+            "fluoride": {
+              "value": null,
+              "unit": "mg/L",
+              "quality_flag": "not_analyzed"
+            },
+            "nitrate": {
+              "value": null,
+              "unit": "mg/L",
+              "quality_flag": "not_analyzed"
+            },
+            "ec": {
+              "value": 2150.0,
+              "unit": "µS/cm",
+              "quality_flag": "ok"
+            }
+          }
+        },
+        {
+          "campaign_id": "2019-PRE",
+          "sample_date": "2019-05-15",
+          "season": "pre_monsoon",
+          "source": "CGWB",
+          "is_demo_data": true,
+          "parameters": {
+            "ph": {
+              "value": 7.4,
+              "unit": "pH units",
+              "quality_flag": "ok"
+            },
+            "fluoride": {
+              "value": null,
+              "unit": "mg/L",
+              "quality_flag": "not_analyzed"
+            },
+            "nitrate": {
+              "value": null,
+              "unit": "mg/L",
+              "quality_flag": "not_analyzed"
+            },
+            "ec": {
+              "value": 1940.0,
+              "unit": "µS/cm",
+              "quality_flag": "ok"
+            }
+          }
+        },
+        {
+          "campaign_id": "2021-PRE",
+          "sample_date": "2021-05-15",
+          "season": "pre_monsoon",
+          "source": "CGWB",
+          "is_demo_data": true,
+          "parameters": {
+            "ph": {
+              "value": 7.5,
+              "unit": "pH units",
+              "quality_flag": "ok"
+            },
+            "fluoride": {
+              "value": null,
+              "unit": "mg/L",
+              "quality_flag": "not_analyzed"
+            },
+            "nitrate": {
+              "value": null,
+              "unit": "mg/L",
+              "quality_flag": "not_analyzed"
+            },
+            "ec": {
+              "value": 2595.0,
+              "unit": "µS/cm",
+              "quality_flag": "ok"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "station_code": "RJ-1708",
+      "name_en": "Well Kothi In Village Bagar Rajput, Alwar, Rajasthan",
+      "name_hi": "अलवर निगरानी केंद्र (1708)",
+      "district_en": "Alwar",
+      "district_hi": "अलवर",
+      "block_en": "Alwar (CGWB Dataset)",
+      "block_hi": "अलवर (CGWB डेटासेट)",
+      "location_description_en": "Well Kothi In Village Bagar Rajput, Alwar, Rajasthan (Uploaded CGWB/NWMP 2017–2021 dataset)",
+      "location_description_hi": "अलवर भूजल निगरानी केंद्र (1708) — अपलोड किया गया डेटासेट",
+      "latitude": 27.5882,
+      "longitude": 76.7097,
+      "aquifer_type": "Alluvium / Sandstone (CGWB)",
+      "well_depth_m": 60.0,
+      "source": "CGWB",
+      "is_demo_data": true,
+      "readings": [
+        {
+          "campaign_id": "2017-PRE",
+          "sample_date": "2017-05-15",
+          "season": "pre_monsoon",
+          "source": "CGWB",
+          "is_demo_data": true,
+          "parameters": {
+            "ph": {
+              "value": 7.4,
+              "unit": "pH units",
+              "quality_flag": "ok"
+            },
+            "fluoride": {
+              "value": null,
+              "unit": "mg/L",
+              "quality_flag": "not_analyzed"
+            },
+            "nitrate": {
+              "value": null,
+              "unit": "mg/L",
+              "quality_flag": "not_analyzed"
+            },
+            "ec": {
+              "value": 1295.0,
+              "unit": "µS/cm",
+              "quality_flag": "ok"
+            }
+          }
+        },
+        {
+          "campaign_id": "2018-PRE",
+          "sample_date": "2018-05-15",
+          "season": "pre_monsoon",
+          "source": "CGWB",
+          "is_demo_data": true,
+          "parameters": {
+            "ph": {
+              "value": 7.25,
+              "unit": "pH units",
+              "quality_flag": "ok"
+            },
+            "fluoride": {
+              "value": null,
+              "unit": "mg/L",
+              "quality_flag": "not_analyzed"
+            },
+            "nitrate": {
+              "value": null,
+              "unit": "mg/L",
+              "quality_flag": "not_analyzed"
+            },
+            "ec": {
+              "value": 1410.0,
+              "unit": "µS/cm",
+              "quality_flag": "ok"
+            }
+          }
+        },
+        {
+          "campaign_id": "2019-PRE",
+          "sample_date": "2019-05-15",
+          "season": "pre_monsoon",
+          "source": "CGWB",
+          "is_demo_data": true,
+          "parameters": {
+            "ph": {
+              "value": 7.1,
+              "unit": "pH units",
+              "quality_flag": "ok"
+            },
+            "fluoride": {
+              "value": null,
+              "unit": "mg/L",
+              "quality_flag": "not_analyzed"
+            },
+            "nitrate": {
+              "value": null,
+              "unit": "mg/L",
+              "quality_flag": "not_analyzed"
+            },
+            "ec": {
+              "value": 1415.0,
+              "unit": "µS/cm",
+              "quality_flag": "ok"
+            }
+          }
+        },
+        {
+          "campaign_id": "2021-PRE",
+          "sample_date": "2021-05-15",
+          "season": "pre_monsoon",
+          "source": "CGWB",
+          "is_demo_data": true,
+          "parameters": {
+            "ph": {
+              "value": 7.3,
+              "unit": "pH units",
+              "quality_flag": "ok"
+            },
+            "fluoride": {
+              "value": null,
+              "unit": "mg/L",
+              "quality_flag": "not_analyzed"
+            },
+            "nitrate": {
+              "value": null,
+              "unit": "mg/L",
+              "quality_flag": "not_analyzed"
+            },
+            "ec": {
+              "value": 1267.0,
+              "unit": "µS/cm",
+              "quality_flag": "ok"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "station_code": "RJ-1720",
+      "name_en": "Chaudhary Ka Well Village Paniala, Kotaputali Near Associated Alcohol Br",
+      "name_hi": "जयपुर निगरानी केंद्र (1720)",
+      "district_en": "Jaipur",
+      "district_hi": "जयपुर",
+      "block_en": "Jaipur (CGWB Dataset)",
+      "block_hi": "जयपुर (CGWB डेटासेट)",
+      "location_description_en": "Chaudhary Ka Well Village Paniala, Kotaputali Near Associated Alcohol Breveries Ltd Jaipur, Rajasth (Uploaded CGWB/NWMP 2017–2021 dataset)",
+      "location_description_hi": "जयपुर भूजल निगरानी केंद्र (1720) — अपलोड किया गया डेटासेट",
+      "latitude": 26.9959,
+      "longitude": 75.8061,
+      "aquifer_type": "Alluvium / Sandstone (CGWB)",
+      "well_depth_m": 60.0,
+      "source": "CGWB",
+      "is_demo_data": true,
+      "readings": [
+        {
+          "campaign_id": "2017-PRE",
+          "sample_date": "2017-05-15",
+          "season": "pre_monsoon",
+          "source": "CGWB",
+          "is_demo_data": true,
+          "parameters": {
+            "ph": {
+              "value": 8.3,
+              "unit": "pH units",
+              "quality_flag": "ok"
+            },
+            "fluoride": {
+              "value": null,
+              "unit": "mg/L",
+              "quality_flag": "not_analyzed"
+            },
+            "nitrate": {
+              "value": null,
+              "unit": "mg/L",
+              "quality_flag": "not_analyzed"
+            },
+            "ec": {
+              "value": 1120.0,
+              "unit": "µS/cm",
+              "quality_flag": "ok"
+            }
+          }
+        },
+        {
+          "campaign_id": "2018-PRE",
+          "sample_date": "2018-05-15",
+          "season": "pre_monsoon",
+          "source": "CGWB",
+          "is_demo_data": true,
+          "parameters": {
+            "ph": {
+              "value": 7.65,
+              "unit": "pH units",
+              "quality_flag": "ok"
+            },
+            "fluoride": {
+              "value": null,
+              "unit": "mg/L",
+              "quality_flag": "not_analyzed"
+            },
+            "nitrate": {
+              "value": null,
+              "unit": "mg/L",
+              "quality_flag": "not_analyzed"
+            },
+            "ec": {
+              "value": 985.0,
+              "unit": "µS/cm",
+              "quality_flag": "ok"
+            }
+          }
+        },
+        {
+          "campaign_id": "2021-PRE",
+          "sample_date": "2021-05-15",
+          "season": "pre_monsoon",
+          "source": "CGWB",
+          "is_demo_data": true,
+          "parameters": {
+            "ph": {
+              "value": 7.65,
+              "unit": "pH units",
+              "quality_flag": "ok"
+            },
+            "fluoride": {
+              "value": null,
+              "unit": "mg/L",
+              "quality_flag": "not_analyzed"
+            },
+            "nitrate": {
+              "value": null,
+              "unit": "mg/L",
+              "quality_flag": "not_analyzed"
+            },
+            "ec": {
+              "value": 3170.0,
+              "unit": "µS/cm",
+              "quality_flag": "ok"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "station_code": "RJ-1721",
+      "name_en": "Phed Well Near Railway Line Jhotawara, Jaipur, Rajasthan",
+      "name_hi": "जयपुर निगरानी केंद्र (1721)",
+      "district_en": "Jaipur",
+      "district_hi": "जयपुर",
+      "block_en": "Jaipur (CGWB Dataset)",
+      "block_hi": "जयपुर (CGWB डेटासेट)",
+      "location_description_en": "Phed Well Near Railway Line Jhotawara, Jaipur, Rajasthan (Uploaded CGWB/NWMP 2017–2021 dataset)",
+      "location_description_hi": "जयपुर भूजल निगरानी केंद्र (1721) — अपलोड किया गया डेटासेट",
+      "latitude": 26.9184,
+      "longitude": 75.8198,
+      "aquifer_type": "Alluvium / Sandstone (CGWB)",
+      "well_depth_m": 60.0,
+      "source": "CGWB",
+      "is_demo_data": true,
+      "readings": [
+        {
+          "campaign_id": "2017-PRE",
+          "sample_date": "2017-05-15",
+          "season": "pre_monsoon",
+          "source": "CGWB",
+          "is_demo_data": true,
+          "parameters": {
+            "ph": {
+              "value": 8.35,
+              "unit": "pH units",
+              "quality_flag": "ok"
+            },
+            "fluoride": {
+              "value": null,
+              "unit": "mg/L",
+              "quality_flag": "not_analyzed"
+            },
+            "nitrate": {
+              "value": null,
+              "unit": "mg/L",
+              "quality_flag": "not_analyzed"
+            },
+            "ec": {
+              "value": 550.0,
+              "unit": "µS/cm",
+              "quality_flag": "ok"
+            }
+          }
+        },
+        {
+          "campaign_id": "2018-PRE",
+          "sample_date": "2018-05-15",
+          "season": "pre_monsoon",
+          "source": "CGWB",
+          "is_demo_data": true,
+          "parameters": {
+            "ph": {
+              "value": 7.85,
+              "unit": "pH units",
+              "quality_flag": "ok"
+            },
+            "fluoride": {
+              "value": null,
+              "unit": "mg/L",
+              "quality_flag": "not_analyzed"
+            },
+            "nitrate": {
+              "value": null,
+              "unit": "mg/L",
+              "quality_flag": "not_analyzed"
+            },
+            "ec": {
+              "value": 620.0,
+              "unit": "µS/cm",
+              "quality_flag": "ok"
+            }
+          }
+        },
+        {
+          "campaign_id": "2019-PRE",
+          "sample_date": "2019-05-15",
+          "season": "pre_monsoon",
+          "source": "CGWB",
+          "is_demo_data": true,
+          "parameters": {
+            "ph": {
+              "value": 7.95,
+              "unit": "pH units",
+              "quality_flag": "ok"
+            },
+            "fluoride": {
+              "value": null,
+              "unit": "mg/L",
+              "quality_flag": "not_analyzed"
+            },
+            "nitrate": {
+              "value": null,
+              "unit": "mg/L",
+              "quality_flag": "not_analyzed"
+            },
+            "ec": {
+              "value": 600.0,
+              "unit": "µS/cm",
+              "quality_flag": "ok"
+            }
+          }
+        },
+        {
+          "campaign_id": "2021-PRE",
+          "sample_date": "2021-05-15",
+          "season": "pre_monsoon",
+          "source": "CGWB",
+          "is_demo_data": true,
+          "parameters": {
+            "ph": {
+              "value": 8.0,
+              "unit": "pH units",
+              "quality_flag": "ok"
+            },
+            "fluoride": {
+              "value": null,
+              "unit": "mg/L",
+              "quality_flag": "not_analyzed"
+            },
+            "nitrate": {
+              "value": null,
+              "unit": "mg/L",
+              "quality_flag": "not_analyzed"
+            },
+            "ec": {
+              "value": 627.0,
+              "unit": "µS/cm",
+              "quality_flag": "ok"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "station_code": "RJ-1723",
+      "name_en": "Hand Pump Of Vidhani Village Goner Road Jaipur, Rajasthan",
+      "name_hi": "जयपुर निगरानी केंद्र (1723)",
+      "district_en": "Jaipur",
+      "district_hi": "जयपुर",
+      "block_en": "Jaipur (CGWB Dataset)",
+      "block_hi": "जयपुर (CGWB डेटासेट)",
+      "location_description_en": "Hand Pump Of Vidhani Village Goner Road Jaipur, Rajasthan (Uploaded CGWB/NWMP 2017–2021 dataset)",
+      "location_description_hi": "जयपुर भूजल निगरानी केंद्र (1723) — अपलोड किया गया डेटासेट",
+      "latitude": 27.0247,
+      "longitude": 75.7562,
+      "aquifer_type": "Alluvium / Sandstone (CGWB)",
+      "well_depth_m": 60.0,
+      "source": "CGWB",
+      "is_demo_data": true,
+      "readings": [
+        {
+          "campaign_id": "2017-PRE",
+          "sample_date": "2017-05-15",
+          "season": "pre_monsoon",
+          "source": "CGWB",
+          "is_demo_data": true,
+          "parameters": {
+            "ph": {
+              "value": 8.25,
+              "unit": "pH units",
+              "quality_flag": "ok"
+            },
+            "fluoride": {
+              "value": null,
+              "unit": "mg/L",
+              "quality_flag": "not_analyzed"
+            },
+            "nitrate": {
+              "value": null,
+              "unit": "mg/L",
+              "quality_flag": "not_analyzed"
+            },
+            "ec": {
+              "value": 3250.0,
+              "unit": "µS/cm",
+              "quality_flag": "ok"
+            }
+          }
+        },
+        {
+          "campaign_id": "2018-PRE",
+          "sample_date": "2018-05-15",
+          "season": "pre_monsoon",
+          "source": "CGWB",
+          "is_demo_data": true,
+          "parameters": {
+            "ph": {
+              "value": 7.95,
+              "unit": "pH units",
+              "quality_flag": "ok"
+            },
+            "fluoride": {
+              "value": null,
+              "unit": "mg/L",
+              "quality_flag": "not_analyzed"
+            },
+            "nitrate": {
+              "value": null,
+              "unit": "mg/L",
+              "quality_flag": "not_analyzed"
+            },
+            "ec": {
+              "value": 2750.0,
+              "unit": "µS/cm",
+              "quality_flag": "ok"
+            }
+          }
+        },
+        {
+          "campaign_id": "2019-PRE",
+          "sample_date": "2019-05-15",
+          "season": "pre_monsoon",
+          "source": "CGWB",
+          "is_demo_data": true,
+          "parameters": {
+            "ph": {
+              "value": 7.7,
+              "unit": "pH units",
+              "quality_flag": "ok"
+            },
+            "fluoride": {
+              "value": null,
+              "unit": "mg/L",
+              "quality_flag": "not_analyzed"
+            },
+            "nitrate": {
+              "value": null,
+              "unit": "mg/L",
+              "quality_flag": "not_analyzed"
+            },
+            "ec": {
+              "value": 3800.0,
+              "unit": "µS/cm",
+              "quality_flag": "ok"
+            }
+          }
+        },
+        {
+          "campaign_id": "2021-PRE",
+          "sample_date": "2021-05-15",
+          "season": "pre_monsoon",
+          "source": "CGWB",
+          "is_demo_data": true,
+          "parameters": {
+            "ph": {
+              "value": 7.75,
+              "unit": "pH units",
+              "quality_flag": "ok"
+            },
+            "fluoride": {
+              "value": null,
+              "unit": "mg/L",
+              "quality_flag": "not_analyzed"
+            },
+            "nitrate": {
+              "value": null,
+              "unit": "mg/L",
+              "quality_flag": "not_analyzed"
+            },
+            "ec": {
+              "value": 8495.0,
+              "unit": "µS/cm",
+              "quality_flag": "ok"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "station_code": "RJ-1724",
+      "name_en": "Well Of Goojaron Ki Talai, Mohana Road Sanganer Jaipur, Rajasthan",
+      "name_hi": "जयपुर निगरानी केंद्र (1724)",
+      "district_en": "Jaipur",
+      "district_hi": "जयपुर",
+      "block_en": "Jaipur (CGWB Dataset)",
+      "block_hi": "जयपुर (CGWB डेटासेट)",
+      "location_description_en": "Well Of Goojaron Ki Talai, Mohana Road Sanganer Jaipur, Rajasthan (Uploaded CGWB/NWMP 2017–2021 dataset)",
+      "location_description_hi": "जयपुर भूजल निगरानी केंद्र (1724) — अपलोड किया गया डेटासेट",
+      "latitude": 27.0281,
+      "longitude": 75.8541,
+      "aquifer_type": "Alluvium / Sandstone (CGWB)",
+      "well_depth_m": 60.0,
+      "source": "CGWB",
+      "is_demo_data": true,
+      "readings": [
+        {
+          "campaign_id": "2017-PRE",
+          "sample_date": "2017-05-15",
+          "season": "pre_monsoon",
+          "source": "CGWB",
+          "is_demo_data": true,
+          "parameters": {
+            "ph": {
+              "value": 8.3,
+              "unit": "pH units",
+              "quality_flag": "ok"
+            },
+            "fluoride": {
+              "value": null,
+              "unit": "mg/L",
+              "quality_flag": "not_analyzed"
+            },
+            "nitrate": {
+              "value": null,
+              "unit": "mg/L",
+              "quality_flag": "not_analyzed"
+            },
+            "ec": {
+              "value": 890.0,
+              "unit": "µS/cm",
+              "quality_flag": "ok"
+            }
+          }
+        },
+        {
+          "campaign_id": "2018-PRE",
+          "sample_date": "2018-05-15",
+          "season": "pre_monsoon",
+          "source": "CGWB",
+          "is_demo_data": true,
+          "parameters": {
+            "ph": {
+              "value": 8.15,
+              "unit": "pH units",
+              "quality_flag": "ok"
+            },
+            "fluoride": {
+              "value": null,
+              "unit": "mg/L",
+              "quality_flag": "not_analyzed"
+            },
+            "nitrate": {
+              "value": null,
+              "unit": "mg/L",
+              "quality_flag": "not_analyzed"
+            },
+            "ec": {
+              "value": 1635.0,
+              "unit": "µS/cm",
+              "quality_flag": "ok"
+            }
+          }
+        },
+        {
+          "campaign_id": "2019-PRE",
+          "sample_date": "2019-05-15",
+          "season": "pre_monsoon",
+          "source": "CGWB",
+          "is_demo_data": true,
+          "parameters": {
+            "ph": {
+              "value": 7.85,
+              "unit": "pH units",
+              "quality_flag": "ok"
+            },
+            "fluoride": {
+              "value": null,
+              "unit": "mg/L",
+              "quality_flag": "not_analyzed"
+            },
+            "nitrate": {
+              "value": null,
+              "unit": "mg/L",
+              "quality_flag": "not_analyzed"
+            },
+            "ec": {
+              "value": 455.0,
+              "unit": "µS/cm",
+              "quality_flag": "ok"
+            }
+          }
+        },
+        {
+          "campaign_id": "2021-PRE",
+          "sample_date": "2021-05-15",
+          "season": "pre_monsoon",
+          "source": "CGWB",
+          "is_demo_data": true,
+          "parameters": {
+            "ph": {
+              "value": 8.3,
+              "unit": "pH units",
+              "quality_flag": "ok"
+            },
+            "fluoride": {
+              "value": null,
+              "unit": "mg/L",
+              "quality_flag": "not_analyzed"
+            },
+            "nitrate": {
+              "value": null,
+              "unit": "mg/L",
+              "quality_flag": "not_analyzed"
+            },
+            "ec": {
+              "value": 519.0,
+              "unit": "µS/cm",
+              "quality_flag": "ok"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "station_code": "RJ-2019",
+      "name_en": "Near Uit Bridge, Udaipur",
+      "name_hi": "उदयपुर निगरानी केंद्र (2019)",
+      "district_en": "Udaipur",
+      "district_hi": "उदयपुर",
+      "block_en": "Udaipur (CGWB Dataset)",
+      "block_hi": "उदयपुर (CGWB डेटासेट)",
+      "location_description_en": "Near Uit Bridge, Udaipur (Uploaded CGWB/NWMP 2017–2021 dataset)",
+      "location_description_hi": "उदयपुर भूजल निगरानी केंद्र (2019) — अपलोड किया गया डेटासेट",
+      "latitude": 24.6777,
+      "longitude": 73.765,
+      "aquifer_type": "Alluvium / Sandstone (CGWB)",
+      "well_depth_m": 60.0,
+      "source": "CGWB",
+      "is_demo_data": true,
+      "readings": [
+        {
+          "campaign_id": "2017-PRE",
+          "sample_date": "2017-05-15",
+          "season": "pre_monsoon",
+          "source": "CGWB",
+          "is_demo_data": true,
+          "parameters": {
+            "ph": {
+              "value": 7.15,
+              "unit": "pH units",
+              "quality_flag": "ok"
+            },
+            "fluoride": {
+              "value": null,
+              "unit": "mg/L",
+              "quality_flag": "not_analyzed"
+            },
+            "nitrate": {
+              "value": null,
+              "unit": "mg/L",
+              "quality_flag": "not_analyzed"
+            },
+            "ec": {
+              "value": 1480.0,
+              "unit": "µS/cm",
+              "quality_flag": "ok"
+            }
+          }
+        },
+        {
+          "campaign_id": "2018-PRE",
+          "sample_date": "2018-05-15",
+          "season": "pre_monsoon",
+          "source": "CGWB",
+          "is_demo_data": true,
+          "parameters": {
+            "ph": {
+              "value": 6.85,
+              "unit": "pH units",
+              "quality_flag": "ok"
+            },
+            "fluoride": {
+              "value": null,
+              "unit": "mg/L",
+              "quality_flag": "not_analyzed"
+            },
+            "nitrate": {
+              "value": null,
+              "unit": "mg/L",
+              "quality_flag": "not_analyzed"
+            },
+            "ec": {
+              "value": 1800.0,
+              "unit": "µS/cm",
+              "quality_flag": "ok"
+            }
+          }
+        },
+        {
+          "campaign_id": "2019-PRE",
+          "sample_date": "2019-05-15",
+          "season": "pre_monsoon",
+          "source": "CGWB",
+          "is_demo_data": true,
+          "parameters": {
+            "ph": {
+              "value": 7.05,
+              "unit": "pH units",
+              "quality_flag": "ok"
+            },
+            "fluoride": {
+              "value": null,
+              "unit": "mg/L",
+              "quality_flag": "not_analyzed"
+            },
+            "nitrate": {
+              "value": null,
+              "unit": "mg/L",
+              "quality_flag": "not_analyzed"
+            },
+            "ec": {
+              "value": 1660.0,
+              "unit": "µS/cm",
+              "quality_flag": "ok"
+            }
+          }
+        },
+        {
+          "campaign_id": "2021-PRE",
+          "sample_date": "2021-05-15",
+          "season": "pre_monsoon",
+          "source": "CGWB",
+          "is_demo_data": true,
+          "parameters": {
+            "ph": {
+              "value": 7.1,
+              "unit": "pH units",
+              "quality_flag": "ok"
+            },
+            "fluoride": {
+              "value": null,
+              "unit": "mg/L",
+              "quality_flag": "not_analyzed"
+            },
+            "nitrate": {
+              "value": null,
+              "unit": "mg/L",
+              "quality_flag": "not_analyzed"
+            },
+            "ec": {
+              "value": 1225.0,
+              "unit": "µS/cm",
+              "quality_flag": "ok"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "station_code": "RJ-2020",
+      "name_en": "New Fatehpura, 200 Ft.From Panchwati Nallah, Udaipur",
+      "name_hi": "उदयपुर निगरानी केंद्र (2020)",
+      "district_en": "Udaipur",
+      "district_hi": "उदयपुर",
+      "block_en": "Udaipur (CGWB Dataset)",
+      "block_hi": "उदयपुर (CGWB डेटासेट)",
+      "location_description_en": "New Fatehpura, 200 Ft.From Panchwati Nallah, Udaipur (Uploaded CGWB/NWMP 2017–2021 dataset)",
+      "location_description_hi": "उदयपुर भूजल निगरानी केंद्र (2020) — अपलोड किया गया डेटासेट",
+      "latitude": 24.6782,
+      "longitude": 73.7707,
+      "aquifer_type": "Alluvium / Sandstone (CGWB)",
+      "well_depth_m": 60.0,
+      "source": "CGWB",
+      "is_demo_data": true,
+      "readings": [
+        {
+          "campaign_id": "2017-PRE",
+          "sample_date": "2017-05-15",
+          "season": "pre_monsoon",
+          "source": "CGWB",
+          "is_demo_data": true,
+          "parameters": {
+            "ph": {
+              "value": 7.15,
+              "unit": "pH units",
+              "quality_flag": "ok"
+            },
+            "fluoride": {
+              "value": null,
+              "unit": "mg/L",
+              "quality_flag": "not_analyzed"
+            },
+            "nitrate": {
+              "value": null,
+              "unit": "mg/L",
+              "quality_flag": "not_analyzed"
+            },
+            "ec": {
+              "value": 1685.0,
+              "unit": "µS/cm",
+              "quality_flag": "ok"
+            }
+          }
+        },
+        {
+          "campaign_id": "2018-PRE",
+          "sample_date": "2018-05-15",
+          "season": "pre_monsoon",
+          "source": "CGWB",
+          "is_demo_data": true,
+          "parameters": {
+            "ph": {
+              "value": 7.1,
+              "unit": "pH units",
+              "quality_flag": "ok"
+            },
+            "fluoride": {
+              "value": null,
+              "unit": "mg/L",
+              "quality_flag": "not_analyzed"
+            },
+            "nitrate": {
+              "value": null,
+              "unit": "mg/L",
+              "quality_flag": "not_analyzed"
+            },
+            "ec": {
+              "value": 2300.0,
+              "unit": "µS/cm",
+              "quality_flag": "ok"
+            }
+          }
+        },
+        {
+          "campaign_id": "2019-PRE",
+          "sample_date": "2019-05-15",
+          "season": "pre_monsoon",
+          "source": "CGWB",
+          "is_demo_data": true,
+          "parameters": {
+            "ph": {
+              "value": 7.3,
+              "unit": "pH units",
+              "quality_flag": "ok"
+            },
+            "fluoride": {
+              "value": null,
+              "unit": "mg/L",
+              "quality_flag": "not_analyzed"
+            },
+            "nitrate": {
+              "value": null,
+              "unit": "mg/L",
+              "quality_flag": "not_analyzed"
+            },
+            "ec": {
+              "value": 2400.0,
+              "unit": "µS/cm",
+              "quality_flag": "ok"
+            }
+          }
+        },
+        {
+          "campaign_id": "2021-PRE",
+          "sample_date": "2021-05-15",
+          "season": "pre_monsoon",
+          "source": "CGWB",
+          "is_demo_data": true,
+          "parameters": {
+            "ph": {
+              "value": 7.1,
+              "unit": "pH units",
+              "quality_flag": "ok"
+            },
+            "fluoride": {
+              "value": null,
+              "unit": "mg/L",
+              "quality_flag": "not_analyzed"
+            },
+            "nitrate": {
+              "value": null,
+              "unit": "mg/L",
+              "quality_flag": "not_analyzed"
+            },
+            "ec": {
+              "value": 1773.5,
+              "unit": "µS/cm",
+              "quality_flag": "ok"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "station_code": "RJ-2021",
+      "name_en": "Near Arvind General Store, Aloo Factory, Kacchi Basti, Sardarpura, Udaip",
+      "name_hi": "उदयपुर निगरानी केंद्र (2021)",
+      "district_en": "Udaipur",
+      "district_hi": "उदयपुर",
+      "block_en": "Udaipur (CGWB Dataset)",
+      "block_hi": "उदयपुर (CGWB डेटासेट)",
+      "location_description_en": "Near Arvind General Store, Aloo Factory, Kacchi Basti, Sardarpura, Udaipur (Uploaded CGWB/NWMP 2017–2021 dataset)",
+      "location_description_hi": "उदयपुर भूजल निगरानी केंद्र (2021) — अपलोड किया गया डेटासेट",
+      "latitude": 24.4674,
+      "longitude": 73.8132,
+      "aquifer_type": "Alluvium / Sandstone (CGWB)",
+      "well_depth_m": 60.0,
+      "source": "CGWB",
+      "is_demo_data": true,
+      "readings": [
+        {
+          "campaign_id": "2017-PRE",
+          "sample_date": "2017-05-15",
+          "season": "pre_monsoon",
+          "source": "CGWB",
+          "is_demo_data": true,
+          "parameters": {
+            "ph": {
+              "value": 6.9,
+              "unit": "pH units",
+              "quality_flag": "ok"
+            },
+            "fluoride": {
+              "value": null,
+              "unit": "mg/L",
+              "quality_flag": "not_analyzed"
+            },
+            "nitrate": {
+              "value": null,
+              "unit": "mg/L",
+              "quality_flag": "not_analyzed"
+            },
+            "ec": {
+              "value": 1620.0,
+              "unit": "µS/cm",
+              "quality_flag": "ok"
+            }
+          }
+        },
+        {
+          "campaign_id": "2018-PRE",
+          "sample_date": "2018-05-15",
+          "season": "pre_monsoon",
+          "source": "CGWB",
+          "is_demo_data": true,
+          "parameters": {
+            "ph": {
+              "value": 6.9,
+              "unit": "pH units",
+              "quality_flag": "ok"
+            },
+            "fluoride": {
+              "value": null,
+              "unit": "mg/L",
+              "quality_flag": "not_analyzed"
+            },
+            "nitrate": {
+              "value": null,
+              "unit": "mg/L",
+              "quality_flag": "not_analyzed"
+            },
+            "ec": {
+              "value": 2500.0,
+              "unit": "µS/cm",
+              "quality_flag": "ok"
+            }
+          }
+        },
+        {
+          "campaign_id": "2019-PRE",
+          "sample_date": "2019-05-15",
+          "season": "pre_monsoon",
+          "source": "CGWB",
+          "is_demo_data": true,
+          "parameters": {
+            "ph": {
+              "value": 3.5,
+              "unit": "pH units",
+              "quality_flag": "ok"
+            },
+            "fluoride": {
+              "value": null,
+              "unit": "mg/L",
+              "quality_flag": "not_analyzed"
+            },
+            "nitrate": {
+              "value": null,
+              "unit": "mg/L",
+              "quality_flag": "not_analyzed"
+            },
+            "ec": {
+              "value": 1780.0,
+              "unit": "µS/cm",
+              "quality_flag": "ok"
+            }
+          }
+        },
+        {
+          "campaign_id": "2021-PRE",
+          "sample_date": "2021-05-15",
+          "season": "pre_monsoon",
+          "source": "CGWB",
+          "is_demo_data": true,
+          "parameters": {
+            "ph": {
+              "value": 7.05,
+              "unit": "pH units",
+              "quality_flag": "ok"
+            },
+            "fluoride": {
+              "value": null,
+              "unit": "mg/L",
+              "quality_flag": "not_analyzed"
+            },
+            "nitrate": {
+              "value": null,
+              "unit": "mg/L",
+              "quality_flag": "not_analyzed"
+            },
+            "ec": {
+              "value": 1756.0,
+              "unit": "µS/cm",
+              "quality_flag": "ok"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "station_code": "RJ-2022",
+      "name_en": "Near Rana Pratap Nagar, Railway Station, Udaipur",
+      "name_hi": "उदयपुर निगरानी केंद्र (2022)",
+      "district_en": "Udaipur",
+      "district_hi": "उदयपुर",
+      "block_en": "Udaipur (CGWB Dataset)",
+      "block_hi": "उदयपुर (CGWB डेटासेट)",
+      "location_description_en": "Near Rana Pratap Nagar, Railway Station, Udaipur (Uploaded CGWB/NWMP 2017–2021 dataset)",
+      "location_description_hi": "उदयपुर भूजल निगरानी केंद्र (2022) — अपलोड किया गया डेटासेट",
+      "latitude": 24.5051,
+      "longitude": 73.6246,
+      "aquifer_type": "Alluvium / Sandstone (CGWB)",
+      "well_depth_m": 60.0,
+      "source": "CGWB",
+      "is_demo_data": true,
+      "readings": [
+        {
+          "campaign_id": "2017-PRE",
+          "sample_date": "2017-05-15",
+          "season": "pre_monsoon",
+          "source": "CGWB",
+          "is_demo_data": true,
+          "parameters": {
+            "ph": {
+              "value": 6.85,
+              "unit": "pH units",
+              "quality_flag": "ok"
+            },
+            "fluoride": {
+              "value": null,
+              "unit": "mg/L",
+              "quality_flag": "not_analyzed"
+            },
+            "nitrate": {
+              "value": null,
+              "unit": "mg/L",
+              "quality_flag": "not_analyzed"
+            },
+            "ec": {
+              "value": 1675.0,
+              "unit": "µS/cm",
+              "quality_flag": "ok"
+            }
+          }
+        },
+        {
+          "campaign_id": "2018-PRE",
+          "sample_date": "2018-05-15",
+          "season": "pre_monsoon",
+          "source": "CGWB",
+          "is_demo_data": true,
+          "parameters": {
+            "ph": {
+              "value": 7.25,
+              "unit": "pH units",
+              "quality_flag": "ok"
+            },
+            "fluoride": {
+              "value": null,
+              "unit": "mg/L",
+              "quality_flag": "not_analyzed"
+            },
+            "nitrate": {
+              "value": null,
+              "unit": "mg/L",
+              "quality_flag": "not_analyzed"
+            },
+            "ec": {
+              "value": 1520.0,
+              "unit": "µS/cm",
+              "quality_flag": "ok"
+            }
+          }
+        },
+        {
+          "campaign_id": "2019-PRE",
+          "sample_date": "2019-05-15",
+          "season": "pre_monsoon",
+          "source": "CGWB",
+          "is_demo_data": true,
+          "parameters": {
+            "ph": {
+              "value": 7.2,
+              "unit": "pH units",
+              "quality_flag": "ok"
+            },
+            "fluoride": {
+              "value": null,
+              "unit": "mg/L",
+              "quality_flag": "not_analyzed"
+            },
+            "nitrate": {
+              "value": null,
+              "unit": "mg/L",
+              "quality_flag": "not_analyzed"
+            },
+            "ec": {
+              "value": 1295.0,
+              "unit": "µS/cm",
+              "quality_flag": "ok"
+            }
+          }
+        },
+        {
+          "campaign_id": "2021-PRE",
+          "sample_date": "2021-05-15",
+          "season": "pre_monsoon",
+          "source": "CGWB",
+          "is_demo_data": true,
+          "parameters": {
+            "ph": {
+              "value": 7.2,
+              "unit": "pH units",
+              "quality_flag": "ok"
+            },
+            "fluoride": {
+              "value": null,
+              "unit": "mg/L",
+              "quality_flag": "not_analyzed"
+            },
+            "nitrate": {
+              "value": null,
+              "unit": "mg/L",
+              "quality_flag": "not_analyzed"
+            },
+            "ec": {
+              "value": 1775.0,
+              "unit": "µS/cm",
+              "quality_flag": "ok"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "station_code": "RJ-2029",
+      "name_en": "Near Gandhi Bhwan, Ajmer",
+      "name_hi": "अजमेर निगरानी केंद्र (2029)",
+      "district_en": "Ajmer",
+      "district_hi": "अजमेर",
+      "block_en": "Ajmer (CGWB Dataset)",
+      "block_hi": "अजमेर (CGWB डेटासेट)",
+      "location_description_en": "Near Gandhi Bhwan, Ajmer (Uploaded CGWB/NWMP 2017–2021 dataset)",
+      "location_description_hi": "अजमेर भूजल निगरानी केंद्र (2029) — अपलोड किया गया डेटासेट",
+      "latitude": 26.5249,
+      "longitude": 74.5742,
+      "aquifer_type": "Alluvium / Sandstone (CGWB)",
+      "well_depth_m": 60.0,
+      "source": "CGWB",
+      "is_demo_data": true,
+      "readings": [
+        {
+          "campaign_id": "2017-PRE",
+          "sample_date": "2017-05-15",
+          "season": "pre_monsoon",
+          "source": "CGWB",
+          "is_demo_data": true,
+          "parameters": {
+            "ph": {
+              "value": 8.3,
+              "unit": "pH units",
+              "quality_flag": "ok"
+            },
+            "fluoride": {
+              "value": null,
+              "unit": "mg/L",
+              "quality_flag": "not_analyzed"
+            },
+            "nitrate": {
+              "value": null,
+              "unit": "mg/L",
+              "quality_flag": "not_analyzed"
+            },
+            "ec": {
+              "value": 915.0,
+              "unit": "µS/cm",
+              "quality_flag": "ok"
+            }
+          }
+        },
+        {
+          "campaign_id": "2018-PRE",
+          "sample_date": "2018-05-15",
+          "season": "pre_monsoon",
+          "source": "CGWB",
+          "is_demo_data": true,
+          "parameters": {
+            "ph": {
+              "value": 8.0,
+              "unit": "pH units",
+              "quality_flag": "ok"
+            },
+            "fluoride": {
+              "value": null,
+              "unit": "mg/L",
+              "quality_flag": "not_analyzed"
+            },
+            "nitrate": {
+              "value": null,
+              "unit": "mg/L",
+              "quality_flag": "not_analyzed"
+            },
+            "ec": {
+              "value": 885.0,
+              "unit": "µS/cm",
+              "quality_flag": "ok"
+            }
+          }
+        },
+        {
+          "campaign_id": "2019-PRE",
+          "sample_date": "2019-05-15",
+          "season": "pre_monsoon",
+          "source": "CGWB",
+          "is_demo_data": true,
+          "parameters": {
+            "ph": {
+              "value": 7.9,
+              "unit": "pH units",
+              "quality_flag": "ok"
+            },
+            "fluoride": {
+              "value": null,
+              "unit": "mg/L",
+              "quality_flag": "not_analyzed"
+            },
+            "nitrate": {
+              "value": null,
+              "unit": "mg/L",
+              "quality_flag": "not_analyzed"
+            },
+            "ec": {
+              "value": 680.0,
+              "unit": "µS/cm",
+              "quality_flag": "ok"
+            }
+          }
+        },
+        {
+          "campaign_id": "2021-PRE",
+          "sample_date": "2021-05-15",
+          "season": "pre_monsoon",
+          "source": "CGWB",
+          "is_demo_data": true,
+          "parameters": {
+            "ph": {
+              "value": 8.05,
+              "unit": "pH units",
+              "quality_flag": "ok"
+            },
+            "fluoride": {
+              "value": null,
+              "unit": "mg/L",
+              "quality_flag": "not_analyzed"
+            },
+            "nitrate": {
+              "value": null,
+              "unit": "mg/L",
+              "quality_flag": "not_analyzed"
+            },
+            "ec": {
+              "value": 1720.0,
+              "unit": "µS/cm",
+              "quality_flag": "ok"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "station_code": "RJ-2030",
+      "name_en": "Opposite Private Bus Stand, Ajmer",
+      "name_hi": "अजमेर निगरानी केंद्र (2030)",
+      "district_en": "Ajmer",
+      "district_hi": "अजमेर",
+      "block_en": "Ajmer (CGWB Dataset)",
+      "block_hi": "अजमेर (CGWB डेटासेट)",
+      "location_description_en": "Opposite Private Bus Stand, Ajmer (Uploaded CGWB/NWMP 2017–2021 dataset)",
+      "location_description_hi": "अजमेर भूजल निगरानी केंद्र (2030) — अपलोड किया गया डेटासेट",
+      "latitude": 26.402,
+      "longitude": 74.7259,
+      "aquifer_type": "Alluvium / Sandstone (CGWB)",
+      "well_depth_m": 60.0,
+      "source": "CGWB",
+      "is_demo_data": true,
+      "readings": [
+        {
+          "campaign_id": "2017-PRE",
+          "sample_date": "2017-05-15",
+          "season": "pre_monsoon",
+          "source": "CGWB",
+          "is_demo_data": true,
+          "parameters": {
+            "ph": {
+              "value": 8.2,
+              "unit": "pH units",
+              "quality_flag": "ok"
+            },
+            "fluoride": {
+              "value": null,
+              "unit": "mg/L",
+              "quality_flag": "not_analyzed"
+            },
+            "nitrate": {
+              "value": null,
+              "unit": "mg/L",
+              "quality_flag": "not_analyzed"
+            },
+            "ec": {
+              "value": 2700.0,
+              "unit": "µS/cm",
+              "quality_flag": "ok"
+            }
+          }
+        },
+        {
+          "campaign_id": "2018-PRE",
+          "sample_date": "2018-05-15",
+          "season": "pre_monsoon",
+          "source": "CGWB",
+          "is_demo_data": true,
+          "parameters": {
+            "ph": {
+              "value": 8.1,
+              "unit": "pH units",
+              "quality_flag": "ok"
+            },
+            "fluoride": {
+              "value": null,
+              "unit": "mg/L",
+              "quality_flag": "not_analyzed"
+            },
+            "nitrate": {
+              "value": null,
+              "unit": "mg/L",
+              "quality_flag": "not_analyzed"
+            },
+            "ec": {
+              "value": 3200.0,
+              "unit": "µS/cm",
+              "quality_flag": "ok"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "station_code": "RJ-2031",
+      "name_en": "Near 9 No. Petrol Pump, Near Adarsh Nagar Gate, Ajmer",
+      "name_hi": "अजमेर निगरानी केंद्र (2031)",
+      "district_en": "Ajmer",
+      "district_hi": "अजमेर",
+      "block_en": "Ajmer (CGWB Dataset)",
+      "block_hi": "अजमेर (CGWB डेटासेट)",
+      "location_description_en": "Near 9 No. Petrol Pump, Near Adarsh Nagar Gate, Ajmer (Uploaded CGWB/NWMP 2017–2021 dataset)",
+      "location_description_hi": "अजमेर भूजल निगरानी केंद्र (2031) — अपलोड किया गया डेटासेट",
+      "latitude": 26.367,
+      "longitude": 74.5853,
+      "aquifer_type": "Alluvium / Sandstone (CGWB)",
+      "well_depth_m": 60.0,
+      "source": "CGWB",
+      "is_demo_data": true,
+      "readings": [
+        {
+          "campaign_id": "2017-PRE",
+          "sample_date": "2017-05-15",
+          "season": "pre_monsoon",
+          "source": "CGWB",
+          "is_demo_data": true,
+          "parameters": {
+            "ph": {
+              "value": 8.0,
+              "unit": "pH units",
+              "quality_flag": "ok"
+            },
+            "fluoride": {
+              "value": null,
+              "unit": "mg/L",
+              "quality_flag": "not_analyzed"
+            },
+            "nitrate": {
+              "value": null,
+              "unit": "mg/L",
+              "quality_flag": "not_analyzed"
+            },
+            "ec": {
+              "value": 955.0,
+              "unit": "µS/cm",
+              "quality_flag": "ok"
+            }
+          }
+        },
+        {
+          "campaign_id": "2018-PRE",
+          "sample_date": "2018-05-15",
+          "season": "pre_monsoon",
+          "source": "CGWB",
+          "is_demo_data": true,
+          "parameters": {
+            "ph": {
+              "value": 8.0,
+              "unit": "pH units",
+              "quality_flag": "ok"
+            },
+            "fluoride": {
+              "value": null,
+              "unit": "mg/L",
+              "quality_flag": "not_analyzed"
+            },
+            "nitrate": {
+              "value": null,
+              "unit": "mg/L",
+              "quality_flag": "not_analyzed"
+            },
+            "ec": {
+              "value": 790.0,
+              "unit": "µS/cm",
+              "quality_flag": "ok"
+            }
+          }
+        },
+        {
+          "campaign_id": "2019-PRE",
+          "sample_date": "2019-05-15",
+          "season": "pre_monsoon",
+          "source": "CGWB",
+          "is_demo_data": true,
+          "parameters": {
+            "ph": {
+              "value": 7.7,
+              "unit": "pH units",
+              "quality_flag": "ok"
+            },
+            "fluoride": {
+              "value": null,
+              "unit": "mg/L",
+              "quality_flag": "not_analyzed"
+            },
+            "nitrate": {
+              "value": null,
+              "unit": "mg/L",
+              "quality_flag": "not_analyzed"
+            },
+            "ec": {
+              "value": 1090.0,
+              "unit": "µS/cm",
+              "quality_flag": "ok"
+            }
+          }
+        },
+        {
+          "campaign_id": "2021-PRE",
+          "sample_date": "2021-05-15",
+          "season": "pre_monsoon",
+          "source": "CGWB",
+          "is_demo_data": true,
+          "parameters": {
+            "ph": {
+              "value": 8.1,
+              "unit": "pH units",
+              "quality_flag": "ok"
+            },
+            "fluoride": {
+              "value": null,
+              "unit": "mg/L",
+              "quality_flag": "not_analyzed"
+            },
+            "nitrate": {
+              "value": null,
+              "unit": "mg/L",
+              "quality_flag": "not_analyzed"
+            },
+            "ec": {
+              "value": 1040.0,
+              "unit": "µS/cm",
+              "quality_flag": "ok"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "station_code": "RJ-2032",
+      "name_en": "Near Khanpura Talab, Ajmer",
+      "name_hi": "अजमेर निगरानी केंद्र (2032)",
+      "district_en": "Ajmer",
+      "district_hi": "अजमेर",
+      "block_en": "Ajmer (CGWB Dataset)",
+      "block_hi": "अजमेर (CGWB डेटासेट)",
+      "location_description_en": "Near Khanpura Talab, Ajmer (Uploaded CGWB/NWMP 2017–2021 dataset)",
+      "location_description_hi": "अजमेर भूजल निगरानी केंद्र (2032) — अपलोड किया गया डेटासेट",
+      "latitude": 26.4978,
+      "longitude": 74.6765,
+      "aquifer_type": "Alluvium / Sandstone (CGWB)",
+      "well_depth_m": 60.0,
+      "source": "CGWB",
+      "is_demo_data": true,
+      "readings": [
+        {
+          "campaign_id": "2017-PRE",
+          "sample_date": "2017-05-15",
+          "season": "pre_monsoon",
+          "source": "CGWB",
+          "is_demo_data": true,
+          "parameters": {
+            "ph": {
+              "value": 7.9,
+              "unit": "pH units",
+              "quality_flag": "ok"
+            },
+            "fluoride": {
+              "value": null,
+              "unit": "mg/L",
+              "quality_flag": "not_analyzed"
+            },
+            "nitrate": {
+              "value": null,
+              "unit": "mg/L",
+              "quality_flag": "not_analyzed"
+            },
+            "ec": {
+              "value": 370.0,
+              "unit": "µS/cm",
+              "quality_flag": "ok"
+            }
+          }
+        },
+        {
+          "campaign_id": "2018-PRE",
+          "sample_date": "2018-05-15",
+          "season": "pre_monsoon",
+          "source": "CGWB",
+          "is_demo_data": true,
+          "parameters": {
+            "ph": {
+              "value": 8.0,
+              "unit": "pH units",
+              "quality_flag": "ok"
+            },
+            "fluoride": {
+              "value": null,
+              "unit": "mg/L",
+              "quality_flag": "not_analyzed"
+            },
+            "nitrate": {
+              "value": null,
+              "unit": "mg/L",
+              "quality_flag": "not_analyzed"
+            },
+            "ec": {
+              "value": 745.0,
+              "unit": "µS/cm",
+              "quality_flag": "ok"
+            }
+          }
+        },
+        {
+          "campaign_id": "2019-PRE",
+          "sample_date": "2019-05-15",
+          "season": "pre_monsoon",
+          "source": "CGWB",
+          "is_demo_data": true,
+          "parameters": {
+            "ph": {
+              "value": 7.9,
+              "unit": "pH units",
+              "quality_flag": "ok"
+            },
+            "fluoride": {
+              "value": null,
+              "unit": "mg/L",
+              "quality_flag": "not_analyzed"
+            },
+            "nitrate": {
+              "value": null,
+              "unit": "mg/L",
+              "quality_flag": "not_analyzed"
+            },
+            "ec": {
+              "value": 370.0,
+              "unit": "µS/cm",
+              "quality_flag": "ok"
+            }
+          }
+        },
+        {
+          "campaign_id": "2021-PRE",
+          "sample_date": "2021-05-15",
+          "season": "pre_monsoon",
+          "source": "CGWB",
+          "is_demo_data": true,
+          "parameters": {
+            "ph": {
+              "value": 8.3,
+              "unit": "pH units",
+              "quality_flag": "ok"
+            },
+            "fluoride": {
+              "value": null,
+              "unit": "mg/L",
+              "quality_flag": "not_analyzed"
+            },
+            "nitrate": {
+              "value": null,
+              "unit": "mg/L",
+              "quality_flag": "not_analyzed"
+            },
+            "ec": {
+              "value": 395.0,
+              "unit": "µS/cm",
+              "quality_flag": "ok"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "station_code": "RJ-2965",
+      "name_en": "Shri Girdhari Singh Choudhary Near Bandi River Bridge, Pali Bye Pass Roa",
+      "name_hi": "पाली निगरानी केंद्र (2965)",
+      "district_en": "Pali",
+      "district_hi": "पाली",
+      "block_en": "Pali (CGWB Dataset)",
+      "block_hi": "पाली (CGWB डेटासेट)",
+      "location_description_en": "Shri Girdhari Singh Choudhary Near Bandi River Bridge, Pali Bye Pass Road, Pali, Rajasthan (Uploaded CGWB/NWMP 2017–2021 dataset)",
+      "location_description_hi": "पाली भूजल निगरानी केंद्र (2965) — अपलोड किया गया डेटासेट",
+      "latitude": 25.811,
+      "longitude": 73.3589,
+      "aquifer_type": "Alluvium / Sandstone (CGWB)",
+      "well_depth_m": 60.0,
+      "source": "CGWB",
+      "is_demo_data": true,
+      "readings": [
+        {
+          "campaign_id": "2017-PRE",
+          "sample_date": "2017-05-15",
+          "season": "pre_monsoon",
+          "source": "CGWB",
+          "is_demo_data": true,
+          "parameters": {
+            "ph": {
+              "value": 8.3,
+              "unit": "pH units",
+              "quality_flag": "ok"
+            },
+            "fluoride": {
+              "value": null,
+              "unit": "mg/L",
+              "quality_flag": "not_analyzed"
+            },
+            "nitrate": {
+              "value": null,
+              "unit": "mg/L",
+              "quality_flag": "not_analyzed"
+            },
+            "ec": {
+              "value": 1580.0,
+              "unit": "µS/cm",
+              "quality_flag": "ok"
+            }
+          }
+        },
+        {
+          "campaign_id": "2018-PRE",
+          "sample_date": "2018-05-15",
+          "season": "pre_monsoon",
+          "source": "CGWB",
+          "is_demo_data": true,
+          "parameters": {
+            "ph": {
+              "value": 8.5,
+              "unit": "pH units",
+              "quality_flag": "ok"
+            },
+            "fluoride": {
+              "value": null,
+              "unit": "mg/L",
+              "quality_flag": "not_analyzed"
+            },
+            "nitrate": {
+              "value": null,
+              "unit": "mg/L",
+              "quality_flag": "not_analyzed"
+            },
+            "ec": {
+              "value": 4600.0,
+              "unit": "µS/cm",
+              "quality_flag": "ok"
+            }
+          }
+        },
+        {
+          "campaign_id": "2019-PRE",
+          "sample_date": "2019-05-15",
+          "season": "pre_monsoon",
+          "source": "CGWB",
+          "is_demo_data": true,
+          "parameters": {
+            "ph": {
+              "value": 8.2,
+              "unit": "pH units",
+              "quality_flag": "ok"
+            },
+            "fluoride": {
+              "value": null,
+              "unit": "mg/L",
+              "quality_flag": "not_analyzed"
+            },
+            "nitrate": {
+              "value": null,
+              "unit": "mg/L",
+              "quality_flag": "not_analyzed"
+            },
+            "ec": {
+              "value": 5100.0,
+              "unit": "µS/cm",
+              "quality_flag": "ok"
+            }
+          }
+        },
+        {
+          "campaign_id": "2021-PRE",
+          "sample_date": "2021-05-15",
+          "season": "pre_monsoon",
+          "source": "CGWB",
+          "is_demo_data": true,
+          "parameters": {
+            "ph": {
+              "value": 8.1,
+              "unit": "pH units",
+              "quality_flag": "ok"
+            },
+            "fluoride": {
+              "value": null,
+              "unit": "mg/L",
+              "quality_flag": "not_analyzed"
+            },
+            "nitrate": {
+              "value": null,
+              "unit": "mg/L",
+              "quality_flag": "not_analyzed"
+            },
+            "ec": {
+              "value": 6600.0,
+              "unit": "µS/cm",
+              "quality_flag": "ok"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "station_code": "RJ-2967",
+      "name_en": "Sh. Pol Singh Purohit, Village Punayata, Pali, Rajasthan",
+      "name_hi": "पाली निगरानी केंद्र (2967)",
+      "district_en": "Pali",
+      "district_hi": "पाली",
+      "block_en": "Pali (CGWB Dataset)",
+      "block_hi": "पाली (CGWB डेटासेट)",
+      "location_description_en": "Sh. Pol Singh Purohit, Village Punayata, Pali, Rajasthan (Uploaded CGWB/NWMP 2017–2021 dataset)",
+      "location_description_hi": "पाली भूजल निगरानी केंद्र (2967) — अपलोड किया गया डेटासेट",
+      "latitude": 25.7566,
+      "longitude": 73.3584,
+      "aquifer_type": "Alluvium / Sandstone (CGWB)",
+      "well_depth_m": 60.0,
+      "source": "CGWB",
+      "is_demo_data": true,
+      "readings": [
+        {
+          "campaign_id": "2017-PRE",
+          "sample_date": "2017-05-15",
+          "season": "pre_monsoon",
+          "source": "CGWB",
+          "is_demo_data": true,
+          "parameters": {
+            "ph": {
+              "value": 7.95,
+              "unit": "pH units",
+              "quality_flag": "ok"
+            },
+            "fluoride": {
+              "value": null,
+              "unit": "mg/L",
+              "quality_flag": "not_analyzed"
+            },
+            "nitrate": {
+              "value": null,
+              "unit": "mg/L",
+              "quality_flag": "not_analyzed"
+            },
+            "ec": {
+              "value": 2360.0,
+              "unit": "µS/cm",
+              "quality_flag": "ok"
+            }
+          }
+        },
+        {
+          "campaign_id": "2018-PRE",
+          "sample_date": "2018-05-15",
+          "season": "pre_monsoon",
+          "source": "CGWB",
+          "is_demo_data": true,
+          "parameters": {
+            "ph": {
+              "value": 8.1,
+              "unit": "pH units",
+              "quality_flag": "ok"
+            },
+            "fluoride": {
+              "value": null,
+              "unit": "mg/L",
+              "quality_flag": "not_analyzed"
+            },
+            "nitrate": {
+              "value": null,
+              "unit": "mg/L",
+              "quality_flag": "not_analyzed"
+            },
+            "ec": {
+              "value": 5450.0,
+              "unit": "µS/cm",
+              "quality_flag": "ok"
+            }
+          }
+        },
+        {
+          "campaign_id": "2019-PRE",
+          "sample_date": "2019-05-15",
+          "season": "pre_monsoon",
+          "source": "CGWB",
+          "is_demo_data": true,
+          "parameters": {
+            "ph": {
+              "value": 8.3,
+              "unit": "pH units",
+              "quality_flag": "ok"
+            },
+            "fluoride": {
+              "value": null,
+              "unit": "mg/L",
+              "quality_flag": "not_analyzed"
+            },
+            "nitrate": {
+              "value": null,
+              "unit": "mg/L",
+              "quality_flag": "not_analyzed"
+            },
+            "ec": {
+              "value": 1310.0,
+              "unit": "µS/cm",
+              "quality_flag": "ok"
+            }
+          }
+        },
+        {
+          "campaign_id": "2021-PRE",
+          "sample_date": "2021-05-15",
+          "season": "pre_monsoon",
+          "source": "CGWB",
+          "is_demo_data": true,
+          "parameters": {
+            "ph": {
+              "value": 7.8,
+              "unit": "pH units",
+              "quality_flag": "ok"
+            },
+            "fluoride": {
+              "value": null,
+              "unit": "mg/L",
+              "quality_flag": "not_analyzed"
+            },
+            "nitrate": {
+              "value": null,
+              "unit": "mg/L",
+              "quality_flag": "not_analyzed"
+            },
+            "ec": {
+              "value": 7705.0,
+              "unit": "µS/cm",
+              "quality_flag": "ok"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "station_code": "RJ-2969",
+      "name_en": "M/S Specialty Silica Ltd., Mia Alwar Agro Food Park, Alwar, Rajasthan",
+      "name_hi": "अलवर निगरानी केंद्र (2969)",
+      "district_en": "Alwar",
+      "district_hi": "अलवर",
+      "block_en": "Alwar (CGWB Dataset)",
+      "block_hi": "अलवर (CGWB डेटासेट)",
+      "location_description_en": "M/S Specialty Silica Ltd., Mia Alwar Agro Food Park, Alwar, Rajasthan (Uploaded CGWB/NWMP 2017–2021 dataset)",
+      "location_description_hi": "अलवर भूजल निगरानी केंद्र (2969) — अपलोड किया गया डेटासेट",
+      "latitude": 27.5289,
+      "longitude": 76.7231,
+      "aquifer_type": "Alluvium / Sandstone (CGWB)",
+      "well_depth_m": 60.0,
+      "source": "CGWB",
+      "is_demo_data": true,
+      "readings": [
+        {
+          "campaign_id": "2017-PRE",
+          "sample_date": "2017-05-15",
+          "season": "pre_monsoon",
+          "source": "CGWB",
+          "is_demo_data": true,
+          "parameters": {
+            "ph": {
+              "value": 7.25,
+              "unit": "pH units",
+              "quality_flag": "ok"
+            },
+            "fluoride": {
+              "value": null,
+              "unit": "mg/L",
+              "quality_flag": "not_analyzed"
+            },
+            "nitrate": {
+              "value": null,
+              "unit": "mg/L",
+              "quality_flag": "not_analyzed"
+            },
+            "ec": {
+              "value": 765.0,
+              "unit": "µS/cm",
+              "quality_flag": "ok"
+            }
+          }
+        },
+        {
+          "campaign_id": "2018-PRE",
+          "sample_date": "2018-05-15",
+          "season": "pre_monsoon",
+          "source": "CGWB",
+          "is_demo_data": true,
+          "parameters": {
+            "ph": {
+              "value": 7.05,
+              "unit": "pH units",
+              "quality_flag": "ok"
+            },
+            "fluoride": {
+              "value": null,
+              "unit": "mg/L",
+              "quality_flag": "not_analyzed"
+            },
+            "nitrate": {
+              "value": null,
+              "unit": "mg/L",
+              "quality_flag": "not_analyzed"
+            },
+            "ec": {
+              "value": 1005.0,
+              "unit": "µS/cm",
+              "quality_flag": "ok"
+            }
+          }
+        },
+        {
+          "campaign_id": "2019-PRE",
+          "sample_date": "2019-05-15",
+          "season": "pre_monsoon",
+          "source": "CGWB",
+          "is_demo_data": true,
+          "parameters": {
+            "ph": {
+              "value": 7.1,
+              "unit": "pH units",
+              "quality_flag": "ok"
+            },
+            "fluoride": {
+              "value": null,
+              "unit": "mg/L",
+              "quality_flag": "not_analyzed"
+            },
+            "nitrate": {
+              "value": null,
+              "unit": "mg/L",
+              "quality_flag": "not_analyzed"
+            },
+            "ec": {
+              "value": 975.0,
+              "unit": "µS/cm",
+              "quality_flag": "ok"
+            }
+          }
+        },
+        {
+          "campaign_id": "2021-PRE",
+          "sample_date": "2021-05-15",
+          "season": "pre_monsoon",
+          "source": "CGWB",
+          "is_demo_data": true,
+          "parameters": {
+            "ph": {
+              "value": 7.15,
+              "unit": "pH units",
+              "quality_flag": "ok"
+            },
+            "fluoride": {
+              "value": null,
+              "unit": "mg/L",
+              "quality_flag": "not_analyzed"
+            },
+            "nitrate": {
+              "value": null,
+              "unit": "mg/L",
+              "quality_flag": "not_analyzed"
+            },
+            "ec": {
+              "value": 1011.5,
+              "unit": "µS/cm",
+              "quality_flag": "ok"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "station_code": "RJ-4803",
+      "name_en": "Shahid Capt, Chandra Choudhary Park, Bikaner",
+      "name_hi": "बीकानेर निगरानी केंद्र (4803)",
+      "district_en": "Bikaner",
+      "district_hi": "बीकानेर",
+      "block_en": "Bikaner (CGWB Dataset)",
+      "block_hi": "बीकानेर (CGWB डेटासेट)",
+      "location_description_en": "Shahid Capt, Chandra Choudhary Park, Bikaner (Uploaded CGWB/NWMP 2017–2021 dataset)",
+      "location_description_hi": "बीकानेर भूजल निगरानी केंद्र (4803) — अपलोड किया गया डेटासेट",
+      "latitude": 27.9398,
+      "longitude": 73.3486,
+      "aquifer_type": "Alluvium / Sandstone (CGWB)",
+      "well_depth_m": 60.0,
+      "source": "CGWB",
+      "is_demo_data": true,
+      "readings": [
+        {
+          "campaign_id": "2019-PRE",
+          "sample_date": "2019-05-15",
+          "season": "pre_monsoon",
+          "source": "CGWB",
+          "is_demo_data": true,
+          "parameters": {
+            "ph": {
+              "value": 7.35,
+              "unit": "pH units",
+              "quality_flag": "ok"
+            },
+            "fluoride": {
+              "value": null,
+              "unit": "mg/L",
+              "quality_flag": "not_analyzed"
+            },
+            "nitrate": {
+              "value": null,
+              "unit": "mg/L",
+              "quality_flag": "not_analyzed"
+            },
+            "ec": {
+              "value": 5150.0,
+              "unit": "µS/cm",
+              "quality_flag": "ok"
+            }
+          }
+        },
+        {
+          "campaign_id": "2021-PRE",
+          "sample_date": "2021-05-15",
+          "season": "pre_monsoon",
+          "source": "CGWB",
+          "is_demo_data": true,
+          "parameters": {
+            "ph": {
+              "value": 7.25,
+              "unit": "pH units",
+              "quality_flag": "ok"
+            },
+            "fluoride": {
+              "value": null,
+              "unit": "mg/L",
+              "quality_flag": "not_analyzed"
+            },
+            "nitrate": {
+              "value": null,
+              "unit": "mg/L",
+              "quality_flag": "not_analyzed"
+            },
+            "ec": {
+              "value": 5175.0,
+              "unit": "µS/cm",
+              "quality_flag": "ok"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

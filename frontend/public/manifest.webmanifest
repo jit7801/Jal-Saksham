@@ -1,0 +1,18 @@
+{
+  "name": "JalSaksham — Groundwater Quality Intelligence",
+  "short_name": "JalSaksham",
+  "description": "Multilingual groundwater quality screening prototype for Rajasthan (Illustrative demo data).",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#F5F8F8",
+  "theme_color": "#0F4C5C",
+  "lang": "en",
+  "icons": [
+    {
+      "src": "/icons/jalsaksham-icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
