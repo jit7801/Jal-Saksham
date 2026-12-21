@@ -63,6 +63,13 @@ async function fetchJson<T>(url: string, init?: RequestInit): Promise<T> {
       throw new Error(detailMsg);
     }
 
+    const contentType = response.headers.get("content-type") ?? "";
+    if (!contentType.includes("application/json")) {
+      throw new Error(
+        "Backend API is not configured or unreachable (received HTML instead of JSON). Set VITE_API_BASE_URL in Vercel to your Render backend URL."
+      );
+    }
+
     return (await response.json()) as T;
   } catch (err) {
     if (err instanceof DOMException && err.name === "AbortError") {
