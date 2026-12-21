@@ -16,6 +16,7 @@ import type {
   StationScreeningResponse,
   StationSummary,
 } from "../types/api";
+import { API_TIMEOUT_MS, buildApiUrl } from "../config/api";
 import {
   getCachedDistrictSummaries,
   getCachedHistory,
@@ -23,8 +24,6 @@ import {
   getCachedStations,
   saveDistrictBundle,
 } from "./offlineDb";
-
-const API_BASE = import.meta.env.VITE_API_BASE_URL ?? "";
 
 export interface FetchResult<T> {
   data: T;
@@ -40,26 +39,39 @@ export class OfflineUnavailableError extends Error {
 }
 
 async function fetchJson<T>(url: string, init?: RequestInit): Promise<T> {
-  const response = await fetch(`${API_BASE}${url}`, {
-    ...init,
-    headers: {
-      "Content-Type": "application/json",
-      ...(init?.headers ?? {}),
-    },
-  });
+  const controller = new AbortController();
+  const timeoutId = window.setTimeout(() => controller.abort(), API_TIMEOUT_MS);
 
-  if (!response.ok) {
-    let detailMsg = `HTTP ${response.status}`;
-    try {
-      const errBody = await response.json();
-      detailMsg = errBody?.detail?.message ?? detailMsg;
-    } catch {
-      // ignore non-JSON error body
+  try {
+    const response = await fetch(buildApiUrl(url), {
+      ...init,
+      signal: init?.signal ?? controller.signal,
+      headers: {
+        "Content-Type": "application/json",
+        ...(init?.headers ?? {}),
+      },
+    });
+
+    if (!response.ok) {
+      let detailMsg = `HTTP ${response.status}`;
+      try {
+        const errBody = await response.json();
+        detailMsg = errBody?.detail?.message ?? detailMsg;
+      } catch {
+        // ignore non-JSON error body
+      }
+      throw new Error(detailMsg);
     }
-    throw new Error(detailMsg);
-  }
 
-  return (await response.json()) as T;
+    return (await response.json()) as T;
+  } catch (err) {
+    if (err instanceof DOMException && err.name === "AbortError") {
+      throw new Error("Request timed out while contacting the backend service.");
+    }
+    throw err;
+  } finally {
+    window.clearTimeout(timeoutId);
+  }
 }
 
 export async function fetchDistricts(): Promise<FetchResult<DistrictSummary[]>> {

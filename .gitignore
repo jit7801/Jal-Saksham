@@ -9,9 +9,16 @@ venv/
 
 # Node / Frontend
 node_modules/
+dist/
 frontend/dist/
 frontend/.vite/
+*.tsbuildinfo
 *.local
+
+# Environment files
+.env
+.env.*
+!.env.example
 
 # OS / Editor
 .DS_Store
