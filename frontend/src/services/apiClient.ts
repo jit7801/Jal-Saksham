@@ -16,7 +16,7 @@ import type {
   StationScreeningResponse,
   StationSummary,
 } from "../types/api";
-import { API_BASE_URL, API_TIMEOUT_MS, buildApiUrl } from "../config/api";
+import { API_TIMEOUT_MS, buildApiUrl } from "../config/api";
 import {
   getCachedDistrictSummaries,
   getCachedHistory,
@@ -96,7 +96,7 @@ export async function fetchDistricts(): Promise<FetchResult<DistrictSummary[]>> 
     const data = await fetchJson<DistrictSummary[]>("/api/districts");
     return { data, fromCache: false, cachedAt: null };
   } catch (err) {
-    if (!API_BASE_URL && navigator.onLine) {
+    if (navigator.onLine) {
       const snap = await loadSnapshot();
       return { data: snap.districts, fromCache: false, cachedAt: null };
     }
@@ -136,7 +136,7 @@ export async function fetchStations(filters?: {
     const data = await fetchJson<StationSummary[]>(`/api/stations${qs}`);
     return { data, fromCache: false, cachedAt: null };
   } catch (err) {
-    if (!API_BASE_URL && navigator.onLine) {
+    if (navigator.onLine) {
       const data = await snapshotStations(filters);
       return { data, fromCache: false, cachedAt: null };
     }
@@ -164,7 +164,7 @@ export async function fetchStationScreening(
     );
     return { data, fromCache: false, cachedAt: null };
   } catch (err) {
-    if (!API_BASE_URL && navigator.onLine) {
+    if (navigator.onLine) {
       const snap = await loadSnapshot();
       const data = snap.screenings[stationCode.toUpperCase()];
       if (data) return { data, fromCache: false, cachedAt: null };
@@ -196,7 +196,7 @@ export async function fetchStationHistory(
     );
     return { data, fromCache: false, cachedAt: null };
   } catch (err) {
-    if (!API_BASE_URL && navigator.onLine) {
+    if (navigator.onLine) {
       const snap = await loadSnapshot();
       const data = snap.histories[stationCode.toUpperCase()];
       if (data) return { data, fromCache: false, cachedAt: null };
@@ -226,7 +226,7 @@ export async function sendSmsQuery(
       body: JSON.stringify({ message, language }),
     });
   } catch (err) {
-    if (!API_BASE_URL && navigator.onLine) {
+    if (navigator.onLine) {
       return snapshotSmsReply(message, language);
     }
     throw err;
@@ -243,7 +243,7 @@ export async function fetchIvrScript(
       body: JSON.stringify({ station_code: stationCode, language }),
     });
   } catch (err) {
-    if (!API_BASE_URL && navigator.onLine) {
+    if (navigator.onLine) {
       return snapshotIvrScript(stationCode, language);
     }
     throw err;
@@ -259,11 +259,8 @@ export async function syncDistrictToOffline(districtName: string) {
       `/api/districts/${encodeURIComponent(districtName)}/bundle`
     );
     return saveDistrictBundle(bundle);
-  } catch (err) {
-    if (!API_BASE_URL) {
-      const bundle = await snapshotDistrictBundle(districtName);
-      return saveDistrictBundle(bundle);
-    }
-    throw err;
+  } catch {
+    const bundle = await snapshotDistrictBundle(districtName);
+    return saveDistrictBundle(bundle);
   }
 }
