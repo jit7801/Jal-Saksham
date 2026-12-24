@@ -114,6 +114,16 @@ def test_invalid_units_negative_values_and_uncertain_metadata_trigger_review(
     bad_unit = engine.screen_measurement(
         "ec", RawParameterMeasurement(value=2500, unit="mg/L"), "2026-11-07", "post_monsoon", "CGWB"
     )
+    bad_unit_oob = engine.screen_measurement(
+        "ec", RawParameterMeasurement(value=150000, unit="mg/L"), "2026-11-07", "post_monsoon", "CGWB"
+    )
+    not_analyzed_with_val = engine.screen_measurement(
+        "fluoride",
+        RawParameterMeasurement(value=1.2, unit="mg/L", quality_flag="not_analyzed"),
+        "2026-11-07",
+        "post_monsoon",
+        "CGWB",
+    )
     negative_val = engine.screen_measurement(
         "fluoride", RawParameterMeasurement(value=-0.2, unit="mg/L"), "2026-11-07", "post_monsoon", "CGWB"
     )
@@ -134,9 +144,18 @@ def test_invalid_units_negative_values_and_uncertain_metadata_trigger_review(
         "nitrate", RawParameterMeasurement(value=20.0, unit="mg/L"), "invalid-date", "post_monsoon", "CGWB"
     )
 
-    for res in (bad_unit, negative_val, ph_over_14, uncertain_flag, missing_source, bad_date):
+    for res in (bad_unit, bad_unit_oob, not_analyzed_with_val, negative_val, ph_over_14, uncertain_flag, missing_source, bad_date):
         assert res.outcome == ScreeningOutcome.DATA_NEEDS_REVIEW
         assert res.review_reason is not None
+    assert bad_unit_oob.review_reason == "incompatible_unit"
+    assert not_analyzed_with_val.review_reason == "quality_flag:not_analyzed"
+
+    # High-precision values keep enough decimals so explanations never contradict the limit
+    fine_exceed = engine.screen_measurement(
+        "fluoride", RawParameterMeasurement(value=1.504, unit="mg/L"), "2026-05-18", "pre_monsoon", "CGWB"
+    )
+    assert fine_exceed.outcome == ScreeningOutcome.ABOVE_PERMISSIBLE
+    assert "1.504" in fine_exceed.explanation_en
 
 
 def test_threshold_changes_only_require_editing_config(tmp_path: Path) -> None:

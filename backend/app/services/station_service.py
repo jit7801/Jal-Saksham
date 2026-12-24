@@ -41,7 +41,7 @@ class StationService:
     def _pick_worst_parameter(
         self, parameters: list[ParameterScreeningResult]
     ) -> Optional[ParameterScreeningResult]:
-        if not parameters:
+        if not parameters or all(p.outcome == ScreeningOutcome.NOT_ASSESSED for p in parameters):
             return None
         return max(
             parameters,
@@ -51,11 +51,14 @@ class StationService:
             ),
         )
 
-    def _build_station_summary(self, record: StationRecord) -> StationSummary:
+    def _build_station_summary(
+        self,
+        record: StationRecord,
+        latest_screened: Optional[CampaignScreeningResult] = None,
+    ) -> StationSummary:
         latest_campaign = record.readings[-1] if record.readings else None
-        latest_screened = (
-            self.engine.screen_campaign(latest_campaign) if latest_campaign else None
-        )
+        if latest_screened is None and latest_campaign is not None:
+            latest_screened = self.engine.screen_campaign(latest_campaign)
         worst_param = (
             self._pick_worst_parameter(latest_screened.parameters)
             if latest_screened
@@ -217,23 +220,38 @@ class StationService:
     def get_district_bundle(self, district_name: str) -> DistrictBundleResponse:
         """Build an offline-sync bundle for a single district (or 'All')."""
         if district_name.strip().lower() == "all":
-            stations = self.list_stations()
+            records = self.repo.list_stations()
             dist_en, dist_hi = "All Districts", "सभी जिले"
         else:
-            stations = self.list_stations(district=district_name)
-            if not stations:
+            records = self.repo.list_stations(district=district_name)
+            if not records:
                 raise DistrictNotFoundError(f"District '{district_name}' not found")
-            dist_en = stations[0].district_en
-            dist_hi = stations[0].district_hi
+            dist_en = records[0].district_en
+            dist_hi = records[0].district_hi
 
-        screenings = {
-            st.station_code: self.get_station_screening(st.station_code)
-            for st in stations
-        }
-        histories = {
-            st.station_code: self.get_station_screening_history(st.station_code)
-            for st in stations
-        }
+        # Screen each station's campaigns once and reuse for summary + latest + history.
+        stations: list[StationSummary] = []
+        screenings: dict[str, StationScreeningResponse] = {}
+        histories: dict[str, StationScreeningHistoryResponse] = {}
+        for record in records:
+            campaigns = [self.engine.screen_campaign(c) for c in record.readings]
+            latest = campaigns[-1] if campaigns else None
+            summary = self._build_station_summary(record, latest_screened=latest)
+            stations.append(summary)
+            screenings[summary.station_code] = StationScreeningResponse(
+                station=summary,
+                latest_campaign=latest,
+                is_demo_data=record.is_demo_data,
+                demo_disclaimer_en=settings.demo_disclaimer_en,
+                demo_disclaimer_hi=settings.demo_disclaimer_hi,
+            )
+            histories[summary.station_code] = StationScreeningHistoryResponse(
+                station=summary,
+                campaigns=campaigns,
+                is_demo_data=record.is_demo_data,
+                demo_disclaimer_en=settings.demo_disclaimer_en,
+                demo_disclaimer_hi=settings.demo_disclaimer_hi,
+            )
 
         return DistrictBundleResponse(
             district_en=dist_en,

@@ -2,7 +2,7 @@
 
 from enum import Enum
 from typing import Literal, Optional
-from pydantic import BaseModel, Field
+from pydantic import BaseModel, ConfigDict, Field
 
 
 class ScreeningOutcome(str, Enum):
@@ -214,6 +214,8 @@ class DistrictBundleResponse(BaseModel):
 class SMSRequest(BaseModel):
     """Incoming simulated SMS query."""
 
+    model_config = ConfigDict(str_strip_whitespace=True)
+
     message: str = Field(..., min_length=1, max_length=160)
     language: Literal["en", "hi"] = "en"
 
@@ -235,6 +237,8 @@ class SMSResponse(BaseModel):
 
 class IVRRequest(BaseModel):
     """Request to generate a bilingual IVR voice script for a station."""
+
+    model_config = ConfigDict(str_strip_whitespace=True)
 
     station_code: str = Field(..., min_length=2, max_length=32)
     language: Literal["en", "hi"] = "en"

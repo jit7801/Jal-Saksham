@@ -43,6 +43,8 @@ class Settings(BaseSettings):
                 return []
             if stripped.startswith("["):
                 parsed = json.loads(stripped)
+                if not isinstance(parsed, list):
+                    raise ValueError("CORS_ORIGINS JSON must be an array of origins")
                 return [
                     str(o).strip().rstrip("/")
                     for o in parsed

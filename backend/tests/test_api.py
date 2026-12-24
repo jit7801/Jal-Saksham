@@ -39,6 +39,10 @@ def test_districts_and_bundle_endpoints() -> None:
     missing_bundle = client.get("/api/districts/Atlantis/bundle")
     assert missing_bundle.status_code == 404
 
+    all_bundle = client.get("/api/districts/All/bundle")
+    assert all_bundle.status_code == 200
+    assert len(all_bundle.json()["stations"]) == 53
+
 
 def test_stations_filtering_and_detail() -> None:
     all_resp = client.get("/api/stations")
@@ -61,6 +65,10 @@ def test_stations_filtering_and_detail() -> None:
     missing = client.get("/api/stations/INVALID99")
     assert missing.status_code == 404
     assert missing.json()["detail"]["error"] == "station_not_found"
+
+    unassessed = client.get("/api/stations/JOD007")
+    assert unassessed.status_code == 200
+    assert unassessed.json()["worst_parameter_key"] is None
 
 
 def test_readings_and_screening_history() -> None:
@@ -98,7 +106,7 @@ def test_sms_reply_length_and_dynamic_content(lang: str) -> None:
     assert "JOD001" in payload["reply"]
     assert "CGWB" in payload["reply"]
 
-    # Check every station in both languages
+    # Check every station in both languages (including hyphenated RJ-* codes)
     stations = client.get("/api/stations").json()
     for st in stations:
         r = client.post(
@@ -106,14 +114,28 @@ def test_sms_reply_length_and_dynamic_content(lang: str) -> None:
         )
         assert r.status_code == 200
         d = r.json()
+        assert d["matched_type"] == "station"
+        assert d["station_code"] == st["station_code"]
         assert len(d["reply"]) <= 160
         assert d["char_count"] <= 160
 
-    # Check district query
-    dist_r = client.post("/api/sms/reply", json={"message": "Jodhpur", "language": lang})
-    assert dist_r.status_code == 200
-    assert dist_r.json()["matched_type"] == "district"
-    assert len(dist_r.json()["reply"]) <= 160
+    # Check every district in English and Hindi
+    for dist in client.get("/api/districts").json():
+        query = dist["district_hi"] if lang == "hi" else dist["district_en"]
+        dist_r = client.post("/api/sms/reply", json={"message": query, "language": lang})
+        assert dist_r.status_code == 200
+        assert dist_r.json()["matched_type"] == "district"
+        assert dist_r.json()["district_en"] == dist["district_en"]
+        assert len(dist_r.json()["reply"]) <= 160
+
+    # Guard against substring false positive ("pali" inside "municipality")
+    fp_r = client.post("/api/sms/reply", json={"message": "municipality", "language": lang})
+    assert fp_r.status_code == 200
+    assert fp_r.json()["matched_type"] == "unknown"
+
+    # Whitespace-only query is rejected by Pydantic stripping
+    ws_r = client.post("/api/sms/reply", json={"message": "   ", "language": lang})
+    assert ws_r.status_code == 422
 
     # Check unknown station validation
     unk_r = client.post("/api/sms/reply", json={"message": "XYZ999", "language": lang})

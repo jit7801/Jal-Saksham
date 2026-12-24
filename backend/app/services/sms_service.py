@@ -16,7 +16,7 @@ from app.models.domain import (
     StationScreeningResponse,
 )
 from app.screening.engine import OUTCOME_PRECEDENCE, _format_number
-from app.services.station_service import StationNotFoundError, StationService
+from app.services.station_service import PARAMETER_PRIORITY, StationService
 
 MAX_SMS_LENGTH = 160
 
@@ -64,19 +64,6 @@ PARAM_SHORT_EN = {
     "ec": "EC",
 }
 
-DISTRICT_ALIASES = {
-    "jodhpur": "Jodhpur",
-    "जोधपुर": "Jodhpur",
-    "barmer": "Barmer",
-    "बाड़मेर": "Barmer",
-    "nagaur": "Nagaur",
-    "नागौर": "Nagaur",
-    "pali": "Pali",
-    "पाली": "Pali",
-    "jaisalmer": "Jaisalmer",
-    "जैसलमेर": "Jaisalmer",
-}
-
 
 def _format_month_year(iso_date: Optional[str], lang: Literal["en", "hi"]) -> str:
     if not iso_date:
@@ -109,12 +96,11 @@ class SMSService:
         if not screening.latest_campaign or not screening.latest_campaign.parameters:
             return None
         params = screening.latest_campaign.parameters
-        priority = {"fluoride": 4, "nitrate": 3, "ec": 2, "ph": 1}
         return max(
             params,
             key=lambda p: (
                 OUTCOME_PRECEDENCE[p.outcome],
-                priority.get(p.parameter_key, 0),
+                PARAMETER_PRIORITY.get(p.parameter_key, 0),
             ),
         )
 
@@ -167,9 +153,14 @@ class SMSService:
         if lang == "en":
             if outcome == ScreeningOutcome.ABOVE_PERMISSIBLE:
                 limit_part = f" ({limit_txt})" if limit_txt else ""
+                verdict = (
+                    f"Outside permissible range{limit_part}"
+                    if rule and rule.rule_type == "range_no_relaxation"
+                    else f"Above permissible limit{limit_part}"
+                )
                 msg = (
-                    f"{st.station_code}: {p_name} {val_txt}{unit_txt} — Above permissible "
-                    f"limit{limit_part}. Sample: {sample_label}. Source: {source}. Demo data."
+                    f"{st.station_code}: {p_name} {val_txt}{unit_txt} — {verdict}. "
+                    f"Sample: {sample_label}. Source: {source}. Demo data."
                 )
             elif outcome == ScreeningOutcome.ABOVE_ACCEPTABLE_WITHIN_PERMISSIBLE:
                 acc_txt = (
@@ -201,8 +192,13 @@ class SMSService:
         # Hindi concise SMS
         if outcome == ScreeningOutcome.ABOVE_PERMISSIBLE:
             limit_part = f" ({limit_txt})" if limit_txt else ""
+            verdict = (
+                f"अनुमेय सीमा{limit_part} से बाहर"
+                if rule and rule.rule_type == "range_no_relaxation"
+                else f"अनुमेय सीमा{limit_part} से अधिक"
+            )
             msg = (
-                f"{st.station_code}: {p_name} {val_txt}{unit_txt} — अनुमेय सीमा{limit_part} से अधिक। "
+                f"{st.station_code}: {p_name} {val_txt}{unit_txt} — {verdict}। "
                 f"नमूना: {sample_label}। स्रोत: {source}। डेमो डेटा।"
             )
         elif outcome == ScreeningOutcome.ABOVE_ACCEPTABLE_WITHIN_PERMISSIBLE:
@@ -250,11 +246,15 @@ class SMSService:
 
     def generate_reply(self, message: str, language: Literal["en", "hi"]) -> SMSResponse:
         raw_query = message.strip()
-        upper_tokens = re.findall(r"[A-Za-z0-9]+", raw_query.upper())
+        upper_tokens = [
+            tok.strip("-")
+            for tok in re.findall(r"[A-Za-z0-9-]+", raw_query.upper())
+            if tok.strip("-")
+        ]
 
-        # 1. Try matching a station code token (e.g., "JOD001" or "check JOD001")
+        # 1. Try matching a station code token (preserves hyphens, e.g. "RJ-2015")
         for token in upper_tokens:
-            try:
+            if self.station_service.repo.get_station(token) is not None:
                 screening = self.station_service.get_station_screening(token)
                 reply = self._format_station_sms(screening, language)
                 return SMSResponse(
@@ -266,34 +266,31 @@ class SMSService:
                     district_en=screening.station.district_en,
                     language=language,
                 )
-            except StationNotFoundError:
-                continue
 
-        # 2. Try matching a district name (English or Hindi)
+        # 2. Match district names dynamically with word boundaries for English
         lowered = raw_query.lower()
-        matched_district: Optional[str] = None
-        for alias, canonical in DISTRICT_ALIASES.items():
-            if alias in lowered or alias in raw_query:
-                matched_district = canonical
-                break
-
-        if matched_district:
-            districts = self.station_service.list_districts()
-            dist_summary = next(
-                (d for d in districts if d.district_en == matched_district), None
+        districts = self.station_service.list_districts()
+        dist_summary = next(
+            (
+                d
+                for d in districts
+                if re.search(rf"\b{re.escape(d.district_en.lower())}\b", lowered)
+                or d.district_hi in raw_query
+            ),
+            None,
+        )
+        if dist_summary:
+            dist_stations = self.station_service.list_stations(district=dist_summary.district_en)
+            sample_code = dist_stations[0].station_code if dist_stations else "JOD001"
+            reply = self._format_district_sms(dist_summary, sample_code, language)
+            return SMSResponse(
+                query=raw_query,
+                reply=reply,
+                char_count=len(reply),
+                matched_type="district",
+                district_en=dist_summary.district_en,
+                language=language,
             )
-            if dist_summary:
-                dist_stations = self.station_service.list_stations(district=matched_district)
-                sample_code = dist_stations[0].station_code if dist_stations else "JOD001"
-                reply = self._format_district_sms(dist_summary, sample_code, language)
-                return SMSResponse(
-                    query=raw_query,
-                    reply=reply,
-                    char_count=len(reply),
-                    matched_type="district",
-                    district_en=dist_summary.district_en,
-                    language=language,
-                )
 
         # 3. Unknown station code / query validation response
         short_q = raw_query[:18]

@@ -72,10 +72,10 @@ def _is_valid_iso_date(value: Optional[str]) -> bool:
 
 
 def _format_number(val: float) -> str:
-    """Format numeric readings cleanly without unnecessary trailing zeros."""
+    """Format numeric readings cleanly without hiding precision."""
     if float(val).is_integer():
         return str(int(val))
-    return f"{val:.2f}".rstrip("0").rstrip(".")
+    return f"{val:.6f}".rstrip("0").rstrip(".")
 
 
 class ScreeningEngine:
@@ -164,7 +164,9 @@ class ScreeningEngine:
             metadata_issues.append("missing_or_invalid_sample_date")
         if not source or not source.strip():
             metadata_issues.append("missing_source")
-        if quality_flag in UNCERTAIN_QUALITY_FLAGS:
+        if quality_flag in UNCERTAIN_QUALITY_FLAGS or (
+            value is not None and quality_flag == "not_analyzed"
+        ):
             metadata_issues.append(f"quality_flag:{quality_flag}")
 
         if metadata_issues:
@@ -248,37 +250,7 @@ class ScreeningEngine:
                 is_demo_data=is_demo_data,
             )
 
-        min_bound = rule.valid_physical_min if (rule and rule.valid_physical_min is not None) else 0.0
-        max_bound = rule.valid_physical_max if rule else None
-        if value < min_bound or (max_bound is not None and value > max_bound):
-            return ParameterScreeningResult(
-                parameter_key=parameter_key,
-                display_name_en=name_en,
-                display_name_hi=name_hi,
-                measured_value=value,
-                unit=unit,
-                expected_unit=expected_unit,
-                sample_date=sample_date,
-                season=season,
-                source=source,
-                applicable_reference_en=ref_en,
-                applicable_reference_hi=ref_hi,
-                reference_authority=ref_authority,
-                reference_citation=ref_citation,
-                outcome=ScreeningOutcome.DATA_NEEDS_REVIEW,
-                explanation_en=(
-                    f"{name_en} value {_format_number(value)} {unit or ''} falls outside valid "
-                    f"physical measurement bounds and requires review."
-                ),
-                explanation_hi=(
-                    f"{name_hi} का मान {_format_number(value)} {unit or ''} वैध भौतिक सीमा से "
-                    f"बाहर है और डेटा समीक्षा आवश्यक है।"
-                ),
-                review_reason="out_of_physical_bounds",
-                is_demo_data=is_demo_data,
-            )
-
-        # Step 4 (early check for unconfigured parameter before unit validation)
+        # Step 4 (early check for unconfigured parameter before unit/bounds validation)
         if rule is None:
             return ParameterScreeningResult(
                 parameter_key=parameter_key,
@@ -306,7 +278,7 @@ class ScreeningEngine:
                 is_demo_data=is_demo_data,
             )
 
-        # Step 3: Verify unit compatibility
+        # Step 3: Verify unit compatibility before comparing against bounds in canonical_unit
         accepted_normalized = {_normalize_unit(u) for u in rule.accepted_units}
         if _normalize_unit(unit) not in accepted_normalized:
             return ParameterScreeningResult(
@@ -333,6 +305,36 @@ class ScreeningEngine:
                     f"के अनुरूप नहीं है; वर्गीकरण से पहले डेटा समीक्षा आवश्यक है।"
                 ),
                 review_reason="incompatible_unit",
+                is_demo_data=is_demo_data,
+            )
+
+        min_bound = rule.valid_physical_min if rule.valid_physical_min is not None else 0.0
+        max_bound = rule.valid_physical_max
+        if value < min_bound or (max_bound is not None and value > max_bound):
+            return ParameterScreeningResult(
+                parameter_key=parameter_key,
+                display_name_en=name_en,
+                display_name_hi=name_hi,
+                measured_value=value,
+                unit=unit,
+                expected_unit=expected_unit,
+                sample_date=sample_date,
+                season=season,
+                source=source,
+                applicable_reference_en=ref_en,
+                applicable_reference_hi=ref_hi,
+                reference_authority=ref_authority,
+                reference_citation=ref_citation,
+                outcome=ScreeningOutcome.DATA_NEEDS_REVIEW,
+                explanation_en=(
+                    f"{name_en} value {_format_number(value)} {unit or ''} falls outside valid "
+                    f"physical measurement bounds and requires review."
+                ),
+                explanation_hi=(
+                    f"{name_hi} का मान {_format_number(value)} {unit or ''} वैध भौतिक सीमा से "
+                    f"बाहर है और डेटा समीक्षा आवश्यक है।"
+                ),
+                review_reason="out_of_physical_bounds",
                 is_demo_data=is_demo_data,
             )
 
